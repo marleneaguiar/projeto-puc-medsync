@@ -1,23 +1,26 @@
-# TÍTULO DO PROJETO
+# MedSync
 
-`CURSO`
+`Técnologo em Análise e Desenvolvimento de Sistemas`
 
-`DISCIPLINA`
+`Desenvolvimento de uma Aplicação Móvel em um Ambiente de Negócio`
 
-`SEMESTRE`
+`EIXO 3`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O MedSync é um projeto de aplicação móvel voltado para o controle e acompanhamento de consultas médicas. A proposta é permitir que o usuário registre seus atendimentos, organize o histórico de especialistas consultados e acompanhe informações relevantes, como a data da última consulta e o período recomendado para retorno.
+A aplicação busca centralizar esses dados em um único ambiente digital, facilitando o planejamento de novos agendamentos e contribuindo para que o usuário mantenha um acompanhamento mais regular da própria saúde. Dessa forma, o sistema pretende promover maior organização, praticidade e cuidado contínuo no dia a dia.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Ariel Filipe Nascimento 
+* Bruno Regis Borges da Costa Netto 
+* Graziele Lustosa Torres
+* Luan Rodrigues do Espírito Santo
+* Marlene Laysa Souza de Aguiar Braga
+* Paula Machado Barros
 
 ## Orientador
 
-* Nome completo do professor 1
+* Diego Roberto Gonçalves de Pontes
 
 ## Instruções de utilização
 
