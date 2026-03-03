@@ -3,16 +3,11 @@
 Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
 
 ## Problema
-Nesse momento você deve apresentar o problema que a sua aplicação deve  resolver. No entanto, não é a hora de comentar sobre a aplicação.
+Atualmente, a gestão de consultas e exames médicos é realizada, na maioria das vezes, de forma descentralizada e pouco estruturada. Embora muitas pessoas utilizem agendas físicas ou calendários digitais para registrar compromissos, essas ferramentas nem sempre são eficazes para o acompanhamento de retornos médicos de médio e longo prazo, especialmente quando recomendados para períodos como seis meses, um ano ou até dois anos. Com o passar do tempo, essas informações tendem a ser esquecidas, comprometendo a continuidade do acompanhamento clínico e a adesão às práticas preventivas de saúde.
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de  fato existir, pois ainda não é a hora de apresentar requisitos  detalhados ou projetos.
+Além disso, observa-se uma dificuldade significativa na organização do histórico de atendimentos e exames realizados. Informações frequentemente permanecem dispersas entre documentos físicos, mensagens, e-mails ou sistemas distintos de laboratórios e clínicas, o que dificulta a visualização consolidada do histórico médico, da periodicidade das consultas e da necessidade de exames futuros. Esse cenário torna-se ainda mais complexo quando o indivíduo é responsável pelo acompanhamento da saúde de familiares, como crianças ou idosos, ampliando o risco de falhas no controle e na regularidade dos retornos. Assim, o problema central identificado está na ausência de um sistema estruturado e acessível para a gestão integrada das informações médicas pessoais, o que impacta diretamente a organização, a prevenção e a continuidade dos cuidados com a saúde.
 
-Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
 
-> **Links Úteis**:
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
 
 ## Objetivos
 
