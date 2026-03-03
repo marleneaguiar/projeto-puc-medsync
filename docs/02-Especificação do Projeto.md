@@ -22,6 +22,23 @@ Enumere e detalhe as personas da sua solução. Para tanto, baseie-se tanto nos 
 >
 Lembre-se que você deve ser enumerar e descrever precisamente e personalizada todos os clientes ideais que sua solução almeja.
 
+
+| Imagem   | Nome | Descrição |
+|------------------|-----------|------------------|
+|![pessoa1](https://github.com/user-attachments/assets/39712d07-3d1f-464f-b2cb-da07c551a226)|  Carlos Silva   |  Carlos Silva tem 57 anos e é funcionário público. Procura manter seus cuidados com a saúde em dia e tenta ir ao médico pelo menos uma ou duas vezes por ano, mas a frequência varia de acordo com a especialidade. Em alguns casos, precisa realizar retornos semestrais ou acompanhar exames específicos, porém encontra dificuldade para organizar essas informações. Costuma anotar as datas em calendário ou agenda, mas muitas vezes esquece quando deve retornar ou quais exames precisa realizar antes da próxima consulta. Busca uma forma mais prática de acompanhar seu histórico médico e ter maior controle sobre seus cuidados com a saúde.   |
+|![pessoa2](https://github.com/user-attachments/assets/6f43b057-c6c0-448f-bf92-0ab287bdb2e4)|                      |        |
+|![pessoa3](https://github.com/user-attachments/assets/7e77b7d7-e700-448b-9dd9-5a7d0571ec0c)|                       |       |
+|![pessoa4](https://github.com/user-attachments/assets/8852b745-1bee-44fc-ad5a-6c09bec4cc38)|                      |        |
+|![pessoa5](https://github.com/user-attachments/assets/f6444749-d8b8-41ce-972a-70184fb53f48)|                    |        |
+|![pessoa6](https://github.com/user-attachments/assets/78c3f5c4-e569-4386-b45e-9ef590ded8c6)|                    |        |
+
+
+
+
+
+
+ 
+
 ## Histórias de Usuários
 
 Com base na análise das personas forma identificadas as seguintes histórias de usuários:
@@ -111,7 +128,8 @@ O projeto está restrito pelos itens apresentados na tabela a seguir.
 |ID| Restrição                                             |
 |--|-------------------------------------------------------|
 |01| O projeto deverá ser entregue até o final do semestre |
-|02| Não pode ser desenvolvido um módulo de backend        |
+|02| A aplicação deverá ser desenvolvida apenas com as tecnologias autorizadas e abordadas na disciplina, não sendo permitido o uso de ferramentas ou recursos externos não aprovados |
+|03| O projeto considerará um público-alvo específico, não abrangendo instituições médicas ou uso corporativo |
 
 Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
 
