@@ -63,21 +63,51 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 
 ### Análise da Situação Atual
 
-Apresente aqui os problemas existentes que viabilizam sua proposta. Apresente o modelo do sistema como ele funciona hoje. Caso sua proposta seja inovadora e não existam processos claramente definidos, apresente como as tarefas que o seu sistema pretende implementar são executadas atualmente, mesmo que não se utilize tecnologia computacional. 
+- Pacientes precisam guardar receitas em papel
+
+- Histórico médico fica espalhado em clínicas diferentes
+
+- Dificuldade de lembrar consultas passadas
+
+- Dificuldade de encontrar médicos por especialidade
+
+- Agendamentos feitos por telefone ou presencialmente 
 
 ### Descrição Geral da Proposta
 
-Apresente aqui uma descrição da sua proposta abordando seus limites e suas ligações com as estratégias e objetivos do negócio. Apresente aqui as oportunidades de melhorias.
+- Centralizar histórico médico
 
-### Processo 1 – NOME DO PROCESSO
+- Permitir busca de médicos
 
-Apresente aqui o nome e as oportunidades de melhorias para o processo 1. Em seguida, apresente o modelo do processo 1, descrito no padrão BPMN. 
+- Facilitar agendamento
+
+- Registrar consultas realizadas
+
+- Acessar prescrições e documentos médicos
+
+### Processo 1 – Agendamento de Consulta
+
+O processo 1 refere-se ao fluxo de agendamento de consulta médica dentro do aplicativo MedSync. Ele contempla desde o acesso do paciente ao sistema, passando pela busca do profissional desejado, visualização da disponibilidade e seleção de data e horário, até a confirmação final do agendamento. 
+
+**Oportunidades de melhoria:** 
+- Reduzir erros no processo de marcação de consultas.
+- Facilitar a busca de médicos por especialidade e disponibilidade.
+- Centralizar a confirmação do agendamento dentro do aplicativo.
+- Disponibilizar lembretes automáticos para as consultas marcadas.
+- Tornar o fluxo de escolha de data e horário mais simples e intuitivo. 
 
 ![Processo 1](img/02-bpmn-proc1.png)
 
-### Processo 2 – NOME DO PROCESSO
+### Processo 2 – Consulta e Registro de histórico Médico
 
-Apresente aqui o nome e as oportunidades de melhorias para o processo 2. Em seguida, apresente o modelo do processo 2, descrito no padrão BPMN.
+O processo 2 refere-se ao registro e acompanhamento do histórico médico do paciente no aplicativo MedSync. Ele abrange o registro das informações da consulta, a inclusão de prescrições e documentos médicos, o armazenamento no histórico do usuário e a posterior visualização desses registros no sistema. 
+
+**Oportunidades de melhoria:** 
+- Centralizar as informações médicas do paciente em um único ambiente digital.
+- Facilitar o registro e a consulta do histórico médico.
+- Melhorar o acesso a prescrições e documentos relacionados às consultas.
+- Reduzir a dependência de documentos físicos.
+- Proporcionar mais praticidade e organização no acompanhamento da saúde do usuário.
 
 ![Processo 2](img/02-bpmn-proc2.png)
 
