@@ -215,6 +215,8 @@ flowchart LR
 
 # Gerenciamento de Projeto
 
+## Cronograma
+
 O cronograma foi desenvolvido com base nos processos de Gerenciamento do Cronograma do Projeto descritos no PMBOK, contemplando a definição e sequenciamento das atividades, estimativa de duração e controle do progresso. As entregas foram organizadas em sprints, com datas de início e fim definidas, permitindo o monitoramento visual do status de cada atividade por meio de um gráfico de Gantt interativo. Essa abordagem viabiliza a identificação de desvios e a tomada de decisões corretivas ao longo do ciclo de vida do projeto, alinhando-se ao domínio de desempenho de Planejamento e ao princípio de entrega de valor de forma estruturada e rastreável.
 
 <img width="1739" height="652" alt="image" src="https://github.com/user-attachments/assets/e994abab-6abd-48a0-8f1f-68c8f66252c2" />
@@ -230,6 +232,53 @@ Para o gerenciamento da equipe, foi adotado o GitHub Projects como ferramenta de
 
 ## Gestão de Orçamento
 
-O processo de determinar o orçamento do projeto é uma tarefa que depende, além dos produtos (saídas) dos processos anteriores do gerenciamento de custos, também de produtos oferecidos por outros processos de gerenciamento, como o escopo e o tempo.
+Estimativa fictícia elaborada para fins acadêmicos, considerando um time de desenvolvimento pleno e duração de 5 sprints (~3 meses).
 
-![Orçamento](img/02-orcamento.png)
+### Recursos Humanos
+
+| Função | Qtd | Horas/mês | Valor/hora | Total (3 meses) |
+|---|---|---|---|---|
+| Dev React Native (Pleno) | 3 | 80h | R$ 75,00 | R$ 54.000,00 |
+| UX/UI Designer | 1 | 60h | R$ 65,00 | R$ 11.700,00 |
+| Tech Lead / Arquiteto | 1 | 40h | R$ 110,00 | R$ 13.200,00 |
+| QA / Tester | 1 | 40h | R$ 60,00 | R$ 7.200,00 |
+| **Subtotal RH** | **6** | | | **R$ 86.100,00** |
+
+### Hardware
+
+| Item | Qtd | Custo estimado |
+|---|---|---|
+| Notebooks para desenvolvimento | 6 | R$ 24.000,00 |
+| Dispositivos físicos para teste (Android) | 2 | R$ 4.500,00 |
+| **Subtotal Hardware** | | **R$ 28.500,00** |
+
+### Software e Licenças
+
+| Item | Período | Custo |
+|---|---|---|
+| Expo (plano gratuito) | 3 meses | R$ 0,00 |
+| Figma (plano starter) | 3 meses | R$ 0,00 |
+| GitHub (plano gratuito) | 3 meses | R$ 0,00 |
+| VS Code | 3 meses | R$ 0,00 |
+| Google Play Console (publicação Android) | Taxa única | R$ 130,00 |
+| **Subtotal Software** | | **R$ 680,00** |
+
+### Infraestrutura e Rede
+
+| Serviço | Período | Custo |
+|---|---|---|
+| Firebase (Firestore + Auth — plano Spark) | 3 meses | R$ 0,00 |
+| Armazenamento de arquivos (Firebase Storage) | 3 meses | R$ 150,00 |
+| Hospedagem de API/Backend (Railway — free tier) | 3 meses | R$ 0,00 |
+| Domínio e SSL | Anual | R$ 80,00 |
+| **Subtotal Infraestrutura** | | **R$ 230,00** |
+
+### Resumo Geral
+
+| Categoria | Total |
+|---|---|
+| Recursos Humanos | R$ 86.100,00 |
+| Hardware | R$ 28.500,00 |
+| Software e Licenças | R$ 680,00 |
+| Infraestrutura e Rede | R$ 230,00 |
+| **Total Geral** | **R$ 115.510,00** |
