@@ -15,7 +15,7 @@ Apresente uma visão geral do que será abordado nesta parte do documento, enume
     <th>Descrição</th>
   </tr>
   <tr>
-    <td><img src="./img/Ana-Clara-Persona.jpeg" alt="Ana Clara Persona"></td>
+    <td><img src="./img/Ana-Clara-Persona.png" alt="Ana Clara Persona"></td>
     <td style="white-space: nowrap;">Ana Clara Mendes</td>
     <td align="justify">Ana tem 29 anos, trabalha como analista administrativa e possui uma rotina corrida, o que faz com que muitas vezes esqueça datas de consultas, exames e retornos médicos.<br> Ela busca um aplicativo simples e organizado para acompanhar seu histórico médico, visualizar consultas já realizadas, reagendar atendimentos quando necessário e acessar prescrições e documentos de forma rápida. Para Ana Clara, o MedSync será útil para centralizar suas informações de saúde em um só lugar e evitar perder dados importantes ao longo do tempo.</td>
   </tr>
