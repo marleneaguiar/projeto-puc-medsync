@@ -11,12 +11,12 @@ Além disso, observa-se uma dificuldade significativa na organização do histó
 
 ## Objetivos
 
-# Objetivo Geral
+## Objetivo Geral
 
 O objetivo geral deste projeto é desenvolver uma aplicação móvel denominada MedSync, que permita ao usuário registrar, organizar e acompanhar suas consultas médicas e histórico de especialistas, centralizando informações relevantes sobre atendimentos, datas de retorno e acompanhamento da saúde, com o intuito de promover maior organização, praticidade e continuidade nos cuidados médicos.
 Com isso, o sistema busca centralizar as informações médicas, facilitando o acesso e a organização desses dados. Dessa forma, o aplicativo pretende oferecer mais praticidade no acompanhamento da saúde, ajudando o usuário a manter um controle mais eficiente das consultas médicas para um cuidado prévio ou controle para melhora de sua saúde.
 
-# Objetivos Específicos
+## Objetivos Específicos
 
 O objetivo específico detalha o caminho que será seguido durante o desenvolvimento do projeto, apresentando metas mais pontuais e direcionadas.
 Neste contexto, os objetivos específicos do projeto são:
