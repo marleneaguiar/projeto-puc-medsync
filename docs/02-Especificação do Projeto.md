@@ -152,17 +152,11 @@ As referências abaixo irão auxiliá-lo na geração do artefato “Diagrama de
 
 # Gerenciamento de Projeto
 
-De acordo com o PMBoK v6 as dez áreas que constituem os pilares para gerenciar projetos, e que caracterizam a multidisciplinaridade envolvida, são: Integração, Escopo, Cronograma (Tempo), Custos, Qualidade, Recursos, Comunicações, Riscos, Aquisições, Partes Interessadas. Para desenvolver projetos um profissional deve se preocupar em gerenciar todas essas dez áreas. Elas se complementam e se relacionam, de tal forma que não se deve apenas examinar uma área de forma estanque. É preciso considerar, por exemplo, que as áreas de Escopo, Cronograma e Custos estão muito relacionadas. Assim, se eu amplio o escopo de um projeto eu posso afetar seu cronograma e seus custos.
+O cronograma foi desenvolvido com base nos processos de Gerenciamento do Cronograma do Projeto descritos no PMBOK, contemplando a definição e sequenciamento das atividades, estimativa de duração e controle do progresso. As entregas foram organizadas em sprints, com datas de início e fim definidas, permitindo o monitoramento visual do status de cada atividade por meio de um gráfico de Gantt interativo. Essa abordagem viabiliza a identificação de desvios e a tomada de decisões corretivas ao longo do ciclo de vida do projeto, alinhando-se ao domínio de desempenho de Planejamento e ao princípio de entrega de valor de forma estruturada e rastreável.
 
-## Gerenciamento de Tempo
+<img width="1739" height="652" alt="image" src="https://github.com/user-attachments/assets/e994abab-6abd-48a0-8f1f-68c8f66252c2" />
 
-Com diagramas bem organizados que permitem gerenciar o tempo nos projetos, o gerente de projetos agenda e coordena tarefas dentro de um projeto para estimar o tempo necessário de conclusão.
-
-![Diagrama de rede simplificado notação francesa (método francês)](img/02-diagrama-rede-simplificado.png)
-
-O gráfico de Gantt ou diagrama de Gantt também é uma ferramenta visual utilizada para controlar e gerenciar o cronograma de atividades de um projeto. Com ele, é possível listar tudo que precisa ser feito para colocar o projeto em prática, dividir em atividades e estimar o tempo necessário para executá-las.
-
-![Gráfico de Gantt](img/02-grafico-gantt.png)
+As ferramentas utilizadas para o desenvolvimento do cronograma foram o Microsft Excel, e o Microsoft Power BI.
 
 ## Gerenciamento de Equipe
 
