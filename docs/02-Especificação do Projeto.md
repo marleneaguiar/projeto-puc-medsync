@@ -193,9 +193,10 @@ As ferramentas utilizadas para o desenvolvimento do cronograma foram o Microsft 
 
 ## Gerenciamento de Equipe
 
-O gerenciamento adequado de tarefas contribuirá para que o projeto alcance altos níveis de produtividade. Por isso, é fundamental que ocorra a gestão de tarefas e de pessoas, de modo que os times envolvidos no projeto possam ser facilmente gerenciados. 
+Para o gerenciamento da equipe, foi adotado o GitHub Projects como ferramenta de acompanhamento do trabalho, permitindo a estruturação das atividades em um quadro Kanban organizado por sprints. Cada tarefa é registrada como uma Issue, atribuída ao responsável e vinculada diretamente ao repositório, possibilitando rastrear o progresso do desenvolvimento de forma integrada ao código-fonte.
 
-![Simple Project Timeline](img/02-project-timeline.png)
+<img width="1917" height="741" alt="image" src="https://github.com/user-attachments/assets/ac2ad786-e3a4-4a8d-b64d-af35b189535f" />
+
 
 ## Gestão de Orçamento
 
