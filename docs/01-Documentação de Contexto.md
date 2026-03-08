@@ -18,14 +18,14 @@ Com isso, o sistema busca centralizar as informações médicas, facilitando o a
 
 ## Objetivos Específicos
 
-O objetivo específico detalha o caminho que será seguido durante o desenvolvimento do projeto, apresentando metas mais pontuais e direcionadas.
+Os objetivos específicos detalham os caminhos que seram seguidos durante o desenvolvimento do projeto, apresentando metas mais pontuais e direcionadas.
 Neste contexto, os objetivos específicos do projeto são:
 
-•	Identificar as principais dificuldades enfrentadas pelos usuários na organização de consultas médicas e histórico de atendimentos.
-•	Projetar a estrutura de uma aplicação móvel capaz de centralizar informações relacionadas a consultas, especialistas e períodos de retorno médico.
-•	Desenvolver funcionalidades que permitam registrar consultas, armazenar histórico de atendimentos e acompanhar datas recomendadas para novos retornos.
-•	Proporcionar uma interface simples e acessível que facilite o acompanhamento da saúde pelo próprio usuário ou por responsáveis por familiares.
-•	Contribuir para a melhoria da organização e da continuidade dos cuidados preventivos por meio do uso de tecnologia móvel.
+> -	Identificar as principais dificuldades enfrentadas pelos usuários na organização de consultas médicas e histórico de atendimentos.
+> - Projetar a estrutura de uma aplicação móvel capaz de centralizar informações relacionadas a consultas, especialistas e períodos de retorno médico.
+> - Desenvolver funcionalidades que permitam registrar consultas, armazenar histórico de atendimentos e acompanhar datas recomendadas para novos retornos.
+> - Proporcionar uma interface simples e acessível que facilite o acompanhamento da saúde pelo próprio usuário ou por responsáveis por familiares.
+> - Contribuir para a melhoria da organização e da continuidade dos cuidados preventivos por meio do uso de tecnologia móvel.
 
 ## Justificativa
 
