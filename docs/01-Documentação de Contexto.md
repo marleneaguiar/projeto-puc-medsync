@@ -7,10 +7,6 @@ Atualmente, a gestão de consultas e exames médicos é realizada, na maioria da
 
 Além disso, observa-se uma dificuldade significativa na organização do histórico de atendimentos e exames realizados. Informações frequentemente permanecem dispersas entre documentos físicos, mensagens, e-mails ou sistemas distintos de laboratórios e clínicas, o que dificulta a visualização consolidada do histórico médico, da periodicidade das consultas e da necessidade de exames futuros. Esse cenário torna-se ainda mais complexo quando o indivíduo é responsável pelo acompanhamento da saúde de familiares, como crianças ou idosos, ampliando o risco de falhas no controle e na regularidade dos retornos. Assim, o problema central identificado está na ausência de um sistema estruturado e acessível para a gestão integrada das informações médicas pessoais, o que impacta diretamente a organização, a prevenção e a continuidade dos cuidados com a saúde.
 
-
-
-## Objetivos
-
 ## Objetivo Geral
 
 O objetivo geral deste projeto é desenvolver uma aplicação móvel denominada MedSync, que permita ao usuário registrar, organizar e acompanhar suas consultas médicas e histórico de especialistas, centralizando informações relevantes sobre atendimentos, datas de retorno e acompanhamento da saúde, com o intuito de promover maior organização, praticidade e continuidade nos cuidados médicos.
@@ -49,11 +45,12 @@ Outro perfil importante é o de responsáveis pelo acompanhamento da saúde de f
 Além disso, também existem usuários com menor familiaridade com tecnologia, como alguns idosos ou pessoas que utilizam smartphones apenas para tarefas básicas. Para esse grupo, é essencial que o aplicativo apresente navegação clara, botões bem identificados e processos simples de registro e consulta de informações. Dessa forma, o sistema deve priorizar a usabilidade e a clareza das informações para garantir que todos os perfis consigam utilizá-lo de forma eficiente.
 ________________________________________
 Personas (Perfis de Usuários)
-Persona 1 – Usuário que acompanha a própria saúde
-Nome: Ana Clara Mendes
-Idade: 29 anos
-Profissão: Analista Administrativa
-Perfil tecnológico: Alto – utiliza frequentemente aplicativos móveis, agendas digitais e serviços online.
+- Persona 1 – Usuário que acompanha a própria saúde
+- Nome: Ana Clara Mendes
+- Idade: 29 anos
+- Profissão: Analista Administrativa
+- Perfil tecnológico: Alto – utiliza frequentemente aplicativos móveis, agendas digitais e serviços online.
+
 Objetivos:
 > - Organizar suas consultas médicas.
 > - Registrar histórico de especialistas consultados.
@@ -63,10 +60,11 @@ Dores:
 > - Dificuldade em lembrar quando realizou determinados exames.
 ________________________________________
 Persona 2 – Responsável pela saúde de familiares
-Nome: Carla Pessoa Rocha
-Idade: 35 anos
-Profissão: Secretária
-Perfil tecnológico: Médio – utiliza aplicativos básicos como redes sociais, mensagens e agenda digital.
+- Nome: Carla Pessoa Rocha
+- Idade: 35 anos
+- Profissão: Secretária
+- Perfil tecnológico: Médio – utiliza aplicativos básicos como redes sociais, mensagens e agenda digital.
+
 Objetivos:
 > - Acompanhar consultas dos filhos.
 Manter controle de exames e retornos médicos.
@@ -76,10 +74,11 @@ Dores:
 > - Dificuldade em lembrar prazos para novos exames ou consultas.
 ________________________________________
 Persona 3 – Usuário com menor familiaridade tecnológica
-Nome: José Augusto Ferreira
-Idade: 61 anos
-Profissão: Aposentado
-Perfil tecnológico: Básico – utiliza smartphone principalmente para chamadas, mensagens e aplicativos simples.
+- Nome: José Augusto Ferreira
+- Idade: 61 anos
+- Profissão: Aposentado
+- Perfil tecnológico: Básico – utiliza smartphone principalmente para chamadas, mensagens e aplicativos simples.
+
 Objetivos:
 > - Acompanhar consultas periódicas.
 > - Ter um local simples para registrar suas consultas.
