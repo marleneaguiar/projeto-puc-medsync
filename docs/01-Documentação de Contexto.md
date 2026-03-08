@@ -11,12 +11,21 @@ Além disso, observa-se uma dificuldade significativa na organização do histó
 
 ## Objetivos
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. 
+# Objetivo Geral
 
-Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
- 
-> **Links Úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+O objetivo geral deste projeto é desenvolver uma aplicação móvel denominada MedSync, que permita ao usuário registrar, organizar e acompanhar suas consultas médicas e histórico de especialistas, centralizando informações relevantes sobre atendimentos, datas de retorno e acompanhamento da saúde, com o intuito de promover maior organização, praticidade e continuidade nos cuidados médicos.
+Com isso, o sistema busca centralizar as informações médicas, facilitando o acesso e a organização desses dados. Dessa forma, o aplicativo pretende oferecer mais praticidade no acompanhamento da saúde, ajudando o usuário a manter um controle mais eficiente das consultas médicas para um cuidado prévio ou controle para melhora de sua saúde.
+
+# Objetivos Específicos
+
+O objetivo específico detalha o caminho que será seguido durante o desenvolvimento do projeto, apresentando metas mais pontuais e direcionadas.
+Neste contexto, os objetivos específicos do projeto são:
+
+•	Identificar as principais dificuldades enfrentadas pelos usuários na organização de consultas médicas e histórico de atendimentos.
+•	Projetar a estrutura de uma aplicação móvel capaz de centralizar informações relacionadas a consultas, especialistas e períodos de retorno médico.
+•	Desenvolver funcionalidades que permitam registrar consultas, armazenar histórico de atendimentos e acompanhar datas recomendadas para novos retornos.
+•	Proporcionar uma interface simples e acessível que facilite o acompanhamento da saúde pelo próprio usuário ou por responsáveis por familiares.
+•	Contribuir para a melhoria da organização e da continuidade dos cuidados preventivos por meio do uso de tecnologia móvel.
 
 ## Justificativa
 
