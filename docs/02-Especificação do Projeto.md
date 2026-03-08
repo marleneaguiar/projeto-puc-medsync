@@ -133,16 +133,49 @@ Enumere as restrições à sua solução. Lembre-se de que as restrições geral
 
 ## Diagrama de Casos de Uso
 
-O diagrama de casos de uso é o próximo passo após a elicitação de requisitos, que utiliza um modelo gráfico e uma tabela com as descrições sucintas dos casos de uso e dos atores. Ele contempla a fronteira do sistema e o detalhamento dos requisitos funcionais com a indicação dos atores, casos de uso e seus relacionamentos. 
+## Atores
+- **Usuário**: pessoa que utiliza o app para autenticar-se, buscar médicos, agendar e gerenciar consultas e acessar documentos.
 
-As referências abaixo irão auxiliá-lo na geração do artefato “Diagrama de Casos de Uso”.
 
-> **Links Úteis**:
-> - [Criando Casos de Uso](https://www.ibm.com/docs/pt-br/elm/6.0?topic=requirements-creating-use-cases)
-> - [Como Criar Diagrama de Caso de Uso: Tutorial Passo a Passo](https://gitmind.com/pt/fazer-diagrama-de-caso-uso.html/)
-> - [Lucidchart](https://www.lucidchart.com/)
-> - [Astah](https://astah.net/)
-> - [Diagrams](https://app.diagrams.net/)
+```mermaid
+flowchart LR
+  U[Usuário]
+  A([Acessar / Identificar-se])
+  C([Catálogo de médicos])
+  D([Detalhes do médico])
+  AG([Agendar consulta])
+  CO([Gerenciar consultas])
+  P([Prescrições / Documentos])
+
+  U --> A
+  U --> C
+  U --> CO
+  U --> P
+
+  A -. include .-> L([Login])
+  A -. include .-> CAD([Cadastro])
+  A -. extend .-> RS([Recuperar senha - simulado])
+  A -. extend .-> ONB([Onboarding])
+
+  C -. include .-> PESQ([Pesquisar / Filtrar / Ordenar])
+  C -. extend .-> REC([Recentes])
+  C -. include .-> D
+
+  D -. include .-> ABAS([Info / Agenda / Localização])
+  D -. extend .-> FAQ([FAQ / Galeria])
+  D -. include .-> AG
+
+  AG -. include .-> DH([Data / Horário])
+  AG -. include .-> FORM([Dados do paciente / Convênio / Obs])
+
+  CO -. include .-> LIST([Próximas / Passadas / Canceladas])
+  CO -. include .-> DET([Detalhes + Timeline])
+  CO -. extend .-> AC([Reagendar / Cancelar])
+
+  P -. include .-> ABR([Abrir PDF / Imagem])
+  P -. include .-> BUS([Buscar])
+  P -. extend .-> SD([Compartilhar / Download - simulado])
+```
 
 # Matriz de Rastreabilidade
 
