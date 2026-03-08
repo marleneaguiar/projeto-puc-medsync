@@ -8,54 +8,62 @@ Apresente uma visão geral do que será abordado nesta parte do documento, enume
 
 ## Personas
 
-Pedro Paulo tem 26 anos, é arquiteto recém-formado e autônomo. Pensa em se desenvolver profissionalmente através de um mestrado fora do país, pois adora viajar, é solteiro e sempre quis fazer um intercâmbio. Está buscando uma agência que o ajude a encontrar universidades na Europa que aceitem alunos estrangeiros.
-
-Enumere e detalhe as personas da sua solução. Para tanto, baseie-se tanto nos documentos disponibilizados na disciplina e/ou nos seguintes links:
-
-> **Links Úteis**:
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Hotmart](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [Mapa de Empatia](https://resultadosdigitais.com.br/blog/mapa-da-empatia/)
-> - [Mapa de Stalkeholders](https://www.racecomunicacao.com.br/blog/como-fazer-o-mapeamento-de-stakeholders/)
->
-Lembre-se que você deve ser enumerar e descrever precisamente e personalizada todos os clientes ideais que sua solução almeja.
-
-
-| Imagem   | Nome | Descrição |
-|------------------|-----------|------------------|
-|![pessoa1](https://github.com/user-attachments/assets/39712d07-3d1f-464f-b2cb-da07c551a226)|  Carlos Silva   |  Carlos Silva tem 57 anos e é funcionário público. Procura manter seus cuidados com a saúde em dia e tenta ir ao médico pelo menos uma ou duas vezes por ano, mas a frequência varia de acordo com a especialidade. Em alguns casos, precisa realizar retornos semestrais ou acompanhar exames específicos, porém encontra dificuldade para organizar essas informações. Costuma anotar as datas em calendário ou agenda, mas muitas vezes esquece quando deve retornar ou quais exames precisa realizar antes da próxima consulta. Busca uma forma mais prática de acompanhar seu histórico médico e ter maior controle sobre seus cuidados com a saúde.   |
-|![pessoa2](https://github.com/user-attachments/assets/6f43b057-c6c0-448f-bf92-0ab287bdb2e4)|                      |        |
-|![pessoa3](https://github.com/user-attachments/assets/7e77b7d7-e700-448b-9dd9-5a7d0571ec0c)|                       |       |
-|![pessoa4](https://github.com/user-attachments/assets/8852b745-1bee-44fc-ad5a-6c09bec4cc38)|                      |        |
-|![pessoa5](https://github.com/user-attachments/assets/f6444749-d8b8-41ce-972a-70184fb53f48)|                    |        |
-|![pessoa6](https://github.com/user-attachments/assets/78c3f5c4-e569-4386-b45e-9ef590ded8c6)|                    |        |
-
-
-
-
-
-
- 
+<table>
+  <tr>
+    <th>Imagem</th>
+    <th>Nome</th>
+    <th>Descrição</th>
+  </tr>
+  <tr>
+    <td><img src="./img/Ana-Clara-Persona.jpeg" alt="Ana Clara Persona"></td>
+    <td style="white-space: nowrap;">Ana Clara Mendes</td>
+    <td align="justify">Ana tem 29 anos, trabalha como analista administrativa e possui uma rotina corrida, o que faz com que muitas vezes esqueça datas de consultas, exames e retornos médicos.<br> Ela busca um aplicativo simples e organizado para acompanhar seu histórico médico, visualizar consultas já realizadas, reagendar atendimentos quando necessário e acessar prescrições e documentos de forma rápida. Para Ana Clara, o MedSync será útil para centralizar suas informações de saúde em um só lugar e evitar perder dados importantes ao longo do tempo.</td>
+  </tr>
+  <tr>
+    <td><img src="./img/Jose-Augusto-Persona.jpeg" alt="José Augusto Persona"></td>
+    <td align="justify">José Augusto Ferreira</td>
+    <td align="justify">José Augusto tem 61 anos, é aposentado e realiza acompanhamento frequente com médicos de diferentes especialidades. Como nem sempre se lembra dos detalhes das consultas anteriores, sente dificuldade em manter seus registros médicos organizados.<br> José procura uma solução acessível, com navegação clara, que permita consultar seus agendamentos, encontrar médicos por especialidade e rever receitas e documentos sempre que precisar. Para ele, o MedSync representa mais autonomia e segurança no acompanhamento da própria saúde.</td>
+  </tr>
+  <tr>
+    <td><img src="./img/Dra-Fernanda-Persona.jpeg" alt="Dra. Fernanda Persona"></td>
+    <td align="justify">Dra. Fernanda Alves</td>
+    <td align="justify">Fernanda tem 41 anos, é médica cardiologista e atende em clínica particular e por convênio. Sua rotina exige organização da agenda e clareza nas informações apresentadas aos pacientes antes do agendamento.<br> Ela se beneficia de uma plataforma em que seu perfil profissional apresente especialidade, localização, agenda de disponibilidade, convênios aceitos e informações complementares de forma objetiva. Assim, o MedSync contribui para facilitar o contato inicial com novos pacientes e tornar o processo de marcação mais prático.</td>
+  </tr>
+  <tr>
+    <td><img src="./img/Carla-Pessoa-Persona.jpeg" alt="Carla Pessoa Persona"></td>
+    <td align="justify">Carla Pessoa Rocha</td>
+    <td align="justify">Carla tem 35 anos e atua como secretária em uma clínica médica. Ela lida diariamente com pacientes que precisam de informações claras sobre horários, disponibilidade, convênios e dados do profissional antes de concluir um agendamento.<br> Carla vê valor em um aplicativo que organize essas informações de maneira objetiva para o paciente, diminuindo dúvidas recorrentes e tornando o fluxo de marcação e acompanhamento de consultas mais eficiente. Para ela, o MedSync ajuda a reduzir ruídos de comunicação e melhora a experiência de atendimento.</td>
+  </tr>
+  <tr>
+    <td><img src="./img/Ricardo-Lima-Persona.jpeg" alt="Ricardo Lima Persona"></td>
+    <td align="justify">Ricardo Lima Torres</td>
+    <td align="justify">Ricardo tem 47 anos e é administrador de uma rede de clínicas. Ele busca formas de melhorar a experiência do paciente no acesso às informações médicas e no acompanhamento de consultas e documentos.<br> Ricardo entende que um sistema como o MedSync pode contribuir para organizar a jornada do usuário desde o cadastro e busca por profissionais até o acesso ao histórico de consultas e prescrições. Para ele, a solução agrega valor ao serviço prestado, promovendo mais praticidade, rastreabilidade e percepção de qualidade no atendimento.</td>
+  </tr>
+  <tr>
+    <td><img src="./img/Leticia-Souza-Persona.jpeg" alt="Letícia Souza Persona"></td>
+    <td align="justify">Letícia Souza Martins</td>
+    <td align="justify">Letícia tem 22 anos, é estudante universitária e costuma utilizar aplicativos no dia a dia para resolver tudo pelo celular. Quando precisa agendar uma consulta, valoriza rapidez, filtros de busca e acesso fácil aos documentos gerados após o atendimento.<br> Ela procura uma solução moderna, intuitiva e visualmente clara, que permita pesquisar médicos por especialidade ou localização, visualizar detalhes do profissional e acompanhar suas consultas de forma simples. Para Letícia, o MedSync é uma forma prática de manter sua vida acadêmica e sua saúde organizadas ao mesmo tempo.</td>
+  </tr>
+</table>
 
 ## Histórias de Usuários
 
 Com base na análise das personas forma identificadas as seguintes histórias de usuários:
 
-|EU COMO... `PERSONA`| QUERO/PRECISO ... `FUNCIONALIDADE` |PARA ... `MOTIVO/VALOR`                 |
+|EU COMO... `| QUERO/PRECISO ...  |PARA ...                 |
 |--------------------|------------------------------------|----------------------------------------|
-|Usuário do sistema  | Registrar minhas tarefas           | Não esquecer de fazê-las               |
-|Administrador       | Alterar permissões                 | Permitir que possam administrar contas |
-
-Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão e elicitação dos requisitos funcionais e não funcionais da sua aplicação. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
-
-> **Links Úteis**:
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
-> - [User Stories: requisitos que humanos entendem](https://www.luiztools.com.br/post/user-stories-descricao-de-requisitos-que-humanos-entendem/)
-> - [Histórias de Usuários: mais exemplos](https://www.reqview.com/doc/user-stories-example.html)
-> - [9 Common User Story Mistakes](https://airfocus.com/blog/user-story-mistakes/)
+| Ana Clara | Me cadastrar e acessar o aplicativo com facilidade. | Conseguir utilizar a plataforma com segurança e manter meus dados organizados desde o primeiro acesso. |
+| Ana Clara | Agendar consultas pelo aplicativo de forma simples. | Evitar esquecimentos e acompanhar melhor minha rotina de cuidados médicos. |
+| Ana Clara | Visualizar minhas consultas em diferentes estados, como próximas, passadas e canceladas. | Ter clareza sobre meu histórico e saber exatamente quais atendimentos ainda estão ativos. |
+| José Augusto | Encontrar médicos por especialidade, localização e convênio. | Escolher com mais facilidade o profissional mais adequado para o meu atendimento. |
+| José Augusto | Acessar prescrições e documentos médicos já emitidos. | Consultar receitas e registros sempre que necessário, sem depender de papéis físicos. |
+| Letícia | Pesquisar médicos e visualizar detalhes como nota, disponibilidade e preço ou convênio aceito. | Tomar uma decisão mais rápida e prática no momento de marcar uma consulta. |
+| Letícia | Reagendar ou cancelar uma consulta ativa pelo aplicativo. | Resolver imprevistos sem precisar entrar em contato diretamente com a clínica. |
+| Dra. Fernanda | Ter meu perfil profissional exibido com informações claras sobre especialidade, agenda, localização e convênios. | Facilitar o entendimento do paciente antes do agendamento e tornar o processo mais eficiente. |
+| Carla | Contar com um fluxo em que o paciente já visualize disponibilidade, local de atendimento e dados do médico. | Reduzir dúvidas frequentes e tornar o atendimento mais organizado. |
+| Carla | Ter acesso a um sistema em que o paciente acompanhe o status da consulta. | Diminuir ruídos na comunicação sobre consultas agendadas, confirmadas ou realizadas. |
+| Ricardo | Disponibilizar aos pacientes uma solução que concentre consultas, documentos e prescrições em um só lugar. | Melhorar a experiência do serviço prestado pela clínica e aumentar a percepção de organização e qualidade. |
+| Ricardo | Oferecer uma jornada digital desde o cadastro até o acompanhamento do histórico médico. | Tornar o atendimento mais moderno, rastreável e eficiente para pacientes e equipe administrativa. |
 
 ## Modelagem do Processo de Negócio 
 
