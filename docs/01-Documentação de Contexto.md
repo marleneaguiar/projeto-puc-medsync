@@ -1,6 +1,9 @@
 # Introdução
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
+O acompanhamento regular da saúde é fundamental para a prevenção de doenças e para a manutenção do bem-estar. No entanto, muitas pessoas ainda enfrentam dificuldades para organizar informações relacionadas a consultas médicas, exames e retornos recomendados por especialistas. Esses dados frequentemente ficam dispersos entre agendas, aplicativos de calendário, documentos físicos ou mensagens, o que pode levar ao esquecimento de consultas importantes e dificultar a visualização do histórico médico.
+
+Então, surge o MedSync, uma aplicação móvel desenvolvida com o objetivo de centralizar e organizar informações médicas em um único ambiente digital. O aplicativo permite que o usuário registre consultas, acompanhe o histórico de especialistas e controle datas de retorno recomendadas, facilitando o acompanhamento contínuo da saúde.
+O MedSync busca oferecer uma solução simples e acessível para melhorar a organização das informações médicas, contribuindo para que os usuários tenham maior controle sobre seus cuidados de saúde.
 
 ## Problema
 Atualmente, a gestão de consultas e exames médicos é realizada, na maioria das vezes, de forma descentralizada e pouco estruturada. Embora muitas pessoas utilizem agendas físicas ou calendários digitais para registrar compromissos, essas ferramentas nem sempre são eficazes para o acompanhamento de retornos médicos de médio e longo prazo, especialmente quando recomendados para períodos como seis meses, um ano ou até dois anos. Com o passar do tempo, essas informações tendem a ser esquecidas, comprometendo a continuidade do acompanhamento clínico e a adesão às práticas preventivas de saúde.
@@ -25,12 +28,10 @@ Neste contexto, os objetivos específicos do projeto são:
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
+O desenvolvimento da aplicação MedSync foi motivado pela dificuldade que muitas pessoas enfrentam para organizar e acompanhar informações relacionadas às consultas médicas, exames e retornos recomendados por especialistas. Atualmente, esses dados costumam ficar espalhados em agendas, aplicativos de calendário, mensagens ou documentos físicos, o que dificulta o controle e pode levar ao esquecimento de consultas importantes.
 
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
-
-> **Links Úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Diante desse cenário, o MedSync surge como uma solução para centralizar e organizar essas informações em um único aplicativo, permitindo que o usuário registre consultas, visualize o histórico de atendimentos e acompanhe datas de retorno médico de forma simples e prática.
+Os objetivos específicos foram definidos com base nessas dificuldades, buscando desenvolver funcionalidades que facilitem o registro das consultas, o armazenamento do histórico médico e o acompanhamento dos períodos de retorno indicados pelos profissionais de saúde. Além disso, o projeto também prioriza uma interface simples e acessível, permitindo que diferentes perfis de usuários consigam utilizar o sistema com facilidade.
 
 ## Público-Alvo
 
@@ -42,7 +43,7 @@ Entre os principais perfis de usuários estão adultos que buscam maior organiza
 
 Outro perfil importante é o de responsáveis pelo acompanhamento da saúde de familiares, como pais que monitoram consultas e exames de seus filhos ou pessoas que auxiliam no cuidado de idosos. Nesse caso, o usuário precisa gerenciar informações médicas de terceiros, o que pode aumentar a complexidade da organização desses dados. O MedSync busca atender esse perfil oferecendo um ambiente centralizado onde seja possível registrar informações médicas, facilitando o controle e a regularidade dos atendimentos.
 
-Além disso, também existem usuários com menor familiaridade com tecnologia, como alguns idosos ou pessoas que utilizam smartphones apenas para tarefas básicas. Para esse grupo, é essencial que o aplicativo apresente navegação clara, botões bem identificados e processos simples de registro e consulta de informações. Dessa forma, o sistema deve priorizar a usabilidade e a clareza das informações para garantir que todos os perfis consigam utilizá-lo de forma eficiente.
+E também, existem usuários com menor familiaridade com tecnologia, como alguns idosos ou pessoas que utilizam smartphones apenas para tarefas básicas. Para esse grupo, é essencial que o aplicativo apresente navegação clara, botões bem identificados e processos simples de registro e consulta de informações. Dessa forma, o sistema deve priorizar a usabilidade e a clareza das informações para garantir que todos os perfis consigam utilizá-lo de forma eficiente.
 ________________________________________
 Personas (Perfis de Usuários)
 - Persona 1 – Usuário que acompanha a própria saúde
