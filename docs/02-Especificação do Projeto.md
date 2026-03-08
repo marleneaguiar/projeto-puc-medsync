@@ -36,7 +36,7 @@ Apresente uma visão geral do que será abordado nesta parte do documento, enume
   </tr>
   <tr>
     <td><img src="./img/Ricardo-Lima-Persona.png" alt="Ricardo Lima Persona"></td>
-    <td align="justify">Ricardo Lima Torres</td>
+    <td align="justify">Ricardo<br>Lima<br>Torres</td>
     <td align="justify">Ricardo tem 47 anos e é administrador de uma rede de clínicas. Ele busca formas de melhorar a experiência do paciente no acesso às informações médicas e no acompanhamento de consultas e documentos.<br> Ricardo entende que um sistema como o MedSync pode contribuir para organizar a jornada do usuário desde o cadastro e busca por profissionais até o acesso ao histórico de consultas e prescrições. Para ele, a solução agrega valor ao serviço prestado, promovendo mais praticidade, rastreabilidade e percepção de qualidade no atendimento.</td>
   </tr>
   <tr>
