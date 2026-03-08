@@ -20,27 +20,27 @@ Apresente uma visão geral do que será abordado nesta parte do documento, enume
     <td align="justify">Ana tem 29 anos, trabalha como analista administrativa e possui uma rotina corrida, o que faz com que muitas vezes esqueça datas de consultas, exames e retornos médicos.<br> Ela busca um aplicativo simples e organizado para acompanhar seu histórico médico, visualizar consultas já realizadas, reagendar atendimentos quando necessário e acessar prescrições e documentos de forma rápida. Para Ana Clara, o MedSync será útil para centralizar suas informações de saúde em um só lugar e evitar perder dados importantes ao longo do tempo.</td>
   </tr>
   <tr>
-    <td><img src="./img/Jose-Augusto-Persona.jpeg" alt="José Augusto Persona"></td>
+    <td><img src="./img/Jose-Augusto-Persona.png" alt="José Augusto Persona"></td>
     <td align="justify">José Augusto Ferreira</td>
     <td align="justify">José Augusto tem 61 anos, é aposentado e realiza acompanhamento frequente com médicos de diferentes especialidades. Como nem sempre se lembra dos detalhes das consultas anteriores, sente dificuldade em manter seus registros médicos organizados.<br> José procura uma solução acessível, com navegação clara, que permita consultar seus agendamentos, encontrar médicos por especialidade e rever receitas e documentos sempre que precisar. Para ele, o MedSync representa mais autonomia e segurança no acompanhamento da própria saúde.</td>
   </tr>
   <tr>
-    <td><img src="./img/Dra-Fernanda-Persona.jpeg" alt="Dra. Fernanda Persona"></td>
+    <td><img src="./img/Dra-Fernanda-Persona.png" alt="Dra. Fernanda Persona"></td>
     <td align="justify">Dra. Fernanda Alves</td>
     <td align="justify">Fernanda tem 41 anos, é médica cardiologista e atende em clínica particular e por convênio. Sua rotina exige organização da agenda e clareza nas informações apresentadas aos pacientes antes do agendamento.<br> Ela se beneficia de uma plataforma em que seu perfil profissional apresente especialidade, localização, agenda de disponibilidade, convênios aceitos e informações complementares de forma objetiva. Assim, o MedSync contribui para facilitar o contato inicial com novos pacientes e tornar o processo de marcação mais prático.</td>
   </tr>
   <tr>
-    <td><img src="./img/Carla-Pessoa-Persona.jpeg" alt="Carla Pessoa Persona"></td>
+    <td><img src="./img/Carla-Pessoa-Persona.png" alt="Carla Pessoa Persona"></td>
     <td align="justify">Carla Pessoa Rocha</td>
     <td align="justify">Carla tem 35 anos e atua como secretária em uma clínica médica. Ela lida diariamente com pacientes que precisam de informações claras sobre horários, disponibilidade, convênios e dados do profissional antes de concluir um agendamento.<br> Carla vê valor em um aplicativo que organize essas informações de maneira objetiva para o paciente, diminuindo dúvidas recorrentes e tornando o fluxo de marcação e acompanhamento de consultas mais eficiente. Para ela, o MedSync ajuda a reduzir ruídos de comunicação e melhora a experiência de atendimento.</td>
   </tr>
   <tr>
-    <td><img src="./img/Ricardo-Lima-Persona.jpeg" alt="Ricardo Lima Persona"></td>
+    <td><img src="./img/Ricardo-Lima-Persona.png" alt="Ricardo Lima Persona"></td>
     <td align="justify">Ricardo Lima Torres</td>
     <td align="justify">Ricardo tem 47 anos e é administrador de uma rede de clínicas. Ele busca formas de melhorar a experiência do paciente no acesso às informações médicas e no acompanhamento de consultas e documentos.<br> Ricardo entende que um sistema como o MedSync pode contribuir para organizar a jornada do usuário desde o cadastro e busca por profissionais até o acesso ao histórico de consultas e prescrições. Para ele, a solução agrega valor ao serviço prestado, promovendo mais praticidade, rastreabilidade e percepção de qualidade no atendimento.</td>
   </tr>
   <tr>
-    <td><img src="./img/Leticia-Souza-Persona.jpeg" alt="Letícia Souza Persona"></td>
+    <td><img src="./img/Leticia-Souza-Persona.png" alt="Letícia Souza Persona"></td>
     <td align="justify">Letícia Souza Martins</td>
     <td align="justify">Letícia tem 22 anos, é estudante universitária e costuma utilizar aplicativos no dia a dia para resolver tudo pelo celular. Quando precisa agendar uma consulta, valoriza rapidez, filtros de busca e acesso fácil aos documentos gerados após o atendimento.<br> Ela procura uma solução moderna, intuitiva e visualmente clara, que permita pesquisar médicos por especialidade ou localização, visualizar detalhes do profissional e acompanhar suas consultas de forma simples. Para Letícia, o MedSync é uma forma prática de manter sua vida acadêmica e sua saúde organizadas ao mesmo tempo.</td>
   </tr>
