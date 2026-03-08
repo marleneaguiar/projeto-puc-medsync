@@ -111,6 +111,8 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 |-------|-------------------------|----|
 |RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
 |RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
+|RNF-003| O aplicativo deve ser compatível com dispositivos Android e iOS que suportem aplicações desenvolvidas em React Native, adaptando corretamente a interface para diferentes tamanhos de tela. |  ALTA |
+|RNF-004| O aplicativo deve manter um padrão visual consistente em todas as telas, utilizando o mesmo conjunto de cores, tipografia, espaçamento e componentes de interface para garantir uniformidade na experiência do usuário. |  ALTA |
 
 
 ## Restrições
