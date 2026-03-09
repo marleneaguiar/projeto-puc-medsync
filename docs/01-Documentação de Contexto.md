@@ -86,8 +86,8 @@ Objetivos:
 Dores:
 > - Dificuldade em organizar documentos médicos.
 > - Esquecer datas de retorno médico recomendadas.
-________________________________________
-Mapa de Stakeholders
+
+## Mapa de Stakeholders
 Os stakeholders representam todas as pessoas ou grupos que possuem interesse direto ou indireto no funcionamento do sistema.
 | Stakeholder                | Papel no Sistema                                         | Interesse                               |
 | -------------------------- | -------------------------------------------------------- | --------------------------------------- |
@@ -97,8 +97,7 @@ Os stakeholders representam todas as pessoas ou grupos que possuem interesse dir
 | Instituições de saúde      | Podem influenciar no uso ou recomendação da aplicação    | Melhor organização de pacientes         |
 | Profissionais da saúde     | Indicam retornos e periodicidade de consultas            | Continuidade do acompanhamento clínico  |
 
-________________________________________
-✅ Conclusão
+## Conclusão
 Com base nesses perfis, o MedSync busca atender um público diversificado, oferecendo uma solução simples e eficiente para organizar informações médicas. A compreensão dos diferentes tipos de usuários, suas necessidades e suas dificuldades permite orientar o desenvolvimento de funcionalidades que realmente contribuam para melhorar a organização e a continuidade dos cuidados com a saúde.
 ________________________________________
 
