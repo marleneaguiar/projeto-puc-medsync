@@ -153,13 +153,9 @@ O projeto está restrito pelos itens apresentados na tabela a seguir.
 |--|-------------------------------------------------------|
 |01| O projeto deverá ser entregue até o final do semestre |
 |02| A aplicação deverá ser desenvolvida apenas com as tecnologias autorizadas e abordadas na disciplina, não sendo permitido o uso de ferramentas ou recursos externos não aprovados |
-|03| O projeto considerará um público-alvo específico, não abrangendo instituições médicas ou uso corporativo |
+|03| O sistema será desenvolvido como protótipo acadêmico, não realizando integração real com sistemas hospitalares, convênios médicos ou bases de dados externas|
+|04| Os dados utilizados no sistema serão simulados ou fictícios, utilizados apenas para fins educacionais|
 
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
-
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
 
 ## Diagrama de Casos de Uso
 
