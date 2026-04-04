@@ -25,9 +25,10 @@ A seguir, são apresentados os ambientes utilizados no desenvolvimento do projet
 A ferramenta de controle de versão adotada no projeto foi o Git, com o GitHub sendo utilizado para hospedagem do repositório e gerenciamento do fluxo de desenvolvimento.
 
 O projeto segue uma estratégia de versionamento baseada em branches, organizada da seguinte forma:
-**main**: contém a versão estável do sistema, pronta para entrega  
-**develop**: utilizada para integração das funcionalidades em desenvolvimento  
-**feature**: branches criadas a partir da develop para desenvolvimento de novas funcionalidades  
+
+- **main**: contém a versão estável do sistema, pronta para entrega  
+- **develop**: utilizada para integração das funcionalidades em desenvolvimento  
+- **feature**: branches criadas a partir da develop para desenvolvimento de novas funcionalidades  
 
 Cada nova funcionalidade é desenvolvida em uma branch própria (feature), sendo posteriormente integrada à branch develop por meio de pull requests. Após validação, as alterações são promovidas para a branch main.
 
@@ -62,10 +63,10 @@ As tarefas são registradas como issues no GitHub, contendo descrição e respon
 ### Ferramentas
 
 As ferramentas empregadas no projeto são:
-**Editor de código**: Visual Studio Code
-**Ambiente de desenvolvimento mobile**: Expo (React Native)
-**Ferramentas de comunicação**: WhatsApp
-**Ferramentas de design de interface (wireframing)**: Figma
+- **Editor de código**: Visual Studio Code
+- **Ambiente de desenvolvimento mobile**: Expo (React Native)
+- **Ferramentas de comunicação**: WhatsApp
+- **Ferramentas de design de interface (wireframing)**: Figma
 
 O Visual Studio Code foi utilizado como editor de código por oferecer suporte eficiente ao desenvolvimento com JavaScript/TypeScript e integração com o ecossistema do React Native.
 
