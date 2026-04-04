@@ -1,87 +1,76 @@
 
 # Metodologia
 
-<span style="color:red">Pré-requisitos: <a href="2-Especificação do Projeto.md"> Documentação de Especificação</a></span>
+A metodologia adotada pelo grupo é baseada em práticas ágeis, com foco em organização incremental do desenvolvimento e colaboração contínua entre os membros da equipe.
+O projeto é desenvolvido utilizando uma abordagem iterativa, na qual as funcionalidades são implementadas em ciclos curtos, permitindo validações frequentes e ajustes ao longo do processo.
+A equipe utiliza ferramentas integradas para comunicação, versionamento de código e prototipação de interfaces, garantindo alinhamento entre os membros e rastreabilidade das atividades.
 
-Descreva aqui a metodologia de trabalho do grupo para atacar o problema. Definições sobre os ambiente de trabalho utilizados pela  equipe para desenvolver o projeto. Abrange a relação de ambientes utilizados, a estrutura para gestão do código fonte, além da definição do processo e ferramenta através dos quais a equipe se organiza (Gestão de Times).
+A gestão do código fonte é realizada por meio do GitHub, utilizando uma estratégia de branches para organização do desenvolvimento, enquanto a comunicação ocorre de forma assíncrona via WhatsApp.
 
 ## Relação de Ambientes de Trabalho
 
-Os artefatos do projeto são desenvolvidos a partir de diversas plataformas e a relação dos ambientes com seu respectivo propósito deverá ser apresentada em uma tabela que especifica que detalha Ambiente, Plataforma e Link de Acesso. 
-Nota: Vide documento modelo do estudo de caso "Portal de Notícias" e defina também os ambientes e frameworks que serão utilizados no desenvolvimento de aplicações móveis.
+A seguir, são apresentados os ambientes utilizados no desenvolvimento do projeto, juntamente com suas plataformas e respectivos propósitos:
+
+| Ambiente           | Plataforma             | Link de Acesso              | Propósito                                      |
+|--------------------|------------------------|------------------------------|-----------------------------------------------|
+| Desenvolvimento    | Expo (React Native)    | https://expo.dev/            | Desenvolvimento e execução do aplicativo mobile |
+| Editor de Código   | Visual Studio Code     | https://code.visualstudio.com/ | Escrita e manutenção do código fonte         |
+| Versionamento      | GitHub                 | https://github.com/          | Controle de versão e gestão do código         |
+| Prototipação       | Figma                  | https://www.figma.com/       | Criação das interfaces e wireframes           |
+| Comunicação        | WhatsApp               | https://www.whatsapp.com/    | Comunicação entre os membros da equipe        |
+
 
 ## Controle de Versão
 
-A ferramenta de controle de versão adotada no projeto foi o
-[Git](https://git-scm.com/), sendo que o [Github](https://github.com)
-foi utilizado para hospedagem do repositório.
+A ferramenta de controle de versão adotada no projeto foi o Git, com o GitHub sendo utilizado para hospedagem do repositório e gerenciamento do fluxo de desenvolvimento.
 
-O projeto segue a seguinte convenção para o nome de branches:
+O projeto segue uma estratégia de versionamento baseada em branches, organizada da seguinte forma:
+	•	main: contém a versão estável do sistema, pronta para entrega
+	•	develop: utilizada para integração das funcionalidades em desenvolvimento
+	•	feature/*: branches criadas a partir da develop para desenvolvimento de novas funcionalidades
 
-- `main`: versão estável já testada do software
-- `unstable`: versão já testada do software, porém instável
-- `testing`: versão em testes do software
-- `dev`: versão de desenvolvimento do software
+Cada nova funcionalidade é desenvolvida em uma branch própria (feature), sendo posteriormente integrada à branch develop por meio de pull requests. Após validação, as alterações são promovidas para a branch main.
 
-Quanto à gerência de issues, o projeto adota a seguinte convenção para
-etiquetas:
+Os commits seguem uma padronização descritiva, indicando claramente a alteração realizada (ex: feat: adiciona tela de login, fix: corrige validação de formulário).
 
-- `documentation`: melhorias ou acréscimos à documentação
-- `bug`: uma funcionalidade encontra-se com problemas
-- `enhancement`: uma funcionalidade precisa ser melhorada
-- `feature`: uma nova funcionalidade precisa ser introduzida
-
-Discuta como a configuração do projeto foi feita na ferramenta de versionamento escolhida. Exponha como a gerência de tags, merges, commits e branchs é realizada. Discuta como a gerência de issues foi realizada.
-
-> **Links Úteis**:
-> - [Microfundamento: Gerência de Configuração](https://pucminas.instructure.com/courses/87878/)
-> - [Tutorial GitHub](https://guides.github.com/activities/hello-world/)
-> - [Git e Github](https://www.youtube.com/playlist?list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA)
->  - [Comparando fluxos de trabalho](https://www.atlassian.com/br/git/tutorials/comparing-workflows)
-> - [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
-> - [The gitflow workflow - in less than 5 mins](https://www.youtube.com/watch?v=1SXpE08hvGs)
+A integração entre branches é realizada por meio de pull requests, permitindo revisão de código antes da incorporação das alterações.
 
 ## Gerenciamento de Projeto
 
 ### Divisão de Papéis
 
-Apresente a divisão de papéis entre os membros do grupo.
+A equipe utiliza metodologias ágeis, tendo escolhido o Scrum como base para definição do processo de desenvolvimento. A equipe está organizada da seguinte maneira:
 
-Exemplificação: A equipe utiliza metodologias ágeis, tendo escolhido o Scrum como base para definição do processo de desenvolvimento. A equipe está organizada da seguinte maneira:
-- Scrum Master: Felipe Domingos;
-- Product Owner: Rommel Carneiro;
-- Equipe de Desenvolvimento: Pedro Penna, Pedro Ivo, Rodrigo Richard;
-- Equipe de Design: Simone Nogueira.
-
-> **Links Úteis**:
-> - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
-> - [Os papéis do Scrum e a verdade sobre cargos nessa técnica](https://www.atlassian.com/br/agile/scrum/roles)
+* Scrum Master: Bruno Regis Borges da Costa Netto;
+* Product Owner: Marlene Laysa Souza de Aguiar Braga;
+* Equipe de Desenvolvimento: Ariel Nascimento, Bruno Regis, Graziele Lustosa, Marlene Aguiar, Luan Rodrigues, Paula Machado;
+* Equipe de Design: Simone Nogueira: Graziele Lustosa, Paula Machado;
 
 ### Processo
 
-Coloque  informações sobre detalhes da implementação do Scrum seguido pelo grupo. O grupo deverá fazer uso do recurso de gerenciamento de projeto oferecido pelo GitHub, que permite acompanhar o andamento do projeto, a execução das tarefas e o status de desenvolvimento da solução.
- 
-> **Links Úteis**:
-> - [Planejamento e Gestáo Ágil de Projetos](https://pucminas.instructure.com/courses/87878/pages/unidade-2-tema-2-utilizacao-de-ferramentas-para-controle-de-versoes-de-software)
-> - [Sobre quadros de projeto](https://docs.github.com/pt/issues/organizing-your-work-with-project-boards/managing-project-boards/about-project-boards)
-> - [Project management, made simple](https://github.com/features/project-management/)
-> - [Sobre quadros de projeto](https://docs.github.com/pt/github/managing-your-work-on-github/about-project-boards)
-> - [Como criar Backlogs no Github](https://www.youtube.com/watch?v=RXEy6CFu9Hk)
-> - [Tutorial Slack](https://slack.com/intl/en-br/)
+O desenvolvimento do projeto foi conduzido com base no framework ágil Scrum, adaptado à realidade do grupo.
+
+O trabalho está organizado em sprints, nas quais são definidos os objetivos e tarefas a serem entregues. No início de cada sprint, onde as funcionalidades são discutidas e priorizadas.
+
+As atividades foram gerenciadas utilizando o GitHub Projects, permitindo a visualização do fluxo de trabalho por meio de um quadro Kanban, com colunas como:
+	•	Backlog
+	•	Em desenvolvimento
+	•	Concluído
+
+As tarefas são registradas como issues no GitHub, contendo descrição e responsáveis, facilitando o acompanhamento do progresso e a divisão do trabalho.
 
 ### Ferramentas
 
 As ferramentas empregadas no projeto são:
+	•	Editor de código: Visual Studio Code
+	•	Ambiente de desenvolvimento mobile: Expo (React Native)
+	•	Ferramentas de comunicação: WhatsApp
+	•	Ferramentas de design de interface (wireframing): Figma
 
-- Editor de código.
-- Ferramentas de comunicação
-- Ferramentas de desenho de tela (_wireframing_)
+O Visual Studio Code foi utilizado como editor de código por oferecer suporte eficiente ao desenvolvimento com JavaScript/TypeScript e integração com o ecossistema do React Native.
 
-O editor de código foi escolhido porque ele possui uma integração com o sistema de versão. As ferramentas de comunicação utilizadas possuem integração semelhante e por isso foram selecionadas. Por fim, para criar diagramas utilizamos essa ferramenta por melhor captar as necessidades da nossa solução.
+O Expo foi utilizado como ambiente de desenvolvimento para aplicações mobile em React Native, permitindo a execução e testes do aplicativo de forma simplificada, sem a necessidade de configuração complexa de ambientes nativos (Android/iOS). Isso acelerou o desenvolvimento e facilitou a validação das funcionalidades.
 
-Liste quais ferramentas foram empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível.
- 
-> **Possíveis Ferramentas que auxiliarão no gerenciamento**: 
-> - [Slack](https://slack.com/)
-> - [Github](https://github.com/)
+O WhatsApp foi utilizado como principal ferramenta de comunicação devido à sua praticidade e rapidez na troca de informações entre os membros da equipe, facilitando alinhamentos ao longo do projeto.
+
+O Figma foi utilizado para criação de protótipos e definição das interfaces do sistema, permitindo validar a experiência do usuário antes da implementação e reduzir retrabalho.
