@@ -22,15 +22,11 @@ As referências abaixo irão auxiliá-lo na geração do artefato “Diagramas d
 
 ## Wireframes
 
-![Exemplo de Wireframe](img/wireframe-example.png)
+### RF-04 Agendamento 
+O sistema deve permitir que o usuário realize o agendamento de uma consulta médica a partir do perfil de um profissional. O fluxo de agendamento pode ser exibido em uma nova tela ou em formato de modal, contendo um calendário com dias indisponíveis e horários disponíveis para seleção. Após a escolha da data e do horário, o usuário deverá preencher um formulário com informações complementares, como nome do paciente, seleção do convênio, confirmação sobre ser ou não a primeira consulta e campo para observações adicionais.
 
-São protótipos usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante do layout de elementos fundamentais na interface.
- 
-> **Links Úteis**:
-> - [Protótipos vs Wireframes](https://www.nngroup.com/videos/prototypes-vs-wireframes-ux-projects/)
-> - [Ferramentas de Wireframes](https://rockcontent.com/blog/wireframes/)
-> - [MarvelApp](https://marvelapp.com/developers/documentation/tutorials/)
-> - [Figma](https://www.figma.com/)
-> - [Adobe XD](https://www.adobe.com/br/products/xd.html#scroll)
-> - [Axure](https://www.axure.com/edu) (Licença Educacional)
-> - [InvisionApp](https://www.invisionapp.com/) (Licença Educacional)
+
+<img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/4e61dbe0-f29e-4161-87b7-c92c3c95c57b" />
+<img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/8856c229-3c98-4e50-ad0e-69c75bc13d10" />
+<img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/3b7ffd75-42c4-40fc-a74f-07eb273c3d27" />
+<img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/41b1fd67-01db-4b09-b589-3fbdd355ec7b" />
