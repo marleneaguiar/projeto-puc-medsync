@@ -113,12 +113,13 @@ O processo 2 refere-se ao registro e acompanhamento do histórico médico do pac
 
 ## Indicadores de Desempenho
 
-Apresente aqui os principais indicadores de desempenho e algumas metas para o processo. Atenção: as informações necessárias para gerar os indicadores devem estar contempladas no diagrama de classe. Colocar no mínimo 5 indicadores. 
-
-Usar o seguinte modelo: 
-
-![Indicadores de Desempenho](img/02-indic-desemp.png)
-Obs.: todas as informações para gerar os indicadores devem estar no diagrama de classe a ser apresentado a posteriori. 
+| Indicador | Descrição | Objetivo | Cálculo | Fonte de Dados | Perspectiva |
+|----------|----------|----------|---------|----------------|-------------|
+| **Número de Consultas Agendadas** | Quantidade total de consultas com status "AGENDADA". | Medir o volume de utilização do sistema para marcação de consultas. | Contagem de consultas com status = AGENDADA. | Classe Consultas | Processos Internos |
+| **Taxa de Consultas Realizadas** | Percentual de consultas que foram efetivamente realizadas em relação às agendadas. | Avaliar a efetividade dos agendamentos e comparecimento dos pacientes. | (Consultas realizadas / Consultas agendadas) * 100. | Classe Consultas (status) | Clientes |
+| **Taxa de Cancelamento de Consultas** | Percentual de consultas canceladas em relação ao total de consultas. | Identificar problemas no agendamento ou desistência dos usuários. | (Consultas canceladas / Total de consultas) * 100. | Classe Consultas (status) | Processos Internos |
+| **Tempo Médio entre Agendamento e Consulta** | Tempo médio entre a data de criação do agendamento e a data da consulta. | Avaliar eficiência no atendimento e tempo de espera do paciente. | Média (data da consulta - data de agendamento). | Classe Consultas / Agenda | Processos Internos |
+| **Número de Consultas por Médico** | Quantidade de consultas realizadas por cada médico. | Avaliar a carga de trabalho e distribuição de atendimentos entre médicos. | Contagem de consultas agrupadas por médico. | Classes Consultas e Médico | Processos Internos | 
 
 ## Requisitos
 
