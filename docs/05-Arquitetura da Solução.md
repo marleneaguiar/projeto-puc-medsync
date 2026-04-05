@@ -17,7 +17,18 @@ As referências abaixo irão auxiliá-lo na geração do artefato “Diagrama de
 
 ## Modelo ER
 
-
+```mermaid
+erDiagram
+  CLINICA ||--o{ MEDICO : "(1,1) possui (0,N)"
+  MEDICO ||--o{ AGENDA : "(1,1) possui (0,N)"
+  AGENDA ||--o| CONSULTA : "(1,1) gera (0,1)"
+  PACIENTE ||--o{ CONSULTA : "(1,1) realiza (0,N)"
+  MEDICO ||--o{ CONSULTA : "(1,1) atende (0,N)"
+  CONSULTA ||--o{ HISTORICO_STATUS : "(1,1) registra (0,N)"
+  CONSULTA ||--o{ DOCUMENTO : "(1,1) anexa (0,N)"
+  CONSULTA ||--o| AVALIACAO : "(1,1) recebe (0,1)"
+  PACIENTE ||--o{ AVALIACAO : "(1,1) emite (0,N)"
+```
 
 ## Esquema Relacional
 
