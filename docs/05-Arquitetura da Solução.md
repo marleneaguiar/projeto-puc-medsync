@@ -34,7 +34,7 @@ erDiagram
 
 ## Esquema Relacional
 
-<img width="1378" height="548" alt="Image" src="https://github.com/user-attachments/assets/70df785c-d3ba-45a6-abb9-f2ab53474b8a" />
+<img width="1747" height="1972" alt="Image" src="https://github.com/user-attachments/assets/197ce373-0cfa-498a-b0f2-8c4241b13d61" />
 
 ## Modelo Físico
 
