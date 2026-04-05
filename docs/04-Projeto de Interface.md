@@ -56,5 +56,9 @@ O sistema deve permitir que o usuário acompanhe suas consultas já registradas 
 ### RF-06 Consulta de prescrições e documentos médicos
 O sistema deve permitir que o usuário visualize prescrições e documentos relacionados às consultas já realizadas. As prescrições devem ser apresentadas em formato de lista, com indicação de qual consulta originou cada receita ou documento. O sistema também deve permitir a abertura de arquivos em formatos visuais, como imagem ou PDF, simulando a experiência de leitura do documento dentro do aplicativo. Além disso, devem existir opções simuladas para compartilhamento ou download dos arquivos, bem como um mecanismo de busca para localizar prescrições específicas.
 
-<img width="2000" height="1500" alt="Image" src="https://github.com/user-attachments/assets/90bf6f47-d83e-4ab8-a99a-2008272e1988" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/101799c4-cea2-4ea3-8f4e-ae5a7c495d14" style="width: 248px; vertical-align: top;" />
+  <img src="https://github.com/user-attachments/assets/d281c49e-86a7-43c5-9412-d87aed1d23a6" style="width: 245px; vertical-align: top;" />
+  <img src="https://github.com/user-attachments/assets/a0247890-d2ab-4457-bd59-4200b2738099" style="width: 252px; vertical-align: top;" />
+</p>
 
