@@ -42,9 +42,24 @@ erDiagram
 
 ## Tecnologias Utilizadas
 
-Descreva aqui qual(is) tecnologias você vai usar para resolver o seu problema, ou seja, implementar a sua solução. Liste todas as tecnologias envolvidas, linguagens a serem utilizadas, serviços web, frameworks, bibliotecas, IDEs de desenvolvimento, e ferramentas.
+> **Figma:** Ferramenta online utilizada para prototipação e design das telas.
 
-Apresente também uma figura explicando como as tecnologias estão relacionadas ou como uma interação do usuário com o sistema vai ser conduzida, por onde ela passa até retornar uma resposta ao usuário.
+> **Visual Studio Code:** IDE gratuita de código aberto utilizada para desenvolvimento com Javascript Typescript e React Native.
+
+> **Git e GitHub:** Ferramentas utilizadas para versionamento de código e colaboração em equipe.
+
+> **React Native:**  React Native é um framework de código aberto criado pela Meta (anteriormente Facebook) que permite o desenvolvimento de aplicativos móveis nativos para iOS e Android utilizando JavaScript e a biblioteca React. 
+
+> **JavaScript/TypeScript:** Linguagens de programação utilizadas, javascript é a base de tudo e typescript é um superconjunto do JS que adiciona tipagem estática.
+
+> **JSON Server:** O JSON Server é uma ferramenta de código aberto que permite criar uma API REST falsa completa em segundos, sem a necessidade de programar o backend.
+
+> **Expo:** O Expo é um framework e uma plataforma open-source construída sobre o React Native que simplifica o desenvolvimento, a build e o deploy de aplicativos nativos para Android, iOS e web usando uma única base de código em JavaScript ou TypeScript.
+
+Esquema explicando como as tecnologias estão relacionadas:
+
+<img width="1088" height="992" alt="Image" src="https://github.com/user-attachments/assets/34fe43ee-44c3-4961-8cf2-ca771569930e" />
+
 
 ## Hospedagem
 
