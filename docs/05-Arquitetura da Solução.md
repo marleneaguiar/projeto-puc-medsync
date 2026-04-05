@@ -17,15 +17,11 @@ As referências abaixo irão auxiliá-lo na geração do artefato “Diagrama de
 
 ## Modelo ER
 
-<img width="1378" height="548" alt="Image" src="https://github.com/user-attachments/assets/70df785c-d3ba-45a6-abb9-f2ab53474b8a" />
+
 
 ## Esquema Relacional
 
-O Esquema Relacional corresponde à representação dos dados em tabelas juntamente com as restrições de integridade e chave primária.
- 
-As referências abaixo irão auxiliá-lo na geração do artefato “Esquema Relacional”.
-
-> - [Criando um modelo relacional - Documentação da IBM](https://www.ibm.com/docs/pt-br/cognos-analytics/10.2.2?topic=designer-creating-relational-model)
+<img width="1378" height="548" alt="Image" src="https://github.com/user-attachments/assets/70df785c-d3ba-45a6-abb9-f2ab53474b8a" />
 
 ## Modelo Físico
 
