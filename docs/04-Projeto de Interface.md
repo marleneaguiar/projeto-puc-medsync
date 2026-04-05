@@ -14,6 +14,11 @@ Visão geral da interação do usuário pelas telas do sistema e protótipo inte
 
 ## Wireframes
 
+### RF-01 Cadastro e Login de Usuário
+O sistema deve permitir que o usuário acesse o aplicativo por meio de funcionalidades de entrada e identificação. Esse requisito contempla a tela de login com validação dos campos informados, a tela de cadastro de novo usuário com validações e aplicação de máscara em campos como telefone e CPF opcional, o fluxo de recuperação de senha de forma simulada e a apresentação de um onboarding inicial composto por três telas em formato de carrossel.
+
+![Image](https://github.com/user-attachments/assets/941a38ee-5eec-469d-b4ff-eefa2b58eb66)
+
 ### RF-02 Catálogo de Médicos
 O sistema deve permitir que o usuário visualize e navegue pelo catálogo de médicos disponível na tela inicial do aplicativo. Esse catálogo deve apresentar os profissionais em formato de cartões, contendo informações como foto, especialidade, nota de avaliação, preço ou convênio aceito e disponibilidade. Além disso, o usuário deve poder pesquisar médicos por nome ou especialidade, aplicar filtros por especialidade e localização, ordenar os resultados por menor ou maior preço e visualizar uma seção com os médicos acessados recentemente.
 
