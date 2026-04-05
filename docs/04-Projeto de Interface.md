@@ -14,6 +14,13 @@ Visão geral da interação do usuário pelas telas do sistema e protótipo inte
 
 ## Wireframes
 
+### RF-02 Catálogo de Médicos
+O sistema deve permitir que o usuário visualize e navegue pelo catálogo de médicos disponível na tela inicial do aplicativo. Esse catálogo deve apresentar os profissionais em formato de cartões, contendo informações como foto, especialidade, nota de avaliação, preço ou convênio aceito e disponibilidade. Além disso, o usuário deve poder pesquisar médicos por nome ou especialidade, aplicar filtros por especialidade e localização, ordenar os resultados por menor ou maior preço e visualizar uma seção com os médicos acessados recentemente.
+
+<img width="288" height="640" alt="Frame 2 from Figma" src="https://github.com/user-attachments/assets/42439ddd-2867-4c8a-9202-23f4a814f2e6" />
+<img width="288" height="640" alt="Frame 3 from Figma" src="https://github.com/user-attachments/assets/dbdfdbc7-f017-4fa3-ab0c-60e13990b3f8" />
+
+
 ### RF-03 Perfil Médico
 O sistema deve permitir que o usuário acesse uma página de detalhes de cada médico selecionado no catálogo. Essa página deve apresentar informações organizadas em abas, incluindo dados sobre o profissional, agenda ou calendário de disponibilidade e localização de atendimento. Também devem ser exibidos recursos visuais e informativos complementares, como galeria de fotos e seção de perguntas frequentes. A página do médico deve ainda disponibilizar um botão de ação que direcione o usuário para o fluxo de agendamento de consulta.
 
