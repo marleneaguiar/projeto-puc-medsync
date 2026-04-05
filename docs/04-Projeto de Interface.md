@@ -22,3 +22,16 @@ O sistema deve permitir que o usuário realize o agendamento de uma consulta mé
 <img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/8856c229-3c98-4e50-ad0e-69c75bc13d10" />
 <img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/3b7ffd75-42c4-40fc-a74f-07eb273c3d27" />
 <img width="288" height="640" alt="Image" src="https://github.com/user-attachments/assets/41b1fd67-01db-4b09-b589-3fbdd355ec7b" />
+
+
+### RF-05 Gerenciamento das consultas do usuário
+O sistema deve permitir que o usuário acompanhe suas consultas já registradas no aplicativo em diferentes estados. Para isso, a funcionalidade deve apresentar abas separadas entre consultas próximas, passadas e canceladas. Cada consulta deve ser exibida em um cartão com informações como status, local, médico responsável e data e horário marcados. Ao acessar os detalhes de uma consulta, o usuário deve visualizar uma timeline representando sua evolução de status, como agendada, confirmada e realizada. Para consultas ativas, o sistema também deve permitir ações de reagendamento ou cancelamento.
+
+<img width="360" height="800" alt="Minhas consultas - Próximas" src="https://github.com/user-attachments/assets/5314d883-7102-4f13-8468-9c57eb026105" />
+<img width="360" height="800" alt="Minhas consultas - Detalhes" src="https://github.com/user-attachments/assets/1c31975b-e012-4496-a3ca-2668fc636dd3" />
+<img width="360" height="800" alt="Minhas consultas - Reagendar" src="https://github.com/user-attachments/assets/0d660f0c-f71d-4302-a7b1-859ef5341a12" />
+<img width="360" height="800" alt="Minhas consultas - cancelar" src="https://github.com/user-attachments/assets/4037204e-137c-4f51-aa38-b00c08572d91" />
+<img width="360" height="800" alt="Minhas consultas - Passadas" src="https://github.com/user-attachments/assets/5a0e1a6f-fac0-4656-a659-cd669d2f196a" />
+<img width="360" height="800" alt="Minhas consultas - Avaliar" src="https://github.com/user-attachments/assets/5af24002-edca-48f2-ae04-b13ddad3a693" />
+<img width="360" height="800" alt="Minhas consultas - Canceladas" src="https://github.com/user-attachments/assets/6f1201fd-a260-4bb8-b342-30b35171be71" />
+
