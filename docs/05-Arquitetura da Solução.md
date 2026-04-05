@@ -36,7 +36,7 @@ erDiagram
 
 ## Modelo Físico
 
-Entregar um arquivo banco.sql contendo os scripts de criação das tabelas do banco de dados. Este arquivo deverá ser incluído dentro da pasta src\bd.
+🔗 Arquivo disponível em: [medsync.sql](http://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2026-1-e3-proj-mov-t4-medsync/blob/main/src/banco/medsync.sql).
 
 ## Tecnologias Utilizadas
 
