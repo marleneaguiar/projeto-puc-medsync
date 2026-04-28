@@ -1,20 +1,21 @@
 import { StatusBar } from "expo-status-bar";
 import { StyleSheet, Text, View } from "react-native";
+import { Appbar, Provider as PaperProvider } from "react-native-paper";
+import Container from "./src/components/Container";
+import Header from "./src/components/Header";
+import Body from "./src/components/Body";
 
 export default function App() {
+
   return (
-    <View style={styles.container}>
-      <Text>Olá galera!!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <PaperProvider>
+      <Container>
+        <Header title={'Página Inicial'}/>
+        <Body>
+          <Text>Olá galera!!</Text>
+          <StatusBar style="auto" />
+        </Body>
+     </Container>
+    </PaperProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-});
