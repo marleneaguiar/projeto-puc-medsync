@@ -1,12 +1,55 @@
-import { View, Text, StyleSheet, ScrollView } from "react-native";
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  TextInput,
+  Pressable,
+} from "react-native";
+
+import { Ionicons } from "@expo/vector-icons";
 import CardCatalog from "../components/CardCatalog";
 import Tittle from "../components/Tittle";
 
 function SearchInput() {
   return (
-    <View>
-      <Text>Buscar médico</Text>
+    <View style={styles.header}>
+      <View style={styles.searchBox}>
+        <Ionicons name="search" size={15} color="#9999" />
+        <TextInput placeholder="Buscar médico" style={styles.input} />
+      </View>
+      <Pressable>
+        <Ionicons name="menu" size={24} color="#5dade2" />
+      </Pressable>
     </View>
+  );
+}
+
+function Filters() {
+  return (
+    <ScrollView
+      horizontal
+      showsHorizontalScrollIndicator={false}
+      contentContainerStyle={styles.content}
+    >
+      <View style={styles.headerFilters}>
+        <View style={styles.filterSelected}>
+          <Text style={styles.filterSelectedText}>Todos</Text>
+        </View>
+        <View style={styles.filter}>
+          <Text>pediatria</Text>
+        </View>
+        <View style={styles.filter}>
+          <Text>dentista</Text>
+        </View>
+        <View style={styles.filter}>
+          <Text>cardiologista</Text>
+        </View>
+        <View style={styles.filter}>
+          <Text>ortopedista</Text>
+        </View>
+      </View>
+    </ScrollView>
   );
 }
 
@@ -15,6 +58,7 @@ export default function HomeScreen() {
     <View style={styles.container}>
       <Tittle />
       <SearchInput />
+      <Filters />
       <ScrollView contentContainerStyle={styles.content}>
         <CardCatalog />
         <CardCatalog />
@@ -33,5 +77,80 @@ const styles = StyleSheet.create({
 
   content: {
     gap: 8,
+  },
+
+  header: {
+    flexDirection: "row",
+    paddingVertical: 13,
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+
+  headerFilters: {
+    flexDirection: "row",
+    paddingVertical: 13,
+    justifyContent: "space-between",
+    alignItems: "center",
+    gap: 10,
+  },
+
+  headerfilters: {
+    flexDirection: "row",
+    paddingLeft: 13,
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+
+  input: {
+    height: 40,
+    borderWidth: 1,
+    borderColor: "#ccc",
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    backgroundColor: "#fff",
+  },
+
+  searchBox: {
+    flexDirection: "row",
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: "#ddd",
+    borderRadius: 10,
+    paddingHorizontal: 12,
+    height: 44,
+    backgroundColor: "#fff",
+    width: "90%",
+  },
+
+  input: {
+    flex: 1,
+    marginLeft: 8,
+  },
+
+  filterSelected: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    borderRadius: 100,
+    paddingHorizontal: 15,
+    height: 30,
+    backgroundColor: "#5dade2",
+    color: "#fff",
+  },
+
+  filterSelectedText: {
+    color: "#fff",
+  },
+
+  filter: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: "#ddd",
+    borderRadius: 100,
+    paddingHorizontal: 15,
+    height: 30,
+    backgroundColor: "#fff",
   },
 });
