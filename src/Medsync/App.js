@@ -4,18 +4,20 @@ import { Appbar, Provider as PaperProvider } from "react-native-paper";
 import Container from "./src/components/Container";
 import Header from "./src/components/Header";
 import Body from "./src/components/Body";
+import CatalogScreen from "../Medsync/src/screens/CatalogScreen";
 
 export default function App() {
-
   return (
     <PaperProvider>
       <Container>
-        <Header title={'Página Inicial'}/>
+        <Header title={"Página Inicial"} />
         <Body>
-          <Text>Olá galera!!</Text>
+          <View>
+            <CatalogScreen />
+          </View>
           <StatusBar style="auto" />
         </Body>
-     </Container>
+      </Container>
     </PaperProvider>
   );
 }
