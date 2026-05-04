@@ -68,7 +68,7 @@ const AgendamentoModal = () => {
                 onPress2={handleNext}
                 isLast={isLast}
               />
-            </View>            
+            </View>
           </View>
         </View>
       </Modal>
@@ -92,7 +92,7 @@ const styles = StyleSheet.create({
     width: "100%",
   },
   modalView: {
-    width: '90%', 
+    width: "90%",
     margin: 20,
     backgroundColor: "white",
     borderRadius: 20,
@@ -112,6 +112,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 10,
     elevation: 2,
+    width: "90%",
   },
   textStyle: {
     color: "white",

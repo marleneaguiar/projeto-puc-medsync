@@ -1,8 +1,5 @@
 import React, { useState } from "react";
-import { StyleSheet, View} from "react-native";
-import { Avatar } from "react-native-paper";
 
-import React from "react";
 import { StyleSheet, View, ScrollView, Text } from "react-native";
 import { Avatar, List } from "react-native-paper";
 import { Calendar } from "react-native-calendars";
@@ -15,6 +12,8 @@ const PerfilMedico = () => {
   const fotoUsuario = null;
 
   return (
+    <>
+    
     <Container>
       <Header title="Perfil Médico" onBack={() => {}} />
       <View style={styles.perfil}>
@@ -25,7 +24,7 @@ const PerfilMedico = () => {
         )}
       </View>
       
-      <AgendamentoModal/>
+      
 
       
     </Container>
@@ -41,18 +40,7 @@ const PerfilMedico = () => {
             )}
           </View>
         </View>
-        <List.Accordion
-          title="Agendar Consulta"
-          titleStyle={{ textAlign: "center", color: "#f1f1f1", width: "100%" }}
-          left={(props) => <List.Icon {...props} />}
-          style={styles.cardCalendario}
-        >
-          <Calendar
-            onDayPress={(day) => {
-              console.log("Data selecionada:", day.dateString);
-            }}
-          />
-        </List.Accordion>
+        <AgendamentoModal/>
         <List.Section>
           <View style={styles.card}>
             <List.Accordion
@@ -254,6 +242,7 @@ const PerfilMedico = () => {
         </List.Section>
       </Container>
     </ScrollView>
+    </>
   );
 };
 
