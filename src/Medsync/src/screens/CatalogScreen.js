@@ -10,13 +10,19 @@ import {
 import { Ionicons } from "@expo/vector-icons";
 import CardCatalog from "../components/CardCatalog";
 import Tittle from "../components/Tittle";
+import { doctors } from "../data/doctors";
 
 function SearchInput() {
   return (
     <View style={styles.header}>
       <View style={styles.searchBox}>
         <Ionicons name="search" size={15} color="#9999" />
-        <TextInput placeholder="Buscar médico" style={styles.input} />
+        <TextInput
+          placeholder="Buscar médico"
+          style={styles.input}
+          keyboardType="default"
+          returnKeyType="search"
+        />
       </View>
       <Pressable>
         <Ionicons name="menu" size={24} color="#5dade2" />
@@ -59,10 +65,11 @@ export default function HomeScreen() {
       <Tittle />
       <SearchInput />
       <Filters />
+
       <ScrollView contentContainerStyle={styles.content}>
-        <CardCatalog />
-        <CardCatalog />
-        <CardCatalog />
+        {doctors.map((doctor) => (
+          <CardCatalog key={doctor.id} doctor={doctor} />
+        ))}
       </ScrollView>
     </View>
   );
@@ -71,7 +78,7 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     paddingHorizontal: 32,
-    paddingVertical: 20,
+    paddingVertical: 15,
     backgroundColor: "fff",
   },
 

@@ -2,18 +2,15 @@ import { View, Text, StyleSheet, Image } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import Tittle from "./Tittle";
 
-export default function CardCatalog() {
+export default function CardCatalog({ doctor }) {
   return (
     <View style={styles.card}>
       <View style={styles.row}>
-        <Image
-          source={require("../../assets/doctor.avif")}
-          style={styles.image}
-        />
+        <Image source={doctor.image} style={styles.image} />
         <View style={styles.column}>
-          <Text style={styles.name}>Dra. Lígia Barbosa</Text>
+          <Text style={styles.name}>{doctor.name}</Text>
           <View style={styles.rowLocation}>
-            <Text style={styles.specialty}>Pediatria |</Text>
+            <Text style={styles.specialty}>{doctor.specialty} |</Text>
             <View style={styles.rowStars}>
               <Ionicons name="star" size={8} color="#FFD700" />
               <Ionicons name="star" size={8} color="#FFD700" />
@@ -25,10 +22,10 @@ export default function CardCatalog() {
           <Text style={styles.description}>
             Disponível para atendimento em:
           </Text>
-          <Text style={styles.disponibilidade}>Seg-Sex 1PM - 7PM</Text>
+          <Text style={styles.disponibilidade}>{doctor.availability}</Text>
           <View style={styles.rowLocation}>
             <Ionicons name="location-outline" size={14} color="gray" />
-            <Text style={styles.localizacao}>São Paulo - SP</Text>
+            <Text style={styles.localizacao}>{doctor.city}</Text>
           </View>
         </View>
       </View>
