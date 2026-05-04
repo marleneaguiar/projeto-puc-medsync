@@ -85,11 +85,8 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Tittle />
-
       <SearchInput value={search} onChangeText={setSearch} />
-
       <Filters />
-
       <ScrollView contentContainerStyle={styles.content}>
         {filteredDoctors.map((doctor) => (
           <CardCatalog key={doctor.id} doctor={doctor} />
