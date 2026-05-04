@@ -15,7 +15,7 @@ export const doctors = [
     city: "Rio de Janeiro - RJ",
     rating: 5,
     availability: "Seg-Sex 09h - 17h",
-    image: require("../../assets/doctor.avif"),
+    image: require("../../assets/doctor2.avif"),
   },
 
   {
@@ -25,7 +25,7 @@ export const doctors = [
     city: "Juiz de Fora - MG",
     rating: 5,
     availability: "Seg-Sex 09h - 17h",
-    image: require("../../assets/doctor.avif"),
+    image: require("../../assets/doctor3.avif"),
   },
 
   {
@@ -35,6 +35,6 @@ export const doctors = [
     city: "Vitória - ES",
     rating: 5,
     availability: "Seg-Sex 09h - 17h",
-    image: require("../../assets/doctor.avif"),
+    image: require("../../assets/doctor4.avif"),
   },
 ];
