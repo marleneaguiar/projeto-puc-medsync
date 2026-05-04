@@ -14,7 +14,7 @@ export const doctors = [
     specialty: "Cardiologia",
     city: "Rio de Janeiro - RJ",
     rating: 5,
-    availability: "Seg-Sex 09h - 17h",
+    availability: "Seg-Qui 09h - 13h",
     image: require("../../assets/doctor2.avif"),
   },
 
@@ -24,7 +24,7 @@ export const doctors = [
     specialty: "Ortopedista",
     city: "Juiz de Fora - MG",
     rating: 5,
-    availability: "Seg-Sex 09h - 17h",
+    availability: "Ter-Sab 10h - 17h",
     image: require("../../assets/doctor3.avif"),
   },
 
@@ -34,7 +34,7 @@ export const doctors = [
     specialty: "Dentista",
     city: "Vitória - ES",
     rating: 5,
-    availability: "Seg-Sex 09h - 17h",
+    availability: "Qua-Sex 09h - 18h",
     image: require("../../assets/doctor4.avif"),
   },
 ];
