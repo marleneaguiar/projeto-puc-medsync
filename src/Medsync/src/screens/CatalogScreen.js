@@ -33,7 +33,17 @@ function SearchInput({ value, onChangeText }) {
   );
 }
 
+const filterOptions = [
+  "Todos",
+  "pediatria",
+  "dentista",
+  "cardiologista",
+  "ortopedista",
+];
+
 function Filters() {
+  const [selected, setSelected] = useState("Todos");
+
   return (
     <ScrollView
       horizontal
@@ -41,21 +51,25 @@ function Filters() {
       contentContainerStyle={styles.content}
     >
       <View style={styles.headerFilters}>
-        <View style={styles.filterSelected}>
-          <Text style={styles.filterSelectedText}>Todos</Text>
-        </View>
-        <View style={styles.filter}>
-          <Text>pediatria</Text>
-        </View>
-        <View style={styles.filter}>
-          <Text>dentista</Text>
-        </View>
-        <View style={styles.filter}>
-          <Text>cardiologista</Text>
-        </View>
-        <View style={styles.filter}>
-          <Text>ortopedista</Text>
-        </View>
+        {filterOptions.map((item) => {
+          const isSelected = selected === item;
+
+          return (
+            <Pressable
+              key={item}
+              onPress={() => setSelected(item)}
+              style={isSelected ? styles.filterSelected : styles.filter}
+            >
+              <Text
+                style={
+                  isSelected ? styles.filterSelectedText : styles.filterText
+                }
+              >
+                {item}
+              </Text>
+            </Pressable>
+          );
+        })}
       </View>
     </ScrollView>
   );
@@ -169,5 +183,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 15,
     height: 30,
     backgroundColor: "#fff",
+  },
+
+  filterText: {
+    color: "#333",
   },
 });
