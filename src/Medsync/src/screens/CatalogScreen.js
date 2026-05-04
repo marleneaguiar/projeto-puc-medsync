@@ -6,13 +6,13 @@ import {
   TextInput,
   Pressable,
 } from "react-native";
-
+import { useState } from "react";
 import { Ionicons } from "@expo/vector-icons";
 import CardCatalog from "../components/CardCatalog";
 import Tittle from "../components/Tittle";
 import { doctors } from "../data/doctors";
 
-function SearchInput() {
+function SearchInput({ value, onChangeText }) {
   return (
     <View style={styles.header}>
       <View style={styles.searchBox}>
@@ -20,10 +20,12 @@ function SearchInput() {
         <TextInput
           placeholder="Buscar médico"
           style={styles.input}
-          keyboardType="default"
+          value={value}
+          onChangeText={onChangeText}
           returnKeyType="search"
         />
       </View>
+
       <Pressable>
         <Ionicons name="menu" size={24} color="#5dade2" />
       </Pressable>
@@ -60,14 +62,22 @@ function Filters() {
 }
 
 export default function HomeScreen() {
+  const [search, setSearch] = useState("");
+
+  const filteredDoctors = doctors.filter((doctor) =>
+    doctor.name.toLowerCase().includes(search.toLowerCase()),
+  );
+
   return (
     <View style={styles.container}>
       <Tittle />
-      <SearchInput />
+
+      <SearchInput value={search} onChangeText={setSearch} />
+
       <Filters />
 
       <ScrollView contentContainerStyle={styles.content}>
-        {doctors.map((doctor) => (
+        {filteredDoctors.map((doctor) => (
           <CardCatalog key={doctor.id} doctor={doctor} />
         ))}
       </ScrollView>
