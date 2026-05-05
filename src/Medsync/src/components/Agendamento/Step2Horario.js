@@ -7,7 +7,7 @@ import {
   StyleSheet,
 } from "react-native";
 import Cabecalho from "./Cabecalho";
-
+import { formatarData } from "./Formatter";
 const horarios = [
   { time: "08:00", available: true },
   { time: "08:30", available: false },
@@ -38,7 +38,7 @@ const Step2Horario = ({ formData, setFormData }) => {
         medico={"Dr Carlos Almeida"}
         especialidade={"Cardiologista"}
       />
-      <Text style={styles.data}>Sexta Feira, 19 de abril, 2026</Text>
+      <Text style={styles.data}>{formatarData(formData.data)}</Text>
 
       <Text style={{ margin: 16, fontSize: 16 }}>Selecione um horário:</Text>
       <FlatList

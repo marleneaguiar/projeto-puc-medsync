@@ -13,7 +13,7 @@ const Step3Detalhes = ({ formData, setFormData }) => {
 
   const [primeiraConsulta, setPrimeiraConsulta] = useState("sim");
 
-  const [value, setValue] = useState("first");
+  const [convenio, setConvenio] = useState(null);
 
   const [open, setOpen] = useState(false);
   const [items, setItems] = useState([
@@ -35,8 +35,10 @@ const Step3Detalhes = ({ formData, setFormData }) => {
           <Text>Nome do paciente</Text>
           <TextInput
             style={styles.textInput}
-            onChangeText={onChangeNomeText}
-            value={nomeText}
+            onChangeText={(value) =>
+              setFormData((prev) => ({ ...prev, nome: value }))
+            }
+            value={formData.nome ?? nomeText}
             placeholder="Nome do paciente"
           />
         </View>
@@ -45,14 +47,15 @@ const Step3Detalhes = ({ formData, setFormData }) => {
           <Text>Convênio</Text>
           <DropDownPicker
             open={open}
-            value={formData.tipo}
+            value={convenio}
             items={items}
             setOpen={setOpen}
             setItems={setItems}
+            setValue={setConvenio}
             onChangeValue={(value) =>
-              setFormData((prev) => ({ ...prev, tipo: value }))
+              setFormData((prev) => ({ ...prev, convenio: value }))
             }
-            placeholder="Selecione um tipo..."
+            placeholder="Selecione um convênio..."
             style={styles.dropdown}
             style={{ borderColor: "#5DADE2" }} // borda do campo fechado
             dropDownContainerStyle={{ borderColor: "#5DADE2" }} // borda da lista aberta
@@ -66,8 +69,12 @@ const Step3Detalhes = ({ formData, setFormData }) => {
               <RadioButton.Item
                 label="Sim"
                 value="sim"
-                status={primeiraConsulta === "sim" ? "checked" : "unchecked"}
-                onPress={() => setPrimeiraConsulta("sim")}
+                status={
+                  formData.primeiraConsulta === "sim" ? "checked" : "unchecked"
+                }
+                onPress={() =>
+                  setFormData((prev) => ({ ...prev, primeiraConsulta: "sim" }))
+                }
                 color="green"
               />
             </View>
@@ -75,8 +82,12 @@ const Step3Detalhes = ({ formData, setFormData }) => {
               <RadioButton.Item
                 label="Não"
                 value="nao"
-                status={primeiraConsulta === "nao" ? "checked" : "unchecked"}
-                onPress={() => setPrimeiraConsulta("nao")}
+                status={
+                  formData.primeiraConsulta === "nao" ? "checked" : "unchecked"
+                }
+                onPress={() =>
+                  setFormData((prev) => ({ ...prev, primeiraConsulta: "nao" }))
+                }
                 color="red"
               />
             </View>
@@ -87,9 +98,11 @@ const Step3Detalhes = ({ formData, setFormData }) => {
           <Text>Comentários</Text>
           <TextInput
             style={styles.inputComment}
-            onChangeText={onChangeComment}
+            onChangeText={(value) =>
+              setFormData((prev) => ({ ...prev, comment: value }))
+            }
             placeholder="Comentários sobre a consulta"
-            value={comment}
+            value={formData.comment ?? comment}
             multiline={true}
           />
         </View>

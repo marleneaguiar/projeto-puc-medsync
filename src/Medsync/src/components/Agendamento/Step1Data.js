@@ -2,6 +2,7 @@ import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 import { Calendar } from "react-native-calendars";
 
+import { formatarData } from "./Formatter";
 import Cabecalho from "./Cabecalho";
 
 const Step1Data = ({ formData, setFormData }) => {
@@ -34,7 +35,7 @@ const Step1Data = ({ formData, setFormData }) => {
           />
           {formData.data && (
             <Text style={styles.selectedText}>
-              Data selecionada: {formData.data}
+              Data selecionada: {formatarData(formData.data)}
             </Text>
           )}
         </View>
