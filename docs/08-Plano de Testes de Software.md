@@ -20,6 +20,12 @@ Por exemplo:
 | Objetivo do Teste 	| Verificar se o usuário consegue realizar login. |
 | Passos 	| - Acessar o navegador <br> - Informar o endereço do site https://adota-pet.herokuapp.com/src/index.html<br> - Clicar no botão "Entrar" <br> - Preencher o campo de e-mail <br> - Preencher o campo da senha <br> - Clicar em "Login" |
 |Critério de Êxito | - O login foi realizado com sucesso. |
+|  	|  	|
+| Caso de Teste 	| CT03 – Buscar médico no catálogo	|
+|Requisito Associado | RF-002	- O aplicativo deve permitir que o usuário visualize e navegue pelo catálogo de médicos disponível na tela inicial do aplicativo. Esse catálogo deve apresentar os profissionais em formato de cartões, contendo informações como foto, especialidade, nota de avaliação, preço ou convênio aceito e disponibilidade. Além disso, o usuário deve poder pesquisar médicos por nome ou especialidade, aplicar filtros por especialidade e localização. |
+| Objetivo do Teste 	| Verificar se o usuário consegue visualizar os médicos disponíveis e suas informações, buscar por um médico - nome - . |
+| Passos 	| - Rodar o projeto <br> - A página em questão é o arquivo: CatalogScreen <br> - Clicar no input "Buscar médico" <br> - Digitar o nome do médico no teclado mobile |
+|Critério de Êxito | - Ao buscar o nome do médico o usuário pode visualizar o resultado da busca. |
 
  
 > **Links Úteis**:
