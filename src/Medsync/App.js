@@ -1,12 +1,14 @@
 import { StatusBar } from "expo-status-bar";
 import { StyleSheet, Text, View } from "react-native";
 import {
-  Appbar,
   Provider as PaperProvider,
   DefaultTheme,
 } from "react-native-paper";
 
-import Home from "./src/Pages/Home";
+import Container from "./src/components/Container";
+import Header from "./src/components/Header";
+import Body from "./src/components/Body";
+import CatalogScreen from "./src/screens/CatalogScreen";
 
 const theme = {
   ...DefaultTheme,
@@ -19,7 +21,15 @@ const theme = {
 export default function App() {
   return (
     <PaperProvider theme={theme}>
-      <Home />
+      <Container>
+        <Header title="Página Inicial" />
+        <Body>
+          <View>
+            <CatalogScreen />
+          </View>
+          <StatusBar style="auto" />
+        </Body>
+      </Container>
     </PaperProvider>
   );
 }
