@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "doctorName": "Dr. João Silva",
+    "specialty": "Clínico Geral",
+    "documentType": "Receita médica",
+    "date": "2026-04-10",
+    "docFormat": "pdf",
+    "fileName": "receita_joao_2026-04-10.pdf"
+  },
+  {
+    "id": "2",
+    "doctorName": "Dra. Ana Pereira",
+    "specialty": "Cardiologia",
+    "documentType": "Laudo de exame",
+    "date": "2026-03-22",
+    "docFormat": "image",
+    "imageUrl": "https://via.placeholder.com/600x800.png?text=Exame+Ana+Pereira"
+  },
+  {
+    "id": "3",
+    "doctorName": "Dr. Carlos Mendes",
+    "specialty": "Pediatria",
+    "documentType": "Receita médica",
+    "date": "2026-02-15",
+    "docFormat": "image",
+    "imageUrl": "https://via.placeholder.com/600x800.png?text=Receita+Carlos+Mendes"
+  },
+  {
+    "id": "4",
+    "doctorName": "Dra. Marina Costa",
+    "specialty": "Dermatologia",
+    "documentType": "Relatório",
+    "date": "2025-12-02",
+    "docFormat": "pdf",
+    "fileName": "relatorio_marina_2025-12-02.pdf"
+  }
+]
