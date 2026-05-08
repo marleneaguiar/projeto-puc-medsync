@@ -1,16 +1,28 @@
 import { StatusBar } from "expo-status-bar";
 import { StyleSheet, Text, View } from "react-native";
-import { Appbar, Provider as PaperProvider } from "react-native-paper";
+import {
+  Provider as PaperProvider,
+  DefaultTheme,
+} from "react-native-paper";
+
 import Container from "./src/components/Container";
 import Header from "./src/components/Header";
 import Body from "./src/components/Body";
-import CatalogScreen from "../Medsync/src/screens/CatalogScreen";
+import CatalogScreen from "./src/screens/CatalogScreen";
+
+const theme = {
+  ...DefaultTheme,
+  colors: {
+    ...DefaultTheme.colors,
+    primary: "#5DADE2",
+  },
+};
 
 export default function App() {
   return (
-    <PaperProvider>
+    <PaperProvider theme={theme}>
       <Container>
-        <Header title={"Página Inicial"} />
+        <Header title="Página Inicial" />
         <Body>
           <View>
             <CatalogScreen />

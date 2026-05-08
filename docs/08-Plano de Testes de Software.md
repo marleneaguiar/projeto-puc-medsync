@@ -15,11 +15,23 @@ Por exemplo:
 | Passos 	| - Acessar o navegador <br> - Informar o endereço do site https://adota-pet.herokuapp.com/src/index.html<br> - Clicar em "Criar conta" <br> - Preencher os campos obrigatórios (e-mail, nome, sobrenome, celular, CPF, senha, confirmação de senha) <br> - Aceitar os termos de uso <br> - Clicar em "Registrar" |
 |Critério de Êxito | - O cadastro foi realizado com sucesso. |
 |  	|  	|
-| Caso de Teste 	| CT02 – Efetuar login	|
+| **Caso de Teste** 	| **CT02 – Efetuar login**	|
 |Requisito Associado | RF-00Y	- A aplicação deve possuir opção de fazer login, sendo o login o endereço de e-mail. |
 | Objetivo do Teste 	| Verificar se o usuário consegue realizar login. |
 | Passos 	| - Acessar o navegador <br> - Informar o endereço do site https://adota-pet.herokuapp.com/src/index.html<br> - Clicar no botão "Entrar" <br> - Preencher o campo de e-mail <br> - Preencher o campo da senha <br> - Clicar em "Login" |
 |Critério de Êxito | - O login foi realizado com sucesso. |
+|  	|  	|
+| **Caso de Teste** 	| **CT03 – Buscar médico no catálogo**	|
+|Requisito Associado | RF-002	- O aplicativo deve permitir que o usuário visualize e navegue pelo catálogo de médicos disponível na tela inicial do aplicativo. Esse catálogo deve apresentar os profissionais em formato de cartões, contendo informações como foto, especialidade, nota de avaliação, preço ou convênio aceito e disponibilidade. Além disso, o usuário deve poder pesquisar médicos por nome ou especialidade, aplicar filtros por especialidade e localização. |
+| Objetivo do Teste 	| Verificar se o usuário consegue visualizar os médicos disponíveis e suas informações, buscar por um médico - nome - . |
+| Passos 	| - Rodar o projeto <br> - A página em questão é o arquivo: CatalogScreen <br> - Clicar no input "Buscar médico" <br> - Digitar o nome do médico no teclado mobile |
+|Critério de Êxito | - Ao buscar o nome do médico o usuário pode visualizar o resultado da busca. |
+|  	|  	|
+| **Caso de Teste** 	| **CT05 – Agendar consulta**	|
+|Requisito Associado | RF-004	-O sistema deve permitir que o usuário realize o agendamento de uma consulta médica a partir do perfil de um profissional. O fluxo de agendamento pode ser exibido em uma nova tela ou em formato de modal, contendo um calendário com dias indisponíveis e horários disponíveis para seleção. Após a escolha da data e do horário, o usuário deverá preencher um formulário com informações complementares, como nome do paciente, seleção do convênio, confirmação sobre ser ou não a primeira consulta e campo para observações adicionais. |
+| Objetivo do Teste 	| Checar o funcionamento do formulário e confirmar a criação de um novo agendamento de consulta vínculado ao médico escolhido e o usuário logado. |
+| Passos 	| - Clicar no botão "Novo Agendamento" na página do profissional <br> - Selecionar a data e avançar <br> - Selecionar um horário disponível e avançar <br> - Preencher os campos do formulário e avançar <br> - Confirmar os dados preenchidos e clicar no botão confirmar <br> - Ir até a listagem de agendamentos e confirmar o agendamento |
+|Critério de Êxito | - A sequência de passos de agendamento deve funcionar, os dados preenchidos devem condizer com a confirmação, e ao confirmar o agendamento deve aparecer na listagem. |
 
  
 > **Links Úteis**:
