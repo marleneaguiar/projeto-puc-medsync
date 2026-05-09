@@ -27,6 +27,12 @@ Por exemplo:
 | Passos 	| - Rodar o projeto <br> - A página em questão é o arquivo: CatalogScreen <br> - Clicar no input "Buscar médico" <br> - Digitar o nome do médico no teclado mobile |
 |Critério de Êxito | - Ao buscar o nome do médico o usuário pode visualizar o resultado da busca. |
 |  	|  	|
+| **Caso de Teste** 	| **CT04 – Visualizar Informações médicas**	|
+|Requisito Associado | RF-003	- O sistema deve permitir que o usuário acesse uma página de detalhes de cada médico selecionado no catálogo. Essa página deve apresentar informações organizadas em abas, incluindo dados sobre o profissional, agenda ou calendário de disponibilidade e localização de atendimento. Também devem ser exibidos recursos visuais e informativos complementares, como galeria de fotos e seção de perguntas frequentes. A página do médico deve ainda disponibilizar um botão de ação que direcione o usuário para o fluxo de agendamento de consulta. |
+| Objetivo do Teste 	| Verificar se o usuário consegue visualizar o perfil médico correspondente e suas informações. |
+| Passos 	| - Rodar o projeto <br> - A partir da página buscar médico, clique em um card <br> - Dentro do perfil médico, abra os cards <br> - Verifique a persistencia de dados |
+|Critério de Êxito | - Ao entrar em um card o usuário deve visualizar os dados correspondentes do médico selecionado. |
+|  	|  	|
 | **Caso de Teste** 	| **CT05 – Agendar consulta**	|
 |Requisito Associado | RF-004	-O sistema deve permitir que o usuário realize o agendamento de uma consulta médica a partir do perfil de um profissional. O fluxo de agendamento pode ser exibido em uma nova tela ou em formato de modal, contendo um calendário com dias indisponíveis e horários disponíveis para seleção. Após a escolha da data e do horário, o usuário deverá preencher um formulário com informações complementares, como nome do paciente, seleção do convênio, confirmação sobre ser ou não a primeira consulta e campo para observações adicionais. |
 | Objetivo do Teste 	| Checar o funcionamento do formulário e confirmar a criação de um novo agendamento de consulta vínculado ao médico escolhido e o usuário logado. |
