@@ -16,15 +16,22 @@ import Step1Data from "./Step1Data";
 import Step2Horario from "./Step2Horario";
 import Step3Detalhes from "./Step3Detalhes";
 import Step4Confirmacao from "./Step4Confirmacao";
+import Cabecalho from "./Cabecalho";
 
 const STEPS = [Step1Data, Step2Horario, Step3Detalhes, Step4Confirmacao];
+const STEPTITLE = [
+  "Selecione uma data",
+  "Escolha um horário",
+  "Forneça detalhes",
+  "Confirme seu agendamento",
+];
 
 // --- Componente principal ---
-const AgendamentoModal = () => {
+const AgendamentoModal = ({doctor}) => {
   const [modalVisible, setModalVisible] = useState(false);
   const [currentStep, setCurrentStep] = useState(0);
   const [formData, setFormData] = useState({ data: null, horario: null });
-
+  const StepTitle = STEPTITLE[currentStep];
   const StepComponent = STEPS[currentStep];
   const isFirst = currentStep === 0;
   const isLast = currentStep === STEPS.length - 1;
@@ -80,7 +87,11 @@ const AgendamentoModal = () => {
         <View style={styles.centeredView}>
           <View style={styles.modalView}>
             {/* Conteúdo do passo atual */}
-            <StepComponent formData={formData} setFormData={setFormData} />
+            
+            <View style={{ flexDirection: "column" }}>
+              <Cabecalho title={StepTitle} medico={doctor.name} especialidade={doctor.specialty}/>
+              <StepComponent formData={formData} setFormData={setFormData} />
+            </View>
 
             {/* Botões de navegação */}
             <View style={{ alignSelf: "center", marginTop: 10 }}>

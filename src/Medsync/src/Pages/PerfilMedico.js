@@ -8,9 +8,15 @@ import Container from "../components/Container";
 import Header from "../components/Header";
 import AgendamentoModal from "../components/Agendamento/AgendamentoModal";
 
-const PerfilMedico = () => {
-  const fotoUsuario = null;
+import { doctors } from "../data/doctors";
 
+import { useNavigation } from "@react-navigation/native";
+
+const PerfilMedico = ({ route }) => {
+  const fotoUsuario = null;
+  const { id } = route.params;
+  const doctor = doctors.find((d) => d.id === id);
+  const navigation = useNavigation();
   return (
     <>
     
@@ -30,7 +36,7 @@ const PerfilMedico = () => {
     </Container>
     <ScrollView contentContainerStyle={styles.scroll}>
       <Container>
-        <Header title="Perfil Médico" onBack={() => {}} />
+        <Header title="Perfil Médico" onBack={() => navigation.goBack()} />
         <View style={styles.cardPerfil}>
           <View style={styles.perfil}>
             {fotoUsuario ? (
@@ -40,7 +46,7 @@ const PerfilMedico = () => {
             )}
           </View>
         </View>
-        <AgendamentoModal/>
+        <AgendamentoModal doctor={doctor}/>
         <List.Section>
           <View style={styles.card}>
             <List.Accordion

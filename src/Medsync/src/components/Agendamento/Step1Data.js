@@ -3,17 +3,11 @@ import { View, Text, StyleSheet } from "react-native";
 import { Calendar } from "react-native-calendars";
 
 import { formatarData } from "./Formatter";
-import Cabecalho from "./Cabecalho";
 
 const Step1Data = ({ formData, setFormData }) => {
   return (
     <>
       <View style={styles.container}>
-        <Cabecalho
-          title={"Selecione uma data"}
-          medico={"Dr Carlos Almeida"}
-          especialidade={"Cardiologista"}
-        />
         <View>
           <Calendar
             markedDates={{

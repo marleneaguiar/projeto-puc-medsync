@@ -2,16 +2,10 @@ import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 
 import { formatarData } from "./Formatter";
-import Cabecalho from "./Cabecalho";
 
 const Step4Confirmacao = ({ formData, setFormData }) => {
   return (
     <View>
-      <Cabecalho
-        title={"Confirmar consulta"}
-        medico={"Dr Carlos Almeida"}
-        especialidade={"Cardiologista"}
-      />
 
       <View style={styles.card}>
         <View style={styles.row}>
