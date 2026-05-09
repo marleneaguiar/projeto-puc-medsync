@@ -5,7 +5,6 @@ import { RadioButton } from "react-native-paper";
 
 import DropDownPicker from "react-native-dropdown-picker";
 
-import Cabecalho from "./Cabecalho";
 
 const Step3Detalhes = ({ formData, setFormData }) => {
   const [nomeText, onChangeNomeText] = useState("");
@@ -25,11 +24,6 @@ const Step3Detalhes = ({ formData, setFormData }) => {
   return (
     <>
       <View style={styles.container}>
-        <Cabecalho
-          title={"Informações da consulta"}
-          medico={"Dr Carlos Almeida"}
-          especialidade={"Cardiologista"}
-        />
 
         <View style={styles.inputContainer}>
           <Text>Nome do paciente</Text>

@@ -6,7 +6,6 @@ import {
   TouchableOpacity,
   StyleSheet,
 } from "react-native";
-import Cabecalho from "./Cabecalho";
 import { formatarData } from "./Formatter";
 const horarios = [
   { time: "08:00", available: true },
@@ -33,11 +32,6 @@ const Step2Horario = ({ formData, setFormData }) => {
 
   return (
     <>
-      <Cabecalho
-        title={"Horário da consulta"}
-        medico={"Dr Carlos Almeida"}
-        especialidade={"Cardiologista"}
-      />
       <Text style={styles.data}>{formatarData(formData.data)}</Text>
 
       <Text style={{ margin: 16, fontSize: 16 }}>Selecione um horário:</Text>

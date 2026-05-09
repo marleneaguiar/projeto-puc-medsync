@@ -12,6 +12,9 @@ import CardCatalog from "../components/CardCatalog";
 import Tittle from "../components/Tittle";
 import { doctors } from "../data/doctors";
 
+import PerfilMedico from "../Pages/PerfilMedico";
+import { useNavigation } from "@react-navigation/native";
+
 function SearchInput({ value, onChangeText }) {
   return (
     <View style={styles.header}>
@@ -77,7 +80,7 @@ function Filters() {
 
 export default function HomeScreen() {
   const [search, setSearch] = useState("");
-
+  const navigation = useNavigation();
   const filteredDoctors = doctors.filter((doctor) =>
     doctor.name.toLowerCase().includes(search.toLowerCase()),
   );
@@ -89,7 +92,13 @@ export default function HomeScreen() {
       <Filters />
       <ScrollView contentContainerStyle={styles.content}>
         {filteredDoctors.map((doctor) => (
-          <CardCatalog key={doctor.id} doctor={doctor} />
+          <CardCatalog
+            key={doctor.id}
+            doctor={doctor}
+            onPress={() =>
+              navigation.navigate("PerfilMedico", { id: doctor.id })
+            }
+          />
         ))}
       </ScrollView>
     </View>
