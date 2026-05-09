@@ -141,9 +141,7 @@ const AgendamentoModal = ({doctor}) => {
 
 const styles = StyleSheet.create({
   container: {
-    marginTop: 22,
     flex: 1,
-    justifyContent: "center",
     alignItems: "center",
   },
   centeredView: {
