@@ -32,6 +32,13 @@ Por exemplo:
 | Objetivo do Teste 	| Checar o funcionamento do formulário e confirmar a criação de um novo agendamento de consulta vínculado ao médico escolhido e o usuário logado. |
 | Passos 	| - Clicar no botão "Novo Agendamento" na página do profissional <br> - Selecionar a data e avançar <br> - Selecionar um horário disponível e avançar <br> - Preencher os campos do formulário e avançar <br> - Confirmar os dados preenchidos e clicar no botão confirmar <br> - Ir até a listagem de agendamentos e confirmar o agendamento |
 |Critério de Êxito | - A sequência de passos de agendamento deve funcionar, os dados preenchidos devem condizer com a confirmação, e ao confirmar o agendamento deve aparecer na listagem. |
+|   |   |
+| **Caso de Teste**  | **CT06 – Visualizar prescrições e documentos médicos** |
+|Requisito Associado | RF-006 - O sistema deve permitir que o usuário visualize prescrições e documentos relacionados às consultas já realizadas. As prescrições devem ser apresentadas em formato de lista, com indicação de qual consulta originou cada receita ou documento. O sistema também deve permitir a abertura de arquivos em formatos visuais, como imagem ou PDF, simulando a experiência de leitura do documento dentro do aplicativo. Além disso, devem existir opções simuladas para compartilhamento ou download dos arquivos, bem como um mecanismo de busca para localizar prescrições específicas. |
+| Objetivo do Teste | Verificar se o usuário consegue visualizar prescrições médicas, pesquisar documentos específicos e abrir arquivos relacionados às consultas realizadas. |
+| Passos  | - Acessar a tela “Prescrições e documentos” <br> - Visualizar a listagem de prescrições disponíveis <br> - Utilizar o campo de busca para localizar uma prescrição específica <br> - Clicar no botão “Ver documento” de uma prescrição <br> - Visualizar o arquivo em formato de imagem ou PDF |
+|Critério de Êxito | - O usuário consegue visualizar a lista de prescrições e documentos, realizar buscas e abrir corretamente os arquivos relacionados às consultas realizadas. |
+
 
  
 > **Links Úteis**:
