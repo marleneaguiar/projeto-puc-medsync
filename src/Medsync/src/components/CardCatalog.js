@@ -54,7 +54,7 @@ const styles = StyleSheet.create({
   },
 
   avaliacao: {
-    fontSize: "10",
+    fontSize: 10,
     fontWeight: "light",
     color: "gray",
   },
@@ -72,7 +72,7 @@ const styles = StyleSheet.create({
   },
 
   localizacao: {
-    fontSize: "12",
+    fontSize: 12,
     fontWeight: "light",
     color: "gray",
     marginTop: 4,
