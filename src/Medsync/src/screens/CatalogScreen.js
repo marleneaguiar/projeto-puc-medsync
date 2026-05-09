@@ -100,7 +100,7 @@ const styles = StyleSheet.create({
   container: {
     paddingHorizontal: 32,
     paddingVertical: 15,
-    backgroundColor: "fff",
+    backgroundColor: "#fff",
   },
 
   content: {
