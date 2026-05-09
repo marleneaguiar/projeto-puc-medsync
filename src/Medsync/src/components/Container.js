@@ -7,7 +7,7 @@ const Container = ({ children }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#ebebeb",
+    backgroundColor: "#f1f1f1",
   },
 });
 
