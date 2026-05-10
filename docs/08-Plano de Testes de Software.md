@@ -10,15 +10,15 @@ Por exemplo:
  
 | **Caso de Teste** 	| **CT01 – Cadastrar perfil** 	|
 |:---:	|:---:	|
-|	Requisito Associado 	| RF-00X - A aplicação deve apresentar, na página principal, a funcionalidade de cadastro de usuários para que esses consigam criar e gerenciar seu perfil. |
+|	Requisito Associado 	| RF-001 - A aplicação deve apresentar, na página de login com o acesso pelo botão "Cadastre-se aqui", a funcionalidade de cadastro de usuários para que esses consigam criar e gerenciar seu perfil de paciente com os seus dados pessoais. |
 | Objetivo do Teste 	| Verificar se o usuário consegue se cadastrar na aplicação. |
-| Passos 	| - Acessar o navegador <br> - Informar o endereço do site https://adota-pet.herokuapp.com/src/index.html<br> - Clicar em "Criar conta" <br> - Preencher os campos obrigatórios (e-mail, nome, sobrenome, celular, CPF, senha, confirmação de senha) <br> - Aceitar os termos de uso <br> - Clicar em "Registrar" |
+| Passos 	| - Acessar o navegador na página de Login <br> -  Clicar no botão "Cadastre-se aqui" <br> - Preencher os campos obrigatórios (nome completo, CPF, Data de Nascimento, e-mail, endereço, complemeto, CEP, Telefone, senha, confirmação de senha) <br> - Clicar em "Cadastrar" |
 |Critério de Êxito | - O cadastro foi realizado com sucesso. |
 |  	|  	|
 | **Caso de Teste** 	| **CT02 – Efetuar login**	|
-|Requisito Associado | RF-00Y	- A aplicação deve possuir opção de fazer login, sendo o login o endereço de e-mail. |
-| Objetivo do Teste 	| Verificar se o usuário consegue realizar login. |
-| Passos 	| - Acessar o navegador <br> - Informar o endereço do site https://adota-pet.herokuapp.com/src/index.html<br> - Clicar no botão "Entrar" <br> - Preencher o campo de e-mail <br> - Preencher o campo da senha <br> - Clicar em "Login" |
+|Requisito Associado | RF-001	- A aplicação deve possuir opção de fazer login, sendo o login o número de usuário e senha. |
+| Objetivo do Teste 	| Verificar se o usuário consegue realizar login após clicar no botão "Entrar". |
+| Passos 	| - Acessar o navegador <br> - Preencher o campo do "Número de usuário" <br> - Preencher o campo da "Senha" <br> - Clicar no botão "Entrar"|
 |Critério de Êxito | - O login foi realizado com sucesso. |
 |  	|  	|
 | **Caso de Teste** 	| **CT03 – Buscar médico no catálogo**	|
