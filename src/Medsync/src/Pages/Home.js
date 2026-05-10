@@ -3,6 +3,7 @@ import { View } from "react-native";
 import { BottomNavigation, Text } from "react-native-paper";
 import PerfilMedico from "./PerfilMedico"; // Provisório até ter um link entre páginas
 import PrescriptionsScreen from "./PrescriptionsScreen";
+import MinhasConsultas from "./MinhasConsultas";
 
 const HomeRoute = () => (
   <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
@@ -14,6 +15,7 @@ const Home = () => {
   const [index, setIndex] = React.useState(0);
   const [routes] = React.useState([
     { key: "home", title: "Home", focusedIcon: "home" },
+    {key: "minhasConsultas", title: "Minhas Consultas", focusedIcon: "calendar"},
     {
       key: "prescriptions",
       title: "Prescrições",
@@ -24,6 +26,7 @@ const Home = () => {
 
   const renderScene = BottomNavigation.SceneMap({
     home: HomeRoute,
+    minhasConsultas: MinhasConsultas,
     prescriptions: PrescriptionsScreen,
     perfilMedico: PerfilMedico,
   });

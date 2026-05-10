@@ -6,6 +6,7 @@ import CardConsulta from "../components/Consultas/CardConsulta";
 import Header from '../components/Header';
 import Container from '../components/Container';
 import Body from '../components/Body';
+import FooterMenu from '../components/FooterMenu';
 
 const consultasMockadas = [
     { id: '1', medico: 'Dr. Ricardo Turner', especialidade: 'Dermatologista', local: 'Hospital Luz', data: '12 de Julho', hora: '14:30', status: 'proximas' },
@@ -46,6 +47,7 @@ const MinhasConsultas = () => {
                     )}
                 />
             </Body>
+            <FooterMenu />
         </Container >
     );
 }

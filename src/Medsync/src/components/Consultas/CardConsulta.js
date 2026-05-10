@@ -1,9 +1,12 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { useNavigation } from '@react-navigation/native';
 
 
-const CardConsulta = ({ item }) => {
+const CardConsulta = ({ item, mostrarBotao = true }) => {
+
+    const navigation = useNavigation();
 
     // Lógica de cores baseada no status
     let corStatus = '#4caf50';
@@ -46,9 +49,14 @@ const CardConsulta = ({ item }) => {
                 </View>
             </View>
 
-            <TouchableOpacity style={styles.botaoDetalhes}>
-                <Text style={styles.textoBotaoDetalhes}>Ver Detalhes</Text>
-            </TouchableOpacity>
+            {mostrarBotao && (item.status === 'proximas' || item.status === 'passadas') && (
+                <TouchableOpacity 
+                    style={styles.botaoDetalhes}
+                    onPress={() => navigation.navigate('DetalhesConsulta', { consultaSelecionada: item })}
+                >
+                    <Text style={styles.textoBotaoDetalhes}>Ver Detalhes</Text>
+                </TouchableOpacity>
+            )}
         </View>
     );
 };
