@@ -2,6 +2,8 @@ import React from "react";
 import { createStackNavigator } from "@react-navigation/stack";
 
 import HomeScreen from "../screens/CatalogScreen";
+import MinhasConsultas from "../Pages/MinhasConsultas"
+import DetalhesConsulta from "../Pages/DetalhesConsultas";
 import PerfilMedico from "../Pages/PerfilMedico";
 import Container from "../components/Container";
 import Header from "../components/Header";
@@ -9,6 +11,7 @@ import Body from "../components/Body";
 import FooterMenu from "../components/FooterMenu";
 import { StatusBar } from "expo-status-bar";
 import { View } from "react-native";
+import DetalhesConsultas from "../Pages/DetalhesConsultas";
 
 const Stack = createStackNavigator();
 
@@ -37,6 +40,18 @@ const Main = () => {
       >
         {() => <WithLayout component={HomeScreen} title="Página Inicial" />}
       </Stack.Screen>
+
+      <Stack.Screen
+        name="MinhasConsultas"
+        component={MinhasConsultas}
+        options={{ headerShown: false }}
+      />
+
+      <Stack.Screen
+        name="DetalhesConsulta"
+        component={DetalhesConsultas}
+        options={{ headerShown: false }}
+      />
 
       <Stack.Screen
         name="PerfilMedico"

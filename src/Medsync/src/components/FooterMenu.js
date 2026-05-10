@@ -1,18 +1,22 @@
 import { View, StyleSheet, TouchableOpacity } from "react-native";
 import { MaterialIcons } from "@expo/vector-icons";
+import { useNavigation } from "@react-navigation/native";
 
 export default function Footer() {
+
+  const navigation = useNavigation();
+
   return (
     <View style={styles.footer}>
-      <TouchableOpacity onPress={() => console.log("Home")}>
+      <TouchableOpacity onPress={() => navigation.navigate("Home")}>
         <MaterialIcons name="home" size={32} color="white" />
       </TouchableOpacity>
 
-      <TouchableOpacity onPress={() => console.log("Busca")}>
+      <TouchableOpacity onPress={() => navigation.navigate("MinhasConsultas")}>
         <MaterialIcons name="calendar-month" size={28} color="white" />
       </TouchableOpacity>
 
-      <TouchableOpacity onPress={() => console.log("Favoritos")}>
+      <TouchableOpacity onPress={() => console.log("Favoritos")}> 
         <MaterialIcons name="description" size={28} color="white" />
       </TouchableOpacity>
 
