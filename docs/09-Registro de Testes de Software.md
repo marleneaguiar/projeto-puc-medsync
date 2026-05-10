@@ -7,7 +7,7 @@ Para cada caso de teste definido no Plano de Testes de Software, realize o regis
 | **Caso de Teste** 	| **CT01 – Cadastrar perfil** 	|
 |:---:	|:---:	|
 |	Requisito Associado 	| RF-001 - A aplicação deve apresentar, na página principal de login ao clicar no botão "Cadastre-se aqui", a funcionalidade de cadastro de usuários, o usuário deve preencher seus dados pessoais nos campos obrigatórios, criando o "perfil de paciente".|
-|Registro de evidência | www.teste.com.br/drive/ct-01 |
+|Registro de evidência | https://github.com/user-attachments/assets/62696f8f-d0c9-4fd2-bf81-ee3da6544eb5 |
 
 | **Caso de Teste** 	| **CT02 – Realizar login** 	|
 |:---:	|:---:	|
