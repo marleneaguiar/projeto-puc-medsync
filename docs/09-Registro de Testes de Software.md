@@ -12,7 +12,7 @@ Para cada caso de teste definido no Plano de Testes de Software, realize o regis
 | **Caso de Teste** 	| **CT02 – Realizar login** 	|
 |:---:	|:---:	|
 |	Requisito Associado 	| RF-001 - A aplicação deve permitir que um usuário previamente cadastrado faça login, através do seu "Número de usuário" e "Senha". |
-|Registro de evidência | www.teste.com.br/drive/ct-02 |
+|Registro de evidência | https://github.com/user-attachments/assets/87973472-40ab-46e5-9cb7-bc1bd51fcf7f |
 
 | **Caso de Teste** 	| **CT03 – Busca e Visualização de Médico no Catálogo** 	|
 |:---:	|:---:	|
