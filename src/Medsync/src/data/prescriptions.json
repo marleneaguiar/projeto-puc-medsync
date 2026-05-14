@@ -7,6 +7,8 @@
     "date": "2026-04-10",
     "docFormat": "pdf",
     "fileName": "receita_joao_2026-04-10.pdf"
+    ,"consultaId": "3",
+    "consultaInfo": "Consulta com Dr. João Silva — 10 Abr 2026"
   },
   {
     "id": "2",
@@ -16,6 +18,8 @@
     "date": "2026-03-22",
     "docFormat": "image",
     "imageUrl": "https://via.placeholder.com/600x800.png?text=Exame+Ana+Pereira"
+    ,"consultaId": "2",
+    "consultaInfo": "Consulta com Dra. Ana Pereira — 22 Mar 2026"
   },
   {
     "id": "3",
@@ -25,6 +29,8 @@
     "date": "2026-02-15",
     "docFormat": "image",
     "imageUrl": "https://via.placeholder.com/600x800.png?text=Receita+Carlos+Mendes"
+    ,"consultaId": "4",
+    "consultaInfo": "Consulta com Dr. Carlos Mendes — 15 Fev 2026"
   },
   {
     "id": "4",
@@ -34,5 +40,7 @@
     "date": "2025-12-02",
     "docFormat": "pdf",
     "fileName": "relatorio_marina_2025-12-02.pdf"
+    ,"consultaId": "1",
+    "consultaInfo": "Consulta com Dra. Marina Costa — 02 Dez 2025"
   }
 ]
