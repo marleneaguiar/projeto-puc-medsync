@@ -1,7 +1,7 @@
 import React from "react";
 import { StyleSheet, View } from "react-native";
 import { Card, Avatar, Button, Text } from "react-native-paper";
-import Icon from "react-native-vector-icons/MaterialCommunityIcons";
+import { MaterialCommunityIcons as Icon } from "@expo/vector-icons";
 
 const getInitials = (name) => {
   if (!name) return "Dr";
@@ -34,6 +34,11 @@ const PrescriptionCard = ({ item, onView, navigation }) => {
       />
       <Card.Content>
         <Text style={styles.dateText}>{item.date}</Text>
+        {item.consultaInfo ? (
+          <Text
+            style={styles.origemText}
+          >{`Origem: ${item.consultaInfo}`}</Text>
+        ) : null}
       </Card.Content>
       <Card.Actions>
         <Button
@@ -65,6 +70,11 @@ const styles = StyleSheet.create({
   dateText: {
     color: "#555",
     marginTop: 6,
+  },
+  origemText: {
+    color: "#888",
+    marginTop: 4,
+    fontSize: 12,
   },
 });
 

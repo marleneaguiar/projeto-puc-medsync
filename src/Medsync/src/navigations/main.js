@@ -2,9 +2,10 @@ import React from "react";
 import { createStackNavigator } from "@react-navigation/stack";
 
 import HomeScreen from "../screens/CatalogScreen";
-import MinhasConsultas from "../Pages/MinhasConsultas"
-import DetalhesConsulta from "../Pages/DetalhesConsultas";
+import MinhasConsultas from "../Pages/MinhasConsultas";
 import PerfilMedico from "../Pages/PerfilMedico";
+import PrescriptionsScreen from "../Pages/PrescriptionsScreen";
+import PrescriptionViewer from "../Pages/PrescriptionViewer";
 import Container from "../components/Container";
 import Header from "../components/Header";
 import Body from "../components/Body";
@@ -15,14 +16,16 @@ import DetalhesConsultas from "../Pages/DetalhesConsultas";
 
 const Stack = createStackNavigator();
 
-
-const WithLayout = ({ component: Component, title }) => {
+const WithLayout = ({ component: Component, title, navigation, route }) => {
   return (
     <Container>
-      <Header title={title} />
+      <Header
+        title={title}
+        onBack={() => navigation?.goBack && navigation.goBack()}
+      />
       <Body>
-        <View>
-          <Component />
+        <View style={{ flex: 1 }}>
+          <Component navigation={navigation} route={route} />
         </View>
         <StatusBar style="auto" />
       </Body>
@@ -34,16 +37,37 @@ const WithLayout = ({ component: Component, title }) => {
 const Main = () => {
   return (
     <Stack.Navigator>
-      <Stack.Screen
-        name="Home"
-        options={{ headerShown: false }}
-      >
-        {() => <WithLayout component={HomeScreen} title="Página Inicial" />}
+      <Stack.Screen name="Home" options={{ headerShown: false }}>
+        {({ navigation, route }) => (
+          <WithLayout
+            component={HomeScreen}
+            title="Página Inicial"
+            navigation={navigation}
+            route={route}
+          />
+        )}
       </Stack.Screen>
 
       <Stack.Screen
         name="MinhasConsultas"
         component={MinhasConsultas}
+        options={{ headerShown: false }}
+      />
+
+      <Stack.Screen name="Prescriptions" options={{ headerShown: false }}>
+        {({ navigation, route }) => (
+          <WithLayout
+            component={PrescriptionsScreen}
+            title="Prescrições e Documentos"
+            navigation={navigation}
+            route={route}
+          />
+        )}
+      </Stack.Screen>
+
+      <Stack.Screen
+        name="PrescriptionViewer"
+        component={PrescriptionViewer}
         options={{ headerShown: false }}
       />
 
