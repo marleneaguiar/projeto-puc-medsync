@@ -13,33 +13,38 @@ import { doctors } from "../data/doctors";
 import { useNavigation } from "@react-navigation/native";
 
 const PerfilMedico = ({ route }) => {
-  const fotoUsuario = null;
   const { id } = route.params;
   const doctor = doctors.find((d) => d.id === id);
+  const fotoUsuario = doctor?.image;
   const navigation = useNavigation();
   return (
     <>
       <ScrollView contentContainerStyle={styles.scroll}>
         <Container>
-          <Header title="Perfil Médico" onBack={() => {}} />
+          <Header onBack={() => navigation.goBack()} />
           <View style={styles.cardPerfil}>
             <View style={styles.perfilInformacao}>
               <View style={styles.perfil}>
                 {fotoUsuario ? (
-                  <Avatar.Image size={100} source={{ uri: fotoUsuario }} />
+                  <Avatar.Image size={100} source={fotoUsuario} />
                 ) : (
                   <Avatar.Icon size={100} icon="account" />
                 )}
               </View>
               <View style={styles.textosPerfil}>
                 <Text style={styles.nomeMedico} numberOfLines={1}>
-                  Dr. Ricardo Almeida Vasconcelos
+                  {doctor?.name}
                 </Text>
 
-                <Text style={styles.especialidade}>Cardiologista</Text>
+                <Text style={styles.especialidade}>{doctor?.specialty}</Text>
 
                 <Text style={styles.crm}>
-                  CRM 123456-MG + RQE 78910 / 79811
+                  {"CRM " +
+                    doctor?.crm +
+                    "-" +
+                    doctor?.crmCity +
+                    "  RQE " +
+                    doctor?.rqe}
                 </Text>
               </View>
             </View>
@@ -47,49 +52,43 @@ const PerfilMedico = ({ route }) => {
               <View style={{ flexDirection: "row", alignItems: "center" }}>
                 <List.Icon icon="star" color="#FFC107" />
 
-                <Text style={styles.favoritoInformacao}>5.0 (40)</Text>
+                <Text style={styles.favoritoInformacao}>{doctor?.rating}</Text>
               </View>
 
               <Text style={styles.dataInformacao}>
-                Seg-Sex • 9h-13h • 15h-20h
+                {doctor?.availabilityDate} • {doctor?.availabilityTime}
               </Text>
             </View>
 
-            <AgendamentoModal doctor={doctor}/>
+            <AgendamentoModal doctor={doctor} />
           </View>
 
           <List.Section>
             <View style={styles.card}>
-              <List.Accordion
-                title="Hospital São Lucas"
-                left={(props) => (
-                  <List.Icon {...props} icon="hospital-marker" />
-                )}
-              >
-                <List.Item
-                  description="• Av. do Contorno, 3000"
-                  descriptionStyle={styles.cardDescricao}
-                />
-              </List.Accordion>
+              {doctor?.hospitals?.map((hospital, index) => (
+                <View key={index}>
+                  <List.Accordion
+                    title={hospital.name}
+                    left={(props) => (
+                      <List.Icon {...props} icon="hospital-marker" />
+                    )}
+                  >
+                    <List.Item
+                      description={`• ${hospital.address}`}
+                      descriptionStyle={styles.cardDescricao}
+                    />
+                  </List.Accordion>
 
-              <View style={styles.linhaDivisoria} />
-
-              <List.Accordion
-                title="Clínica CardioVida"
-                left={(props) => (
-                  <List.Icon {...props} icon="hospital-marker" />
-                )}
-              >
-                <List.Item
-                  description="• Av. do Contorno, 3000"
-                  descriptionStyle={styles.cardDescricao}
-                />
-              </List.Accordion>
+                  {index < doctor.hospitals.length - 1 && (
+                    <View style={styles.linhaDivisoria} />
+                  )}
+                </View>
+              ))}
             </View>
 
             <View style={styles.card}>
               <List.Item
-                title="Unimed · Amil · Particular"
+                title={doctor?.healthPlans?.join(" · ")}
                 left={(props) => <List.Icon {...props} icon="credit-card" />}
               />
             </View>
@@ -102,7 +101,7 @@ const PerfilMedico = ({ route }) => {
                 )}
               >
                 <List.Item
-                  description="• Cardiologista com mais de 15 anos de experiência."
+                  description={"• " + doctor?.aboutDoctor}
                   descriptionStyle={styles.cardDescricao}
                   descriptionNumberOfLines={0}
                 />
@@ -115,9 +114,9 @@ const PerfilMedico = ({ route }) => {
                 left={(props) => <List.Icon {...props} icon="medical-bag" />}
               >
                 <List.Item
-                  description={
-                    "• Hipertensão\n" + "• Arritmias\n" + "• Colesterol"
-                  }
+                  description={doctor?.treatments
+                    ?.map((item) => `• ${item}`)
+                    .join("\n")}
                   style={{ paddingVertical: 0 }}
                   contentStyle={{ marginTop: -12 }}
                   descriptionStyle={styles.cardDescricao}
@@ -132,12 +131,9 @@ const PerfilMedico = ({ route }) => {
                 left={(props) => <List.Icon {...props} icon="clipboard-text" />}
               >
                 <List.Item
-                  description={
-                    "• Consulta Cardiologica\n" +
-                    "• Check-up\n" +
-                    "• Eletrocardiograma\n" +
-                    "• Avaliação de risco Cirurgico"
-                  }
+                  description={doctor?.procedures
+                    ?.map((item) => `• ${item}`)
+                    .join("\n")}
                   style={{ paddingVertical: 0 }}
                   contentStyle={{ marginTop: -12 }}
                   descriptionStyle={styles.cardDescricao}
@@ -154,20 +150,12 @@ const PerfilMedico = ({ route }) => {
                 <List.Item
                   description={() => (
                     <View>
-                      <View style={styles.cardContato}>
-                        <List.Icon icon="whatsapp" />
-                        <Text>(31) 98888-7766</Text>
-                      </View>
-
-                      <View style={styles.cardContato}>
-                        <List.Icon icon="phone" />
-                        <Text>(31) 3333-4455</Text>
-                      </View>
-
-                      <View style={styles.cardContato}>
-                        <List.Icon icon="email" />
-                        <Text>ContatoMedsync@gmail.com</Text>
-                      </View>
+                      {doctor?.contacts?.map((contact, index) => (
+                        <View key={index} style={styles.cardContato}>
+                          <List.Icon icon={contact.type} />
+                          <Text>{contact.value}</Text>
+                        </View>
+                      ))}
                     </View>
                   )}
                   style={{ paddingVertical: 0 }}
@@ -184,29 +172,15 @@ const PerfilMedico = ({ route }) => {
                   <List.Icon {...props} icon="message-text-outline" />
                 )}
               >
-                <List.Accordion title="Atende convênio?">
-                  <List.Item
-                    description="• Sim, atendemos Unimed, Amil e particular."
-                    descriptionNumberOfLines={0}
-                    descriptionStyle={styles.cardDescricao}
-                  />
-                </List.Accordion>
-
-                <List.Accordion title="Precisa de encaminhamento?">
-                  <List.Item
-                    description="• Não é necessário para consultas particulares."
-                    descriptionNumberOfLines={0}
-                    descriptionStyle={styles.cardDescricao}
-                  />
-                </List.Accordion>
-
-                <List.Accordion title="Faz exames no local?">
-                  <List.Item
-                    description="• Sim, realizamos eletrocardiograma e check-up."
-                    descriptionNumberOfLines={0}
-                    descriptionStyle={styles.cardDescricao}
-                  />
-                </List.Accordion>
+                {doctor?.faq?.map((item, index) => (
+                  <List.Accordion key={index} title={item.question}>
+                    <List.Item
+                      description={`• ${item.answer}`}
+                      descriptionNumberOfLines={0}
+                      descriptionStyle={styles.cardDescricao}
+                    />
+                  </List.Accordion>
+                ))}
               </List.Accordion>
             </View>
           </List.Section>
