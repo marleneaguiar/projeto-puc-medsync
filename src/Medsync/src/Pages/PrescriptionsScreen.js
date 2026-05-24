@@ -1,19 +1,32 @@
 import React, { useEffect, useState, useCallback } from "react";
-import { StyleSheet, FlatList, Alert, View } from "react-native";
-import { TextInput, Text } from "react-native-paper";
+import {
+  StyleSheet,
+  FlatList,
+  Alert,
+  View,
+  TextInput as RNTextInput,
+} from "react-native";
+import { Text, Button } from "react-native-paper";
+import { Ionicons } from "@expo/vector-icons";
 import Container from "../components/Container";
 import Body from "../components/Body";
 import PrescriptionCard from "../components/PrescriptionCard";
 import NoPrescriptions from "../components/NoPrescriptions";
 import prescriptionsData from "../data/prescriptions.json";
 
-const PrescriptionsScreen = ({ navigation }) => {
+const PrescriptionsScreen = ({ navigation, route }) => {
   const [query, setQuery] = useState("");
   const [data, setData] = useState([]);
   const [filtered, setFiltered] = useState([]);
+  const consultaId = route?.params?.consultaId;
 
   useEffect(() => {
-    console.log("Prescriptions data:", prescriptionsData);
+    console.log(
+      "Prescriptions data:",
+      prescriptionsData,
+      "consultaId:",
+      consultaId,
+    );
 
     const list = Array.isArray(prescriptionsData) ? prescriptionsData : [];
     if (!Array.isArray(prescriptionsData)) {
@@ -23,24 +36,38 @@ const PrescriptionsScreen = ({ navigation }) => {
     }
 
     setData(list);
-    setFiltered(list);
-  }, []);
+
+    const listForConsulta = consultaId
+      ? list.filter((it) => String(it.consultaId) === String(consultaId))
+      : list;
+
+    setFiltered(listForConsulta);
+  }, [consultaId]);
 
   useEffect(() => {
     if (!query || query.trim() === "") {
-      setFiltered(data);
+      // reaplica filtro por consulta quando query limpa
+      const base = consultaId
+        ? data.filter((it) => String(it.consultaId) === String(consultaId))
+        : data;
+      setFiltered(base);
       return;
     }
 
     const q = query.toLowerCase();
 
     try {
-      const filteredData = data.filter((item) => {
+      const base = consultaId
+        ? data.filter((it) => String(it.consultaId) === String(consultaId))
+        : data;
+
+      const filteredData = base.filter((item) => {
         if (!item) return false;
         return (
           (item.doctorName && item.doctorName.toLowerCase().includes(q)) ||
           (item.documentType && item.documentType.toLowerCase().includes(q)) ||
-          (item.fileName && item.fileName.toLowerCase().includes(q))
+          (item.fileName && item.fileName.toLowerCase().includes(q)) ||
+          (item.consultaInfo && item.consultaInfo.toLowerCase().includes(q))
         );
       });
 
@@ -53,6 +80,9 @@ const PrescriptionsScreen = ({ navigation }) => {
 
   const handleView = (item) => {
     console.log("[Prescriptions] Visualizar item:", item && item.id);
+    if (navigation && navigation.navigate) {
+      navigation.navigate("PrescriptionViewer", { item });
+    }
   };
 
   const renderItem = ({ item }) => {
@@ -80,15 +110,41 @@ const PrescriptionsScreen = ({ navigation }) => {
 
   return (
     <Container>
-      <Body style={{ flex: 1 }}>
-        <TextInput
-          placeholder="Buscar por médico, tipo ou arquivo"
-          value={query}
-          onChangeText={setQuery}
-          style={styles.search}
-          mode="outlined"
-        />
+      <Body style={{ flex: 1, paddingHorizontal: 20 }}>
+        <View style={styles.searchBox}>
+          <Ionicons name="search" size={15} color="#999" />
+          <RNTextInput
+            placeholder="Buscar por médico, tipo ou arquivo"
+            value={query}
+            onChangeText={setQuery}
+            style={styles.input}
+            returnKeyType="search"
+          />
+        </View>
 
+        {consultaId ? (
+          <View style={{ marginBottom: 8 }}>
+            <Text style={{ color: "#444" }}>
+              {`Exibindo documentos da consulta ${consultaId}`}
+            </Text>
+            <Button
+              mode="text"
+              onPress={() => {
+                // limpar filtro de consulta
+                setFiltered(data);
+                setQuery("");
+              }}
+            >
+              Mostrar todos
+            </Button>
+          </View>
+        ) : null}
+
+        <View style={{ marginBottom: 6 }}>
+          <Text
+            style={{ color: "#444" }}
+          >{`Resultados: ${filtered.length}`}</Text>
+        </View>
         <FlatList
           style={{ flex: 1 }}
           data={filtered}
@@ -120,7 +176,23 @@ const PrescriptionsScreen = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#fff" },
   content: { flex: 1, paddingTop: 12 },
-  search: { marginHorizontal: 12, marginBottom: 6 },
+  search: { marginHorizontal: 12, marginBottom: 6, borderRadius: 12 },
+  searchBox: {
+    flexDirection: "row",
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: "#ddd",
+    borderRadius: 10,
+    paddingHorizontal: 12,
+    height: 44,
+    backgroundColor: "#fff",
+    width: "100%",
+  },
+  input: {
+    flex: 1,
+    marginLeft: 8,
+    height: 40,
+  },
   empty: { textAlign: "center", marginTop: 24, color: "#666" },
   modalContainer: { flex: 1, backgroundColor: "#fff" },
   modalContent: {
