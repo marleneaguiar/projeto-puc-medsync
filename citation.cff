@@ -1,29 +1,37 @@
-message: Please cite this software using these metadata.
-title:
+message: Aplicação mobile voltada para o gerenciamento de consultas médicas, permitindo a busca por profissionais de saúde, agendamento de consultas, acompanhamento de atendimentos e visualização de prescrições e documentos médicos.
+
+title: MedSync
+
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
+  - family-names: Nascimento
+    given-names: Ariel Filipe
+  - family-names: Regis Borges da Costa Netto
+    given-names: Bruno
+  - family-names: Lustosa Torres
+    given-names: Graziele
+  - family-names: Rodrigues do Espírito Santo
+    given-names: Luan
+  - family-names: Souza de Aguiar Braga
+    given-names: Marlene Laysa
+  - family-names: Machado Barroso
+    given-names: Paula
   - name-suffix: Professor
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
-  - name-suffix: Professor
-    affiliation: PUC Minas
-    family-names: 
-    given-names: 
+    family-names: Gonçalves de Pontes
+    given-names: Diego Roberto
+
 keywords:
-  - 
-  - 
-repository-code: 
+  - Saúde
+  - Consultas Médicas
+  - Médicos
+  - Agendamento
+  - Prescrições
+  - Documentos Médicos
+  - Gestão de Consultas
+  - Aplicativo Mobile
+  
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2026-1-e3-proj-mov-t4-medsync
+
 version: 1.0.0
-date-released: 2023-10-31
+
+date-released: 2026-07-01
