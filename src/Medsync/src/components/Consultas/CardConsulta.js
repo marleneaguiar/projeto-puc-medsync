@@ -4,7 +4,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
 
 
-const CardConsulta = ({ item, mostrarBotao = true }) => {
+const CardConsulta = ({ item, mostrarBotao = true, aoClicarDetalhes }) => {
 
     const navigation = useNavigation();
 
@@ -52,7 +52,7 @@ const CardConsulta = ({ item, mostrarBotao = true }) => {
             {mostrarBotao && (item.status === 'proximas' || item.status === 'passadas') && (
                 <TouchableOpacity 
                     style={styles.botaoDetalhes}
-                    onPress={() => navigation.navigate('DetalhesConsulta', { consultaSelecionada: item })}
+                    onPress={aoClicarDetalhes}
                 >
                     <Text style={styles.textoBotaoDetalhes}>Ver Detalhes</Text>
                 </TouchableOpacity>

@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRoute, useNavigation } from '@react-navigation/native';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { useState } from 'react';
 
 import Container from '../components/Container';
 import Header from '../components/Header';
@@ -10,12 +11,17 @@ import CardConsulta from '../components/Consultas/CardConsulta';
 import FooterMenu from '../components/FooterMenu';
 import MinhasConsultas from '../Pages/MinhasConsultas'
 
+import ModalCancelar from '../components/Consultas/CancelarModal';
+import ModalReagendar from '../components/Consultas/ReagendarModal';
+
 export default function DetalhesConsultas() {
     const route = useRoute();
     const navigation = useNavigation();
 
+    const { consultaSelecionada, atualizarConsulta } = route.params || {};
 
-    const { consultaSelecionada } = route.params || {};
+    const [modalCancelarVisivel, setModalCancelarVisivel] = useState(false);
+    const [modalReagendarVisivel, setModalReagendarVisivel] = useState(false);
 
     if (!consultaSelecionada) return null;
 
@@ -27,11 +33,11 @@ export default function DetalhesConsultas() {
 
             <Body style={{ paddingBottom: 20 }}>
                 <CardConsulta item={consultaSelecionada} mostrarBotao={false} />
-              
+
                 <View style={styles.cardEvolucao}>
                     <Text style={styles.tituloEvolucao}>Evolução do Status</Text>
                     <View style={styles.linhaDivisoria} />
-                 
+
                     <View style={styles.itemStatus}>
                         <MaterialCommunityIcons name="check-circle" size={24} color="#4caf50" />
                         <View style={styles.textoStatusContainer}>
@@ -69,18 +75,68 @@ export default function DetalhesConsultas() {
 
                     {ehAtiva && (
                         <View style={styles.containerBotoes}>
-                            <TouchableOpacity style={[styles.botao, styles.botaoReagendar]}>
+                            <TouchableOpacity
+                                style={[styles.botao, styles.botaoReagendar]}
+                                onPress={() => setModalReagendarVisivel(true)}
+                            >
                                 <Text style={styles.textoReagendar}>Reagendar</Text>
                             </TouchableOpacity>
-
-                            <TouchableOpacity style={[styles.botao, styles.botaoCancelar]}>
+                            <TouchableOpacity
+                                style={[styles.botao, styles.botaoCancelar]}
+                                onPress={() => setModalCancelarVisivel(true)}
+                            >
                                 <Text style={styles.textoCancelar}>Cancelar</Text>
+                            </TouchableOpacity>
+                        </View>
+                    )}
+
+                    {/* BOTÃO DA SUA COLEGA DE VOLTA AQUI! */}
+                    {consultaSelecionada.status === "passadas" && (
+                        <View style={{ marginTop: 12, alignItems: "center" }}>
+                            <TouchableOpacity
+                                style={styles.verPrescricoesBotao}
+                                onPress={() =>
+                                    navigation.navigate("Prescriptions", {
+                                        consultaId: consultaSelecionada.id,
+                                    })
+                                }
+                            >
+                                <Text style={styles.verPrescricoesText}>
+                                    Ver prescrições e documentos
+                                </Text>
                             </TouchableOpacity>
                         </View>
                     )}
                 </View>
             </Body>
-    
+
+            <ModalCancelar
+                visivel={modalCancelarVisivel}
+                aoFechar={() => setModalCancelarVisivel(false)}
+                aoConfirmar={() => {
+                    setModalCancelarVisivel(false);
+                    if (atualizarConsulta) {
+                        atualizarConsulta(consultaSelecionada.id, { status: 'canceladas' });
+                    }
+                    navigation.goBack();
+                }}
+            />
+            
+            <ModalReagendar
+                visivel={modalReagendarVisivel}
+                aoFechar={() => setModalReagendarVisivel(false)}
+                aoConfirmar={(novosDadosFormulario) => {
+                    setModalReagendarVisivel(false);
+                    if (atualizarConsulta) {
+                        atualizarConsulta(consultaSelecionada.id, {
+                            data: novosDadosFormulario.data,
+                            hora: novosDadosFormulario.horario
+                        });
+                    }
+                    navigation.goBack();
+                }}
+            />
+
             <FooterMenu />
         </Container>
     );
@@ -159,5 +215,19 @@ const styles = StyleSheet.create({
     textoCancelar: {
         color: '#ff6b6b',
         fontWeight: 'bold',
-    }
+    },
+    verPrescricoesBotao: {
+        paddingVertical: 12,
+        width: "100%",
+        borderRadius: 25,
+        borderWidth: 1.5,
+        borderColor: "#6cb1e0",
+        alignItems: "center",
+        backgroundColor: "#e9f6fc",
+        alignSelf: "center",
+    },
+    verPrescricoesText: {
+        color: "#2c7fbf",
+        fontWeight: "700",
+    },
 });

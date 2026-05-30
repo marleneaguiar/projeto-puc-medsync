@@ -1,6 +1,7 @@
 import React, { useState } from "react";
-import { View, StyleSheet, TouchableOpacity, FlatList, Text } from "react-native";
+import { View, StyleSheet, TouchableOpacity, FlatList, Text} from "react-native";
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { useNavigation } from "@react-navigation/native";
 
 import CardConsulta from "../components/Consultas/CardConsulta";
 import Header from '../components/Header';
@@ -10,18 +11,39 @@ import FooterMenu from '../components/FooterMenu';
 
 const consultasMockadas = [
     { id: '1', medico: 'Dr. Ricardo Turner', especialidade: 'Dermatologista', local: 'Hospital Luz', data: '12 de Julho', hora: '14:30', status: 'proximas' },
-    { id: '2', medico: 'Dra. Fernanda Lima', especialidade: 'Ginecologia', local: 'Clínica Vida', data: '15 de Julho', hora: '09:00', status: 'proximas' },
+    { id: '2', medico: 'Dra. Fernanda Lima', especialidade: 'Ginecologia', local: 'Clínica Vida', data: '20 de Maio', hora: '09:00', status: 'passadas' },
     { id: '3', medico: 'Dra. Ana Costa', especialidade: 'Cardiologia', local: 'Hospital Central', data: '15 de Abril', hora: '10:15', status: 'passadas' },
     { id: '4', medico: 'Dr. Carlos Souza', especialidade: 'Oftalmologia', local: 'Clínica Visão', data: '02 de Maio', hora: '16:00', status: 'canceladas' },
+    { id: '5', medico: 'Dr. Marcos Silva', especialidade: 'Ortopedia', local: 'Clínica Boa Forma', data: '25 de Agosto', hora: '10:00', status: 'proximas' },
+    { id: '6', medico: 'Dra. Juliana Mendes', especialidade: 'Pediatria', local: 'Hospital Infantil', data: '10 de Setembro', hora: '08:30', status: 'proximas' },
 ];
 
 const MinhasConsultas = () => {
+    const navigation = useNavigation(); 
 
     const [abaAtiva, setAbaAtiva] = useState('proximas');
+    const [listaConsultas, setListaConsultas] = useState(consultasMockadas);
 
-    const consultasFiltradas = consultasMockadas.filter(
+    const consultasFiltradas = listaConsultas.filter(
         (consulta) => consulta.status === abaAtiva
     );
+
+    const atualizarConsulta = (idDaConsulta, novasInformacoes) => {
+        const listaAtualizada = listaConsultas.map(consulta => {
+            if (consulta.id === idDaConsulta) {
+                return { ...consulta, ...novasInformacoes };
+            }
+            return consulta;
+        });
+        setListaConsultas(listaAtualizada); 
+    };
+    
+    const irParaDetalhes = (item) => {
+        navigation.navigate('DetalhesConsultas', {
+            consultaSelecionada: item, 
+            atualizarConsulta: atualizarConsulta 
+        });
+    };
 
     return (
         <Container>
@@ -43,14 +65,17 @@ const MinhasConsultas = () => {
                     data={consultasFiltradas}
                     keyExtractor={(item) => item.id}
                     renderItem={({ item }) => (
-                        <CardConsulta item={item} />
+                            <CardConsulta item={item}
+                            aoClicarDetalhes={() => irParaDetalhes(item)}
+                            />
+                        
                     )}
                 />
             </Body>
             <FooterMenu />
-        </Container >
+        </Container>
     );
-}
+};
 
 const styles = StyleSheet.create({
     areaAbas: {
@@ -68,7 +93,6 @@ const styles = StyleSheet.create({
     inativa: {
         color: 'gray'
     }
-
 });
 
 export default MinhasConsultas;
