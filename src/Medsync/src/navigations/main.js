@@ -72,7 +72,7 @@ const Main = () => {
       />
 
       <Stack.Screen
-        name="DetalhesConsulta"
+        name="DetalhesConsultas"
         component={DetalhesConsultas}
         options={{ headerShown: false }}
       />
