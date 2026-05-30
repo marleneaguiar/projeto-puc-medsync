@@ -4,32 +4,33 @@ import { useRoute, useNavigation } from '@react-navigation/native';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useState } from 'react';
 
-import Container from '../components/Container';
-import Header from '../components/Header';
-import Body from '../components/Body';
-import CardConsulta from '../components/Consultas/CardConsulta';
-import FooterMenu from '../components/FooterMenu';
-import MinhasConsultas from '../Pages/MinhasConsultas'
+import Container from "../components/Container";
+import Header from "../components/Header";
+import Body from "../components/Body";
+import CardConsulta from "../components/Consultas/CardConsulta";
+import FooterMenu from "../components/FooterMenu";
+import MinhasConsultas from "../Pages/MinhasConsultas";
 
 import ModalCancelar from '../components/Consultas/CancelarModal';
 import ModalReagendar from '../components/Consultas/ReagendarModal';
 
 export default function DetalhesConsultas() {
-    const route = useRoute();
-    const navigation = useNavigation();
+  const route = useRoute();
+  const navigation = useNavigation();
 
     const { consultaSelecionada, atualizarConsulta } = route.params || {};
 
     const [modalCancelarVisivel, setModalCancelarVisivel] = useState(false);
     const [modalReagendarVisivel, setModalReagendarVisivel] = useState(false);
 
-    if (!consultaSelecionada) return null;
+  const ehAtiva = consultaSelecionada.status === "proximas";
 
-    const ehAtiva = consultaSelecionada.status === 'proximas';
+  return (
+    <Container>
+      <Header title="Detalhes da consulta" onBack={() => navigation.goBack()} />
 
-    return (
-        <Container>
-            <Header title="Detalhes da consulta" onBack={() => navigation.goBack()} />
+      <Body style={{ paddingBottom: 20 }}>
+        <CardConsulta item={consultaSelecionada} mostrarBotao={false} />
 
             <Body style={{ paddingBottom: 20 }}>
                 <CardConsulta item={consultaSelecionada} mostrarBotao={false} />
@@ -46,32 +47,43 @@ export default function DetalhesConsultas() {
                         </View>
                     </View>
 
-                    <View style={styles.itemStatus}>
-                        <MaterialCommunityIcons
-                            name={consultaSelecionada.status !== 'proximas' ? "check-circle" : "check-circle-outline"}
-                            size={24}
-                            color={consultaSelecionada.status !== 'proximas' ? "#4caf50" : "#ccc"}
-                        />
-                        <View style={styles.textoStatusContainer}>
-                            <Text style={consultaSelecionada.status !== 'proximas' ? styles.nomeStatus : styles.statusInativo}>
-                                Confirmada
-                            </Text>
-                            <Text style={styles.dataStatus}>10 Jul, 10:30</Text>
-                        </View>
-                    </View>
+          <View style={styles.itemStatus}>
+            <MaterialCommunityIcons
+              name="check-circle"
+              size={24}
+              color="#4caf50"
+            />
+            <View style={styles.textoStatusContainer}>
+              <Text style={styles.nomeStatus}>Agendada</Text>
+              <Text style={styles.dataStatus}>12 Jul, 14:30</Text>
+            </View>
+          </View>
 
-                    <View style={styles.itemStatus}>
-                        <MaterialCommunityIcons
-                            name={consultaSelecionada.status === 'passadas' ? "check-circle" : "circle-outline"}
-                            size={24}
-                            color={consultaSelecionada.status === 'passadas' ? "#4caf50" : "#ccc"}
-                        />
-                        <View style={styles.textoStatusContainer}>
-                            <Text style={consultaSelecionada.status === 'passadas' ? styles.nomeStatus : styles.statusInativo}>
-                                Realizada
-                            </Text>
-                        </View>
-                    </View>
+          <View style={styles.itemStatus}>
+            <MaterialCommunityIcons
+              name={
+                consultaSelecionada.status !== "proximas"
+                  ? "check-circle"
+                  : "check-circle-outline"
+              }
+              size={24}
+              color={
+                consultaSelecionada.status !== "proximas" ? "#4caf50" : "#ccc"
+              }
+            />
+            <View style={styles.textoStatusContainer}>
+              <Text
+                style={
+                  consultaSelecionada.status !== "proximas"
+                    ? styles.nomeStatus
+                    : styles.statusInativo
+                }
+              >
+                Confirmada
+              </Text>
+              <Text style={styles.dataStatus}>10 Jul, 10:30</Text>
+            </View>
+          </View>
 
                     {ehAtiva && (
                         <View style={styles.containerBotoes}>

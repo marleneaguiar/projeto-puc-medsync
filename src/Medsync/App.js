@@ -22,27 +22,11 @@ const theme = {
 };
 
 export default function App() {
+  console.log("[App] Inicializando o aplicativo");
   return (
-    // <SafeAreaProvider>
-    //   <NavigationContainer>
-    //     <PaperProvider theme={theme}>
-    //       <Container>
-    //         <Header title="Página Inicial" />
-    //         <Body>
-    //           <View>
-    //             <CatalogScreen/>
-    //           </View>
-    //           <StatusBar style="auto" />
-    //         </Body>
-    //         <FooterMenu />
-    //       </Container>
-    //     </PaperProvider>
-    //   </NavigationContainer>
-    // </SafeAreaProvider>
     <SafeAreaProvider>
       <NavigationContainer>
         <PaperProvider theme={theme}>
-
           <Main />
         </PaperProvider>
       </NavigationContainer>

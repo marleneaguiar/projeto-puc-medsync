@@ -3,7 +3,6 @@ import { MaterialIcons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
 
 export default function Footer() {
-
   const navigation = useNavigation();
 
   return (
@@ -16,7 +15,10 @@ export default function Footer() {
         <MaterialIcons name="calendar-month" size={28} color="white" />
       </TouchableOpacity>
 
-      <TouchableOpacity onPress={() => console.log("Favoritos")}> 
+      <TouchableOpacity onPress={() => {
+        console.log("Navegando para Prescriptions");
+        navigation.navigate("Prescriptions");
+      }}>
         <MaterialIcons name="description" size={28} color="white" />
       </TouchableOpacity>
 

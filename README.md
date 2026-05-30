@@ -16,7 +16,7 @@ A aplicação busca centralizar esses dados em um único ambiente digital, facil
 * Graziele Lustosa Torres
 * Luan Rodrigues do Espírito Santo
 * Marlene Laysa Souza de Aguiar Braga
-* Paula Machado Barros
+* Paula Machado Barroso
 
 ## Orientador
 
