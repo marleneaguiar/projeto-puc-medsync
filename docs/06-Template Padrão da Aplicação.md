@@ -1,5 +1,20 @@
 # Template Padrão da Aplicação
 
+## Logotipo
+<img width="492" height="491" alt="Image" src="https://github.com/user-attachments/assets/8b661855-65a6-48e3-abe6-c8b5206fb643" />
+<img width="492" height="494" alt="Image" src="https://github.com/user-attachments/assets/874b862d-5705-4620-86f1-ee0d2a9cd97a" />
+
+## Paleta de cores
+
+<img width="1600" height="1200" alt="Image" src="https://github.com/user-attachments/assets/a4e8fa86-4cb4-4188-9a6a-a2d59f844e6a" />
+
+* Fundo: #F5F7FA
+* Cards: #FFFFFF
+* Azul principal: #5DADE2 (botões)
+* Azul secundário: #7EC8E3 (detalhes)
+* Texto principal: #1F2933
+* Texto secundário: #8A9BA8
+  
 ## Wireframes
 
 ### RF-01 Cadastro e Login de Usuário
