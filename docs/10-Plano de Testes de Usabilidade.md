@@ -42,8 +42,8 @@ Os cenários representam tarefas reais que os usuários executam no sistema. Nes
 
 **Critério(s) de Sucesso(s):**
 - O usuário consegue localizar o médico correto, escolher o horário e visualizar a tela de confirmação do agendamento em menos de 3 minutos, sem precisar de ajuda.
-<br>
-**Cenário 2:** Localização e Reagendamento de Consulta
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Cenário 2: Localização e Reagendamento de Consulta**
 
 **Objetivo:** Medir a eficiência da navegação na aba de consultas e o uso do modal de reagendamento.
 
@@ -57,8 +57,8 @@ Os cenários representam tarefas reais que os usuários executam no sistema. Nes
 
 **Critério(s) de Sucesso(s):**
 - O usuário encontra a aba correta rapidamente, compreende o funcionamento do modal e altera a data com sucesso.
-<br>
-**Cenário 3:** Cancelamento de Consulta Ativa
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Cenário 3: Cancelamento de Consulta Ativa**
 
 **Objetivo:** Avaliar a clareza das opções de cancelamento e se o usuário percebe a mudança de status do sistema.
 
@@ -72,6 +72,24 @@ Os cenários representam tarefas reais que os usuários executam no sistema. Nes
 
 **Critério(s) de Sucesso(s):**
 - O usuário cancela a consulta sem confusão e entende que precisa verificar a aba "Canceladas" para confirmar a exclusão.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Cenário 5: Consulta de Prescrições e Documentos Médicos**
+
+**Objetivo:** Avaliar a facilidade do usuário em localizar, visualizar e compreender prescrições e documentos médicos disponíveis no aplicativo.
+
+**Contexto:** O usuário deseja consultar uma prescrição médica emitida anteriormente e acessar documentos relacionados ao seu histórico de atendimento de forma rápida e intuitiva.
+
+**Tarefa(s):**
+
+- Acessar a tela de prescrições e documentos médicos.
+- Visualizar a lista de prescrições disponíveis.
+- Utilizar o campo de busca para localizar uma prescrição específica.
+- Abrir uma prescrição ou documento médico em formato PDF ou imagem.
+- Navegar entre os documentos e retornar para a listagem principal.
+
+**Critério(s) de Sucesso(s):**
+
+- O usuário consegue localizar e abrir a prescrição ou documento desejado em até 3 minutos, sem necessidade de auxílio.
 
 
 ## Métodos de coleta de dados
