@@ -34,5 +34,16 @@ Para cada caso de teste definido no Plano de Testes de Software, realize o regis
 |	Requisito Associado 	| RF-005 - O sistema deve permitir que o usuário acompanhe suas consultas já registradas no aplicativo em diferentes estados. Para isso, a funcionalidade deve apresentar abas separadas entre consultas próximas, passadas e canceladas. Cada consulta deve ser exibida em um cartão com informações como status, local, médico responsável e data e horário marcados. Ao acessar os detalhes de uma consulta, o usuário deve visualizar uma timeline representando sua evolução de status, como agendada, confirmada e realizada. Para consultas ativas, o sistema também deve permitir ações de reagendamento ou cancelamento. |
 |Registro de evidência |   https://github.com/user-attachments/assets/5f0580af-118d-49fd-a86f-e08f57a92638 |
 
+| **Caso de Teste** 	| **CT08 –  Reagendar uma consulta ativa** 	|
+|:---:	|:---:	|
+|	Requisito Associado 	| RF-005 - O sistema deve permitir que o usuário acompanhe suas consultas já registradas no aplicativo em diferentes estados. Para isso, a funcionalidade deve apresentar abas separadas entre consultas próximas, passadas e canceladas. Cada consulta deve ser exibida em um cartão com informações como status, local, médico responsável e data e horário marcados. Ao acessar os detalhes de uma consulta, o usuário deve visualizar uma timeline representando sua evolução de status, como agendada, confirmada e realizada. Para consultas ativas, o sistema também deve permitir ações de reagendamento ou cancelamento. |
+|Registro de evidência | https://github.com/user-attachments/assets/ea1dee32-4fef-444e-899d-2bed5a9808ab |
+
+| **Caso de Teste** 	| **CT09 –  Cancelar uma consulta ativa** 	|
+|:---:	|:---:	|
+|	Requisito Associado 	| RF-005 - O sistema deve permitir que o usuário acompanhe suas consultas já registradas no aplicativo em diferentes estados. Para isso, a funcionalidade deve apresentar abas separadas entre consultas próximas, passadas e canceladas. Cada consulta deve ser exibida em um cartão com informações como status, local, médico responsável e data e horário marcados. Ao acessar os detalhes de uma consulta, o usuário deve visualizar uma timeline representando sua evolução de status, como agendada, confirmada e realizada. Para consultas ativas, o sistema também deve permitir ações de reagendamento ou cancelamento. |
+|Registro de evidência |  https://github.com/user-attachments/assets/f2ffffff-ad71-4068-a0a3-ecbfd4b89f7f |
+
+
 
 
