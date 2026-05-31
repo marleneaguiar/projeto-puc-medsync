@@ -5,22 +5,20 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 ## Perfil dos usuários que participaram do teste
 - Usuário 1: 45 anos, nível básico incompleto, conhecimento básico tecnologia
 - Usuário 2: 18 anos, nível superior incompleto, conhecimento avançado tecnologia
-- Usuário 1: 70 anos, nível básico incompleto, conhecimento básico tecnologia
-- Usuário 2: 25 anos, nível superior completo, conhecimento avançado tecnologia
-- Usuário 2: 28 anos, nível superior completo, conhecimento avançado tecnologia
+- Usuário 3: 70 anos, nível básico incompleto, conhecimento básico tecnologia
+- Usuário 4: 25 anos, nível superior completo, conhecimento avançado tecnologia
+- Usuário 5: 28 anos, nível superior completo, conhecimento avançado tecnologia
 
 ## Exemplo de tabela de registro dos testes de usabilidade  
 
-Para registrar os indicadores de cada cenário, é preciso manter a coerência com os critérios quantitativos e qualitativos que foram definidos no plano de testes de usabilidade.
-
-**Cenário 1**: O usuário deseja comprar um notebook para uso pessoal. Para isso, ele deverá entrar no site www.compras.com.br para buscar opções disponíveis, comparar preços, adicionar o produto ao carrinho e finalizar a compra com pagamento via cartão de crédito.         
+**Cenário 1**: O usuário está sentindo dores nas costas e precisa marcar uma consulta com um ortopedista o mais rápido possível através do aplicativo.         
 | **Usuário**   | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
-| Usuário 1    |                    |                                 |                 |                        |                              |                     |      
-| Usuário 2    |                    |                                 |                 |                        |                              |                     |      
-| Usuário 3    |                    |                                 |                 |                        |                              |                     |  
-| Usuário 4    |                    |                                 |                 |                        |                              |                     | 
-| Usuário 5    |                    |                                 |                 |                        |                              |                     | 
+| Usuário 1 | 60 seg |15| Sim | Não |Conseguiu utilizar o filtro tranquilamente, ficou um pouco em dúvida de como entrar no perfil do médico e seguir com o agendamento, mas assim que entrou no perfil o fluxo foi tranquilo. |
+| Usuário 2 | 40 seg |12| Sim | Não | Encontrou rapidamente a funcionalidade de busca, localizou o médico de interesse e seguiu o fluxo de preenchimento dos dados sem problema. |
+| Usuário 3 | 90 seg |16 | Sim | Sim |Inicialmente ficou com dificuldades de entender qual o propósito do filtro de busca, mas rolou a listagem e encontrou o médico, leu todas as informações e clicou em novo agendamento, teve uma leve dificuldade em selecionar a data de interesse no modal mas o restante do fluxo foi sem problemas. |
+| Usuário 4 | 33 seg |11| Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
+| Usuário 5 | 35 seg |12 | Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 
 **Cenário 2**:         
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
