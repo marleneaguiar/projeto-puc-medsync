@@ -6,7 +6,8 @@ export const doctors = [
     crm: "123458",
     crmCity: "SP",
     rqe: "78911 / 78910",
-    city: "São Paulo - SP",
+    city: "São Paulo - SP".includes("São Paulo"),
+
     hospitals: [
       {
         name: "Hospital São Lucas",
@@ -69,7 +70,7 @@ export const doctors = [
     crm: "456789",
     crmCity: "RJ",
     rqe: "45678 / 45679",
-    city: "Rio de Janeiro - RJ",
+    city: "Rio de Janeiro - RJ".includes("Rio de Janeiro"),
 
     hospitals: [
       {
@@ -138,7 +139,7 @@ export const doctors = [
     crm: "987654",
     crmCity: "MG",
     rqe: "33221 / 33222",
-    city: "Juiz de Fora - MG",
+    city: "Juiz de Fora - MG".includes("Juiz de Fora"),
 
     hospitals: [
       {

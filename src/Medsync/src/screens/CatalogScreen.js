@@ -5,6 +5,7 @@ import {
   ScrollView,
   TextInput,
   Pressable,
+  Modal,
 } from "react-native";
 import { useState } from "react";
 import { Ionicons } from "@expo/vector-icons";
@@ -16,6 +17,8 @@ import PerfilMedico from "../Pages/PerfilMedico";
 import { useNavigation } from "@react-navigation/native";
 
 function SearchInput({ value, onChangeText }) {
+  const [modalVisible, setModalVisible] = useState(false);
+
   return (
     <View style={styles.header}>
       <View style={styles.searchBox}>
@@ -29,24 +32,42 @@ function SearchInput({ value, onChangeText }) {
         />
       </View>
 
-      <Pressable>
+      <Pressable onPress={() => setModalVisible(true)}>
         <Ionicons name="menu" size={24} color="#5dade2" />
       </Pressable>
+
+      <Modal
+        visible={modalVisible}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setModalVisible(false)}
+      >
+        <Pressable
+          style={styles.modalOverlay}
+          onPress={() => setModalVisible(false)}
+        >
+          <View style={styles.modalBox}>
+            <Text style={styles.modalTitle}>Filtre por localização</Text>
+
+            <Text style={styles.modalItem}>Rio de Janeiro</Text>
+            <Text style={styles.modalItem}>São Paulo</Text>
+            <Text style={styles.modalItem}>Juiz de Fora</Text>
+          </View>
+        </Pressable>
+      </Modal>
     </View>
   );
 }
 
 const filterOptions = [
   "Todos",
-  "pediatria",
-  "dentista",
-  "cardiologista",
-  "ortopedista",
+  "Pediatria",
+  "Odontologia",
+  "Cardiologia",
+  "Ortopedia",
 ];
 
-function Filters() {
-  const [selected, setSelected] = useState("Todos");
-
+function Filters({ selected, onSelect }) {
   return (
     <ScrollView
       horizontal
@@ -60,7 +81,7 @@ function Filters() {
           return (
             <Pressable
               key={item}
-              onPress={() => setSelected(item)}
+              onPress={() => onSelect(item)}
               style={isSelected ? styles.filterSelected : styles.filter}
             >
               <Text
@@ -80,16 +101,30 @@ function Filters() {
 
 export default function HomeScreen() {
   const [search, setSearch] = useState("");
+  const [selectedFilter, setSelectedFilter] = useState("Todos");
+
   const navigation = useNavigation();
-  const filteredDoctors = doctors.filter((doctor) =>
-    doctor.name.toLowerCase().includes(search.toLowerCase()),
-  );
+
+  const filteredDoctors = doctors.filter((doctor) => {
+    const matchesSearch = doctor.name
+      .toLowerCase()
+      .includes(search.toLowerCase());
+
+    const matchesFilter =
+      selectedFilter === "Todos" ||
+      doctor.specialty.toLowerCase() === selectedFilter.toLowerCase();
+
+    return matchesSearch && matchesFilter;
+  });
 
   return (
     <View style={styles.container}>
       <Tittle />
+
       <SearchInput value={search} onChangeText={setSearch} />
-      <Filters />
+
+      <Filters selected={selectedFilter} onSelect={setSelectedFilter} />
+
       <ScrollView contentContainerStyle={styles.content}>
         {filteredDoctors.map((doctor) => (
           <CardCatalog
@@ -162,6 +197,33 @@ const styles = StyleSheet.create({
   input: {
     flex: 1,
     marginLeft: 8,
+  },
+
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(0, 0, 0, 0.3)",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+
+  modalBox: {
+    width: "80%",
+    backgroundColor: "#fff",
+    borderRadius: 12,
+    padding: 20,
+  },
+
+  modalTitle: {
+    fontSize: 16,
+    fontWeight: "bold",
+    marginBottom: 16,
+    color: "#333",
+  },
+
+  modalItem: {
+    fontSize: 15,
+    paddingVertical: 10,
+    color: "#333",
   },
 
   filterSelected: {
