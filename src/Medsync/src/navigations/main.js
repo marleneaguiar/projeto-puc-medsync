@@ -10,6 +10,8 @@ import Container from "../components/Container";
 import Header from "../components/Header";
 import Body from "../components/Body";
 import FooterMenu from "../components/FooterMenu";
+import Home from "../screens/Login";
+import Cadastro from "../screens/Cadastro";
 import { StatusBar } from "expo-status-bar";
 import { View } from "react-native";
 import DetalhesConsultas from "../Pages/DetalhesConsultas";
@@ -37,6 +39,17 @@ const WithLayout = ({ component: Component, title, navigation, route }) => {
 const Main = () => {
   return (
     <Stack.Navigator>
+      <Stack.Screen
+        name="Login"
+        component={Home}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Cadastro"
+        component={Cadastro}
+        options={{ headerShown: false }}
+      />
+
       <Stack.Screen name="Home" options={{ headerShown: false }}>
         {({ navigation, route }) => (
           <WithLayout
