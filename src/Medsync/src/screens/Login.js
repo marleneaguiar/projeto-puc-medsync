@@ -9,13 +9,14 @@ import {
   StyleSheet,
   StatusBar,
 } from "react-native";
-
+import { useRoute, useNavigation } from "@react-navigation/native";
 import { Ionicons, FontAwesome } from "@expo/vector-icons";
 
 export default function Home({ navigation }) {
   const [tipoUsuario, setTipoUsuario] = useState("medico");
   const [usuario, setUsuario] = useState("");
   const [senha, setSenha] = useState("");
+
 
   return (
     <SafeAreaView style={styles.safeArea}>
@@ -113,7 +114,7 @@ export default function Home({ navigation }) {
           </View>
 
           {/* BOTÃO ENTRAR */}
-          <TouchableOpacity style={styles.loginButton}>
+          <TouchableOpacity style={styles.loginButton} onPress={() => navigation.replace("Home")}>
             <Text style={styles.loginButtonText}>
               ENTRAR
             </Text>
