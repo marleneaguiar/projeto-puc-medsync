@@ -20,13 +20,6 @@ Para garantir que o teste reflita o uso real do sistema, foram selecionados 5 pa
 
 ## Definição de cenários de teste
 
-Os cenários representam tarefas reais que os usuários executam no sistema. Neste projeto, cada grupo deverá definir, no mínimo, **CINCO cenários para a aplicação** e cada cenário deve incluir:
-
-- Objetivo: O que será avaliado.
-- Contexto: A situação que leva o usuário a interagir com o sistema.
-- Tarefa: A ação que o usuário deve realizar.
-- Critério de sucesso: Como determinar se a tarefa foi concluída corretamente.
-
 **Cenário 1: Busca e Agendamento de Consulta**
 
 **Objetivo:** Avaliar a facilidade do usuário em localizar um especialista no catálogo e concluir o fluxo de agendamento.
@@ -109,15 +102,9 @@ Os cenários representam tarefas reais que os usuários executam no sistema. Nes
 
 
 ## Métodos de coleta de dados
+Os testes foram realizados de forma remota e os usuários receberam previamente os cenários com as tarefas que deveriam executar no aplicativo. A coleta de dados ocorreu da seguinte forma:
 
-Os dados coletados devem ajudar a entender a experiência dos usuários e os dados podem ser coletados por observação direta incluindo métricas quantitativas (quantidade de cliques, número de erros, tempo gasto para cada tarefa etc.), métricas qualitativas (dificuldades, comentários etc.) e questionários pós-teste (A interface foi fácil de entender? Você encontrou dificuldades em alguma etapa? O que poderia ser melhorado?)
+- Métricas Quantitativas: A tela do aplicativo foi gravada durante a execução para contabilizar o tempo gasto, o número de cliques e a ocorrência de erros.
 
-Para cada voluntário do teste, é fundamental coletar e apresentar todos os dados/métricas previamente definidos, mas não se esqueça: atendendo à LGPD (Lei Geral de Proteção de Dados), nenhum dado sensível, que permita identificar o voluntário, deverá ser apresentado).
+- Métricas Qualitativas (Feedback): Logo após as tarefas, registramos as dificuldades encontradas e o feedback sobre o que poderia ser melhorado na interface.
 
-As referências abaixo irão auxiliá-lo na geração do artefato "Plano de Testes de Usabilidade".
-
-> **Links Úteis**:
-> - [Teste De Usabilidade: O Que É e Como Fazer Passo a Passo (neilpatel.com)](https://neilpatel.com/br/blog/teste-de-usabilidade/)
-> - [Teste de usabilidade: tudo o que você precisa saber! | by Jon Vieira | Aela.io | Medium](https://medium.com/aela/teste-de-usabilidade-o-que-voc%C3%AA-precisa-saber-39a36343d9a6/)
-> - [Planejando testes de usabilidade: o que (e o que não) fazer | iMasters](https://imasters.com.br/design-ux/planejando-testes-de-usabilidade-o-que-e-o-que-nao-fazer/)
-> - [Ferramentas de Testes de Usabilidade](https://www.usability.gov/how-to-and-tools/resources/templates.html)
