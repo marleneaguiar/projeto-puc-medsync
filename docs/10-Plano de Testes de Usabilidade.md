@@ -1,30 +1,22 @@
 # Plano de Testes de Usabilidade
 
-Os testes de usabilidade permitem avaliar a qualidade da interface com o usuário da aplicação interativa.
-
-Um plano de teste de usabilidade deverá conter: 
-
 ## Definição do(s) objetivo(s)
 
-Antes de iniciar os testes, é essencial definir o que se deseja avaliar na usabilidade do sistema. 
-Alguns exemplos de objetivos são:
-- Verificar se os usuários conseguem concluir tarefas essenciais sem dificuldades.
-- Identificar barreiras na navegação e interação com o sistema.
-- Avaliar a eficiência e a satisfação do usuário ao utilizar a interface.
-- Testar a acessibilidade para diferentes perfis de usuários.
+Os testes de usabilidade do aplicativo Medsync têm como foco avaliar a qualidade da interface e a experiência do usuário ao interagir com as funcionalidades essenciais do sistema, validadas através dos requisitos funcionais mapeados. Os objetivos são:
+- Avaliar a fluidez e a clareza do processo de entrada no aplicativo, verificando se os usuários conseguem realizar o cadastro e entender o onboarding inicial sem dificuldades.
+- Verificar se os usuários conseguem navegar pelo catálogo de médicos, utilizar os filtros de busca e compreender as informações detalhadas nos perfis dos profissionais.
+- Testar a acessibilidade e a eficiência na localização, visualização e leitura de prescrições e documentos médicos anexados às consultas passadas.
+- Identificar barreiras gerais de navegação e testar a usabilidade para perfis de diferentes idades e níveis de familiaridade com a tecnologia.
 
 ## Seleção dos participantes
 
-Para garantir que o teste reflita o uso real do sistema, escolha participantes representativos do público-alvo.
+Para garantir que o teste reflita o uso real do sistema, foram selecionados 5 participantes que representam o público-alvo (pacientes em busca de facilidade no agendamento médico):
 
-**Critérios para selecionar participantes:**
-- Perfis variados (experientes e iniciantes no sistema).
-- Diferentes níveis de familiaridade com tecnologia.
-- Pessoas com necessidades especiais (se aplicável).
-
-**Quantidade recomendada:**
-Mínimo: 5 participantes.
-Ideal: Entre 8 e 12 para maior diversidade.
+- Usuário 1: 46 anos, nível básico incompleto, conhecimento básico em tecnologia.
+- Usuário 2: 19 anos, nível superior incompleto, conhecimento avançado em tecnologia.
+- Usuário 3: 70 anos, nível básico incompleto, conhecimento básico em tecnologia.
+- Usuário 4: 23 anos, nível superior completo, conhecimento avançado em tecnologia.
+- Usuário 5: 28 anos, nível superior completo, conhecimento intermediário em tecnologia.
 
 ## Definição de cenários de teste
 
@@ -35,26 +27,52 @@ Os cenários representam tarefas reais que os usuários executam no sistema. Nes
 - Tarefa: A ação que o usuário deve realizar.
 - Critério de sucesso: Como determinar se a tarefa foi concluída corretamente.
 
-**Exemplo: Cenário 1**
+**Cenário 1: Busca e Agendamento de Consulta**
 
-**Objetivo:** Avaliar a facilidade e eficiência do usuário em pesquisar, adicionar um produto ao carrinho e finalizar a compra sem dificuldades.
+**Objetivo:** Avaliar a facilidade do usuário em localizar um especialista no catálogo e concluir o fluxo de agendamento.
 
-**Contexto:** O usuário deseja comprar um notebook para uso pessoal. Para isso, ele deverá entrar no site www.compras.com.br para buscar opções disponíveis, comparar preços, adicionar o produto ao carrinho e finalizar a compra com pagamento via cartão de crédito.
+**Contexto:** O usuário está sentindo dores nas costas e precisa marcar uma consulta com um ortopedista o mais rápido possível através do aplicativo.
 
 **Tarefa(s):** 
-- Acessar o site e localizar a barra de pesquisa.
-- Pesquisar por "notebook" e utilizar os filtros para refinar a busca (exemplo: marca, preço, processador).
-- Escolher um dos notebooks listados e acessar a página do produto.
-- Adicionar o produto ao carrinho.
-- Finalizar a compra, preenchendo os dados de pagamento e endereço de entrega.
-- Confirmar a transação e verificar a tela de pedido concluído.
+- Acessar a tela inicial (Catálogo).
+- Utilizar a barra de pesquisa ou filtros para encontrar um "Ortopedista".
+- Acessar o perfil do médico escolhido e clicar em "Novo Agendamento".
+- Selecionar uma data e horário disponíveis.
+- Preencher os dados extras e confirmar o agendamento.
 
 **Critério(s) de Sucesso(s):**
-- O usuário consegue encontrar e filtrar os produtos sem dificuldades.
-- O produto é adicionado ao carrinho corretamente.
-- O usuário consegue preencher as informações de pagamento e entrega sem erros.
-- A compra é finalizada com sucesso, e o usuário visualiza a confirmação do pedido.
-- Todo o processo ocorre em menos de 5 minutos, sem necessidade de assistência.
+- O usuário consegue localizar o médico correto, escolher o horário e visualizar a tela de confirmação do agendamento em menos de 3 minutos, sem precisar de ajuda.
+<br>
+**Cenário 2:** Localização e Reagendamento de Consulta
+
+**Objetivo:** Medir a eficiência da navegação na aba de consultas e o uso do modal de reagendamento.
+
+**Contexto:** O usuário teve um imprevisto no trabalho e não poderá comparecer à sua consulta agendada para a próxima semana. Ele precisa alterar a data.
+
+**Tarefa(s):** 
+- Acessar a aba "Minhas Consultas" no menu inferior.
+- Na aba "Próximas", identificar a consulta ativa e clicar em "Ver Detalhes".
+- Clicar no botão "Reagendar".
+- Escolher uma nova data e horário no modal e confirmar.
+
+**Critério(s) de Sucesso(s):**
+- O usuário encontra a aba correta rapidamente, compreende o funcionamento do modal e altera a data com sucesso.
+<br>
+**Cenário 3:** Cancelamento de Consulta Ativa
+
+**Objetivo:** Avaliar a clareza das opções de cancelamento e se o usuário percebe a mudança de status do sistema.
+
+**Contexto:** O usuário marcou um clínico geral, mas acabou melhorando dos sintomas e decidiu cancelar a consulta para não pagar a taxa.
+
+**Tarefa(s):** 
+- Acessar "Minhas Consultas".
+- Abrir os detalhes da consulta que deseja cancelar.
+- Clicar em "Cancelar" e confirmar a ação no modal.
+- Navegar até a aba "Canceladas" para confirmar se a consulta foi movida para lá.
+
+**Critério(s) de Sucesso(s):**
+- O usuário cancela a consulta sem confusão e entende que precisa verificar a aba "Canceladas" para confirmar a exclusão.
+
 
 ## Métodos de coleta de dados
 
