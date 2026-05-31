@@ -11,7 +11,7 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 
 ## Exemplo de tabela de registro dos testes de usabilidade  
 
-**Cenário 1**: O usuário está sentindo dores nas costas e precisa marcar uma consulta com um ortopedista o mais rápido possível através do aplicativo.         
+**Cenário 1**: **O usuário está sentindo dores nas costas e precisa marcar uma consulta com um ortopedista o mais rápido possível através do aplicativo.**         
 | **Usuário**   | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
 | Usuário 1 | 60 seg |15| Sim | Não |Conseguiu utilizar o filtro tranquilamente, ficou um pouco em dúvida de como entrar no perfil do médico e seguir com o agendamento, mas assim que entrou no perfil o fluxo foi tranquilo. |
@@ -20,14 +20,14 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 | Usuário 4 | 33 seg |11| Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 | Usuário 5 | 35 seg |12 | Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 
-**Cenário 2**:         
+**Cenário 2**: **Cancelamento de consulta.**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
-| Usuário 1   |                    |                                 |                 |                        |                              |                     |      
-| Usuário 2   |                    |                                 |                 |                        |                              |                     |      
-| Usuário 3   |                    |                                 |                 |                        |                              |                     |  
-| Usuário 4   |                    |                                 |                 |                        |                              |                     | 
-| Usuário 5   |                    |                                 |                 |                        |                              |                     | 
+| Usuário 1   |22 seg    |   8         |         Sim        |       Não                 |   Filtrou em "Minhas Consultas, selecionou a consulta desejada e clicou em Cancelar.                           |                     |      
+| Usuário 2   |  16 seg       |     6                            |    Sim             |  Nâo           |     Ao logar, clicou em Minhas Consulas, selecionou a  consulta ativada e clicou em Cancelar                         |                     |      
+| Usuário 3   |   50 seg                |     12                            |       Sim          |       Sim    | Clicou em Médicos, após clicou em hospitais, após clicou em minhas consultas e teve certa dificildade de selecionar a consulta para o cancelamento, mas conseguiu clicar em cancelar.                             |                     |  
+| Usuário 4   |       25 seg    |          10    |       Sim          |     Não                  |   Logou e clicou em minhas consultas, selecionou a consulta e clicou em cancelar.                           |                     | 
+| Usuário 5   |         21 seg    |     9          |    Sim             |     Não       | Logou filtro em minhas consultas, selecionou a consulta e clicou em cancelar.                      |                     | 
 
 **Cenário 3**:         
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
@@ -38,7 +38,7 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 | Usuário 4   |                    |                                 |                 |                        |                              |                     | 
 | Usuário 5   |                    |                                 |                 |                        |                              |                     | 
 
-**Cenário 4**:         
+**Cenário 4**: **Data, Horário e local do Hopital, da consulta com o Médico**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
 | Usuário 1   | 42 seg | 4 | Sim | Não | O usuário conseguiu Encontrar os horarios em que os médico atuam com facilidade. |      
