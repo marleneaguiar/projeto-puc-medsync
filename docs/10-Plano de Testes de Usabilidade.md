@@ -72,6 +72,22 @@ Os cenários representam tarefas reais que os usuários executam no sistema. Nes
 
 **Critério(s) de Sucesso(s):**
 - O usuário cancela a consulta sem confusão e entende que precisa verificar a aba "Canceladas" para confirmar a exclusão.
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Cenário 4: Visualisação de Informações Médicas**
+
+**Objetivo:** Avaliar a facilidade do usuário de encontrar informações a partir do perfil de um Médico.
+
+**Contexto:** O usuário gostou de um médico específico e quer encontrar informações sobre ele, para consultas futuras.
+
+**Tarefa(s):** 
+- Acessar "Pagina Inicial".
+- Encontrar o médico de sua preferência.
+- Clicar no card do médico escolhido, entrando em seu perfil.
+- No perfil do Médico abra os cards correspondentes as informações procuradas.
+
+**Critério(s) de Sucesso(s):**
+- O usuário consegue encontrar com faclidade as informações de que precisa.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 **Cenário 5: Consulta de Prescrições e Documentos Médicos**
 
