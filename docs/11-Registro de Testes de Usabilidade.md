@@ -49,14 +49,15 @@ Para registrar os indicadores de cada cenário, é preciso manter a coerência c
 | Usuário 4   |                    |                                 |                 |                        |                              |                     | 
 | Usuário 5   |                    |                                 |                 |                        |                              |                     | 
 
-**Cenário 5**:         
-| **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
-|-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
-| Usuário 1   |                    |                                 |                 |                        |                              |                     |      
-| Usuário 2   |                    |                                 |                 |                        |                              |                     |      
-| Usuário 3   |                    |                                 |                 |                        |                              |                     |  
-| Usuário 4   |                    |                                 |                 |                        |                              |                     | 
-| Usuário 5   |                    |                                 |                 |                        |                              |                     | 
+
+**Cenário 5: Consulta de Prescrições e Documentos Médicos**
+| **Usuário** | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
+|-------------|----------------------|---------------------------|--------------------------------------|--------------------|-------------------------|
+| Usuário 1 | 58 seg | 6 | Sim | Não | Acessou a tela de prescrições e documentos médicos, visualizou a lista disponível, utilizou a busca para localizar uma prescrição específica, abriu o documento em PDF e retornou para a listagem sem dificuldades. |
+| Usuário 2 | 42 seg | 5 | Sim | Não | Encontrou rapidamente a funcionalidade de busca, localizou a prescrição desejada, abriu o documento e retornou à tela principal sem necessidade de ajuda. |
+| Usuário 3 | 89 seg | 8 | Sim | Sim | Inicialmente teve dificuldade em identificar o campo de busca, mas conseguiu localizar a prescrição desejada, abrir o documento e concluir a tarefa com sucesso. |
+| Usuário 4 | 46 seg | 5 | Sim | Não | Navegou pela lista de prescrições, encontrou o documento desejado e retornou à tela principal com facilidade. |
+| Usuário 5 | 51 seg | 6 | Sim | Não | Conseguiu utilizar a busca para localizar a prescrição, abrir o documento em imagem e retornar para a listagem sem problemas. |
 
 ## Relatório dos testes de usabilidade 
 
