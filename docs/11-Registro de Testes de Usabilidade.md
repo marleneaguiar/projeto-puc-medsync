@@ -20,14 +20,14 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 | Usuário 4 | 33 seg |11| Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 | Usuário 5 | 35 seg |12 | Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 
-**Cenário 2**: **Localização e Reagendamento de Consulta**       
+**Cenário 2**: **Localização e reagendamento de consulta**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
-| Usuário 1   |                    |                                 |                 |                        |                              |                     |      
-| Usuário 2   |                    |                                 |                 |                        |                              |                     |      
-| Usuário 3   |                    |                                 |                 |                        |                              |                     |  
-| Usuário 4   |                    |                                 |                 |                        |                              |                     | 
-| Usuário 5   |                    |                                 |                 |                        |                              |                     | 
+| Usuário 1   |  42 seg   |     10     |    Sim      |     Não          |     Demorou um pouco para achar o ícone do calendário embaixo, mas quando abriu a consulta achou o botão de reagendar fácil. Ficou em dúvida se tinha salvo, mas viu a tela atualizar.                         |                     |      
+| Usuário 2   |  16 seg    |    7      |    Sim      |     Não           |     Muito rápido. Clicou direto na aba correta, abriu os detalhes e selecionou a nova data no calendário sem nenhuma dificuldade.                       |                     |      
+| Usuário 3   |  75 seg    |      14   |     Sim    |    Sim          |      Teve dificuldade com o calendário no modal para selecionar a hora (deu cliques a mais tentando rolar a tela). Clicou fora do modal uma vez e teve que abrir de novo, mas conseguiu concluir.                       |                     |  
+| Usuário 4   |  18 seg    |    7       |      Sim    |   Não          |     Fluxo intuitivo e rápido. Comentou que a experiência é parecida com outros aplicativos modernos. Não teve hesitação.                         |                     | 
+| Usuário 5   |  20 seg    |    8       |      Sim   |     Não         |   Achou o fluxo direto ao ponto. Gostou que o botão de reagendar fica bem visível na tela de detalhes.                           |                     | 
 
 **Cenário 3**: **Cancelamento de Consulta Ativa**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
