@@ -20,7 +20,7 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 | Usuário 4 | 33 seg |11| Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 | Usuário 5 | 35 seg |12 | Sim | Não | Filtrou, encontrou o médico, rapidamente entrou no perfil do médico, clicou em nova consulta e seguiu tranquilamente preenchendo as informações |
 
-**Cenário 2**:         
+**Cenário 2**: **Localização e Reagendamento de Consulta**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
 | Usuário 1   |                    |                                 |                 |                        |                              |                     |      
@@ -28,15 +28,17 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 | Usuário 3   |                    |                                 |                 |                        |                              |                     |  
 | Usuário 4   |                    |                                 |                 |                        |                              |                     | 
 | Usuário 5   |                    |                                 |                 |                        |                              |                     | 
+
 **Cenário 3**: **Cancelamento de Consulta Ativa**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
 | Usuário 1   |22 seg    |   8         |         Sim        |       Não                 |   Filtrou em "Minhas Consultas, selecionou a consulta desejada e clicou em Cancelar.                           |                     |      
 | Usuário 2   |  16 seg       |     6                            |    Sim             |  Nâo           |     Ao logar, clicou em Minhas Consulas, selecionou a  consulta ativada e clicou em Cancelar                         |                     |      
-| Usuário 3   |   50 seg                |     12                            |       Sim          |       Sim    | Clicou em Médicos, após clicou em hospitais, após clicou em minhas consultas e teve certa dificildade de selecionar a consulta para o cancelamento, mas conseguiu clicar em cancelar.                             |                     |  
-| Usuário 4   |       25 seg    |          10    |       Sim          |     Não                  |   Logou e clicou em minhas consultas, selecionou a consulta e clicou em cancelar.                           |                     | 
-| Usuário 5   |         21 seg    |     9          |    Sim             |     Não       | Logou filtro em minhas consultas, selecionou a consulta e clicou em cancelar.   
+| Usuário 3   |   50 seg                |     12                            |       Sim          |       Sim    | Clicou em Médicos, após clicou em hospitais, após clicou em minhas consultas e teve certa dificildade de selecionar a consulta para o cancelamento, mas conseguiu clicar em cancelar.   |                  |  
+| Usuário 4   |       25 seg    |          10    |       Sim          |     Não  |   Logou e clicou em minhas consultas, selecionou a consulta e clicou em cancelar.                           |                     | 
+| Usuário 5   |  21 seg    |     9  |    Sim    |     Não    | Logou filtro em minhas consultas, selecionou a consulta e clicou em cancelar.   
 |                     | 
+
 **Cenário 4**: **Data, Horário e local do Hopital, da consulta com o Médico**       
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
