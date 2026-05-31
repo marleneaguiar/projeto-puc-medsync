@@ -41,7 +41,7 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 **Cenário 4**:         
 | **Usuário**  | **Tempo Total (seg)** | **Quantidade de cliques** | **Tarefa foi concluída?** (Sim/Não) | **Erros Cometidos** | **Feedback do Usuário** |
 |-------------|--------------------|---------------------------------|-----------------|------------------------|------------------------------|
-| Usuário 1   | 42 seg | 4 | Sim | Não | O usuário conseguiu Encontrar os horarios em que os médico atuava com facilidade. |      
+| Usuário 1   | 42 seg | 4 | Sim | Não | O usuário conseguiu Encontrar os horarios em que os médico atuam com facilidade. |      
 | Usuário 2   | 34 seg | 8 | Sim | Não | O usuário encontrou os exames a qual o médico disponibiliza, mas orientou, que exitia poucos exames que poderiam ser adicionados a cada médico. |      
 | Usuário 3   | 48 seg | 8 | Sim | Não | O usuário Teve facilidade no caminho até o perfil médico, mas ao entrar sentiu dificuldade de contato com o médico escolhido. |  
 | Usuário 4   | 33 seg | 5 | Sim | Não | O usuário encontrou facilmente as informações que precisava. | 
