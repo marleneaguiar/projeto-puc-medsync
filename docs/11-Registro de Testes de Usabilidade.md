@@ -60,28 +60,27 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 
 ## Relatório dos testes de usabilidade 
 
-O relatório de testes de usabilidade deve ser um documento claro e estruturado, contendo análises dos testes realizados, identificação de problemas, propostas de correção, melhorias e sugestões para a evolução do sistema. 
-Ele servirá como base para refinamentos no sistema e futuras iterações de testes.
-Deve incluir: 
-- Taxa de sucesso por cenário
-- Tempo médio para completar cada cenário
-- Número médio de erros cometidos por tarefa
-- Taxa de abandono (usuários que não conseguiram concluir a tarefa do cenário)
-- Feedback qualitativo
-  
-A partir disso, organize os resultados e identifique padrões:
-- Principais dificuldades enfrentadas pelos usuários.
-- Quais tarefas foram concluídas sem problemas e quais apresentaram falhas.
-- Sugestões de melhorias para interface, navegação e acessibilidade.
+1. Resumo das métricas
+- Taxa de sucesso: Todos os usuários conseguiram realizar as tarefas.
+- Desempenho geral: As tarefas levaram em média 41 segundos e 9 cliques para serem concluídas.
+- Taxa de erro: Baixíssima (concentrada apenas em usuários de perfil básico/idoso).
 
-Dica: Agrupe problemas em níveis de prioridade:
-- Crítico: Impede o uso do sistema.
-- Moderado: Dificulta a experiência, mas não impede o uso.
-- Leve: Pode ser melhorado, mas não compromete a usabilidade.
+2. Padrões e Dificuldades
+- O que funcionou bem: Fluxos de cancelamento, preenchimento de formulários e leitura de receitas médicas (PDFs) foram muito intuitivos e rápidos.
+- Principais dificuldades: Usuários com menor experiência (Usuários 1 e 3) demoraram para entender ícones sem texto (como o menu inferior), não identificaram a barra de pesquisa de imediato e tiveram leve dificuldade para rolar o calendário no modal de reagendamento.
 
-Apresente propostas de ações para corrigir os problemas críticos e recorrentes identificados e proponha melhorias incrementais para otimizar a experiência do usuário.
-
-As referências abaixo irão auxiliá-lo na geração do artefato “Registro de Testes de Usabilidade”.
+3. Sugestões de Melhorias
+<br>
+- Crítico:
+    - Nenhum problema impeditivo encontrado.
+ <br>
+- Moderado:
+    - Adicionar pequenas legendas de texto abaixo dos ícones do menu inferior (ex: escrever "Consultas" embaixo do calendário).
+    - Melhorar o destaque visual da barra de busca de prescrições.
+    - Aumentar a área de clique para facilitar a rolagem de horas no calendário do modal.
+ <br>
+- Leve:
+    - Exibir uma mensagem de aviso na tela (ex: "Reagendado com sucesso") para dar certeza ao usuário após a ação.
 
 > **Links Úteis**:
 > - [Ferramentas de Testes de Usabilidade](https://www.usability.gov/how-to-and-tools/resources/templates.html)
