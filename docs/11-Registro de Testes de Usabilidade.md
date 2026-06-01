@@ -70,17 +70,9 @@ O registro de testes de usabilidade é um documento ou planilha onde são coleta
 - Principais dificuldades: Usuários com menor experiência (Usuários 1 e 3) demoraram para entender ícones sem texto (como o menu inferior), não identificaram a barra de pesquisa de imediato e tiveram leve dificuldade para rolar o calendário no modal de reagendamento.
 
 3. Sugestões de Melhorias
-<br>
-- Crítico:
-    - Nenhum problema impeditivo encontrado.
- <br>
-- Moderado:
-    - Adicionar pequenas legendas de texto abaixo dos ícones do menu inferior (ex: escrever "Consultas" embaixo do calendário).
-    - Melhorar o destaque visual da barra de busca de prescrições.
-    - Aumentar a área de clique para facilitar a rolagem de horas no calendário do modal.
- <br>
-- Leve:
-    - Exibir uma mensagem de aviso na tela (ex: "Reagendado com sucesso") para dar certeza ao usuário após a ação.
+- Crítico: Nenhum problema impeditivo encontrado.
+- Moderado: Adicionar pequenas legendas de texto abaixo dos ícones do menu inferior (ex: escrever "Consultas" embaixo do calendário). Além de melhorar o destaque visual da barra de busca de prescrições e aumentar a área de clique para facilitar a rolagem de horas no calendário do modal.
+- Leve: Exibir uma mensagem de aviso na tela (ex: "Reagendado com sucesso") para dar certeza ao usuário após a ação.
 
 > **Links Úteis**:
 > - [Ferramentas de Testes de Usabilidade](https://www.usability.gov/how-to-and-tools/resources/templates.html)
