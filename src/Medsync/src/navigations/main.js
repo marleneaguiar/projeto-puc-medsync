@@ -2,6 +2,8 @@ import React from "react";
 import { createStackNavigator } from "@react-navigation/stack";
 
 import HomeScreen from "../screens/CatalogScreen";
+import Login from "../screens/Login";
+import EsqueceuSenha from "../screens/Esqueceusuasenha";
 import MinhasConsultas from "../Pages/MinhasConsultas";
 import PerfilMedico from "../Pages/PerfilMedico";
 import PrescriptionsScreen from "../Pages/PrescriptionsScreen";
@@ -47,6 +49,17 @@ const Main = () => {
       <Stack.Screen
         name="Cadastro"
         component={Cadastro}
+        options={{ headerShown: false }}
+      />
+
+      <Stack.Screen
+        name="LoginAriel"
+        component={Login}
+        options={{ headerShown: false }}
+      />      
+      <Stack.Screen
+        name="EsqueceuSenha"
+        component={EsqueceuSenha}
         options={{ headerShown: false }}
       />
 

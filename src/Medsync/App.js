@@ -40,35 +40,35 @@ export default function App() {
   );
 }
 
-const Stack = createNativeStackNavigator();
+// const Stack = createNativeStackNavigator();
 
-export default function App() {
-  return (
-    <PaperProvider>
-      <NavigationContainer>
-        <Stack.Navigator
-          initialRouteName="Login"
-          screenOptions={{
-            headerShown: false,
-          }}
-        >
-          <Stack.Screen
-            name="Login"
-            component={Login}
-          />
+// export default function App() {
+//   return (
+//     <PaperProvider>
+//       <NavigationContainer>
+//         <Stack.Navigator
+//           initialRouteName="Login"
+//           screenOptions={{
+//             headerShown: false,
+//           }}
+//         >
+//           <Stack.Screen
+//             name="Login"
+//             component={Login}
+//           />
 
-          <Stack.Screen
-            name="Cadastro"
-            component={Cadastro}
-          />
+//           <Stack.Screen
+//             name="Cadastro"
+//             component={Cadastro}
+//           />
 
-          <Stack.Screen
-            name="EsqueceuSenha"
-            component={EsqueceuSenha} 
-          />
+//           <Stack.Screen
+//             name="EsqueceuSenha"
+//             component={EsqueceuSenha} 
+//           />
 
-        </Stack.Navigator>
-      </NavigationContainer>
-    </PaperProvider>
-  );
-}
+//         </Stack.Navigator>
+//       </NavigationContainer>
+//     </PaperProvider>
+//   );
+// }
