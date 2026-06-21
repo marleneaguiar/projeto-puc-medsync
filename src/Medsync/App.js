@@ -13,6 +13,12 @@ import Body from "./src/components/Body";
 import FooterMenu from "./src/components/FooterMenu";
 import CatalogScreen from "./src/screens/CatalogScreen";
 
+import React from "react";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import Login from "./src/screens/Login";
+import Cadastro from "./src/screens/Cadastro";
+import EsqueceuSenha from "./src/screens/Esqueceusuasenha";
+
 const theme = {
   ...DefaultTheme,
   colors: {
@@ -33,15 +39,6 @@ export default function App() {
     </SafeAreaProvider>
   );
 }
-import React from "react";
-import { Provider as PaperProvider } from "react-native-paper";
-import { NavigationContainer } from "@react-navigation/native";
-import { createNativeStackNavigator } from "@react-navigation/native-stack";
-
-// Importação das telas
-import Login from "./src/screens/Login";
-import Cadastro from "./src/screens/Cadastro";
-import EsqueceuSenha from "./src/screens/Esqueceusuasenha";
 
 const Stack = createNativeStackNavigator();
 
