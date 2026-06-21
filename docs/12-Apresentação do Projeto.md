@@ -1,21 +1,19 @@
 # Apresentação
 
-<span style="color:red">Pré-requisitos: Todos os demais artefatos</span>
-
-Conjunto de slides em um arquivo PowerPoint ou PDF com a apresentação do projeto contemplando todos os itens trabalhados nos demais artefatos.
-
 ## Título do Projeto
 
-Nome e marca do projeto
+- Nome do Projeto: MedSync
 
 ## Identidade Visual (Marca, Design)
 
-O grupo deve ter o cuidado em utilizar figuras, imagens, e cores dentro do contexto da solução proposta, de forma a manter a temática do problema.
+### 1. Logomarca:
+- Logomarca do App:
+<img width="400" height="400" alt="MedSync" src="https://github.com/user-attachments/assets/65b018a6-cfc7-4309-b923-f0aa3796557a" />
 
-> **Links Úteis**:
-> - [10 dicas de design para slides](https://rockcontent.com/blog/design-para-slides/)
-> - [7 dicas de design para criar apresentações de PowerPoint incríveis e eficientes](https://www.shutterstock.com/pt/blog/7-dicas-de-design-para-criar-apresentacoes-de-powerpoint-incriveis-e-eficientes)
-> - [Especialista do TED dá 10 dicas para criar slides eficazes e bonitos](https://soap.com.br/blog/especialista-do-ted-da-10-dicas-para-criar-slides-eficazes-e-bonitos)
+### 2. Paleta de Cores:
+
+<img width="1000" height="600" alt="Paleta" src="https://github.com/user-attachments/assets/28c26166-0f2d-49d8-8f0e-3fe2434d3b53" />
+- Tons de azul: associam-se à saúde e segurança 
 
 ## Conjunto de Slides (Estrutura)
 
