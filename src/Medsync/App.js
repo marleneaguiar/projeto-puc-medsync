@@ -33,3 +33,45 @@ export default function App() {
     </SafeAreaProvider>
   );
 }
+import React from "react";
+import { Provider as PaperProvider } from "react-native-paper";
+import { NavigationContainer } from "@react-navigation/native";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+
+// Importação das telas
+import Login from "./src/screens/Login";
+import Cadastro from "./src/screens/Cadastro";
+import EsqueceuSenha from "./src/screens/Esqueceusuasenha";
+
+const Stack = createNativeStackNavigator();
+
+export default function App() {
+  return (
+    <PaperProvider>
+      <NavigationContainer>
+        <Stack.Navigator
+          initialRouteName="Login"
+          screenOptions={{
+            headerShown: false,
+          }}
+        >
+          <Stack.Screen
+            name="Login"
+            component={Login}
+          />
+
+          <Stack.Screen
+            name="Cadastro"
+            component={Cadastro}
+          />
+
+          <Stack.Screen
+            name="EsqueceuSenha"
+            component={EsqueceuSenha} 
+          />
+
+        </Stack.Navigator>
+      </NavigationContainer>
+    </PaperProvider>
+  );
+}
